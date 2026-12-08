@@ -5,12 +5,12 @@
   <meta name="theme-color" content="#4a2231"><meta name="referrer" content="no-referrer">
   <title>Tracker Idealista</title>
   <link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="stylesheet" href="tracker.css">
-  <script defer src="model.js"></script><script defer src="capture.js"></script><script defer src="tracker.js"></script><script defer src="intelligence.js"></script>
-</head>
+  <script defer src="preferences.js"></script><script defer src="model.js"></script><script defer src="capture.js"></script><script defer src="tracker.js"></script><script defer src="decisions.js"></script><script defer src="panorama.js"></script><script defer src="intelligence.js"></script>
+<link rel="stylesheet" href="panorama.css"></head>
 <body>
 <header><div class="wrap bar"><a class="brand" href="./"><img src="icon.svg" alt="" width="34" height="34">Tracker Idealista</a></div></header>
 <main class="wrap">
-  <div class="intro"><div><h1>Mis favoritos</h1><p id="fresh">Pendiente de la primera lectura de Idealista</p></div><button id="sync" class="primary">Actualizar favoritos</button></div>
+  <div class="intro"><div><h1>Panorama inmobiliario</h1><p id="fresh">Pendiente de la primera lectura de Idealista</p></div><button id="sync" class="primary">Actualizar favoritos</button></div>
   <section class="stats" aria-label="Resumen de la selección">
     <div><span>Favoritos guardados</span><strong id="total">—</strong></div>
     <div><span>Precio mediano</span><strong id="median">—</strong></div>
@@ -23,7 +23,7 @@
       <div class="list-tools"><span id="results"></span><button id="compare" class="quiet" disabled>Comparar todos</button></div>
       <div id="list"></div>
     </section>
-    <aside><div class="section-head"><h2>Movimientos</h2></div><div id="activity"></div><details class="backups"><summary>Copias privadas</summary><p>Lleva tu selección y su historial a otro navegador.</p><button id="backup" class="quiet" disabled>Descargar copia</button><button id="restore" class="quiet">Importar archivo</button></details></aside>
+    <aside><div class="section-head"><h2>Movimientos</h2></div><div id="activity"></div><details class="backups"><summary>Copias privadas</summary><p>Incluye selección, históricos, preferencias y notas privadas.</p><button id="backup" class="quiet" disabled>Descargar copia</button><button id="restore" class="quiet">Importar archivo</button></details></aside>
   </div>
 </main>
 <dialog id="sync-dialog"><form method="dialog"><button class="close" aria-label="Cerrar">×</button></form><h2>Actualizar favoritos</h2>

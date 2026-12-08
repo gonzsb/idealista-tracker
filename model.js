@@ -36,7 +36,7 @@ const Tracker = (() => {
     const items = rows.map(row => {
       const prev = old.get(key(row)); old.delete(key(row));
       const history = [...(prev?.history || [])];
-      if (row.price != null && (history.at(-1)?.price !== row.price || history.at(-1)?.from !== row.from))
+      if (row.price != null && (history.at(-1)?.at !== at || history.at(-1)?.price !== row.price || history.at(-1)?.from !== row.from))
         history.push({at, price:row.price, from:row.from});
       return {...row, active:true, first:prev?.first || at, membershipAt:prev?.active ? prev.membershipAt : at,
         seen:at, history};
@@ -63,9 +63,22 @@ const Tracker = (() => {
     return {format:BACKUP,at,items};
   }
   function change(row) {
-    const a=row.history.at(-2), b=row.history.at(-1);
+    const b=row.history.at(-1); let i=row.history.length-2;
+    while(i>=0 && row.history[i].from===b.from && row.history[i].price===b.price) i--;
+    const a=row.history[i];
     return row.price != null && a && b && a.from===b.from ? b.price-a.price : null;
   }
-  return {SNAPSHOT,BACKUP,empty,key,link,apply,restore,change};
+  function mergeInventory(state, raw) {
+    if (!Array.isArray(raw)) throw Error("El inventario necesita una lista de referencias.");
+    const rows = raw.map(listing);
+    distinct(rows);
+    const known = new Set(state.items.map(key));
+    const at = state.at || new Date().toISOString();
+    const additions = rows.filter(r => !known.has(key(r))).map(r => ({
+      ...r, active:true, first:at, seen:at, membershipAt:at, history:[]
+    }));
+    return {...state, at, items:[...state.items,...additions]};
+  }
+  return {mergeInventory,SNAPSHOT,BACKUP,empty,key,link,apply,restore,change};
 })();
 if (typeof module !== "undefined") module.exports=Tracker;
