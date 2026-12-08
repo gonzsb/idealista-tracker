@@ -8,18 +8,30 @@ async function handle(msg,sender){
  const id=sender.tab.id;
  if(msg.action==="start"&&validDash(sender.url)){
   const tab=await chrome.tabs.create({url:"about:blank",active:true});
-  await session.set({[key(tab.id)]:{dashboard:id,until:Date.now()+180000}});
+  await session.set({[key(tab.id)]:{dashboard:id,url:home,items:[],until:Date.now()+180000}});
   await chrome.tabs.update(tab.id,{url:home});
   return {started:true};
  }
- if(sender.url!==home)return;
+ if(!sender.url.startsWith(home))return;
  const job=(await session.get(key(id)))[key(id)];
- if(!job||job.until<Date.now())return;
+ if(!job||job.url!==sender.url||job.until<Date.now())return;
  if(msg.action==="ready")return {read:true};
  if(msg.action==="result"){
-  const receipt=await chrome.tabs.sendMessage(job.dashboard,{action:"finish",payload:msg.payload,error:msg.error});
+  let payload,error=msg.error;
+  if(!error){
+   const page=msg.payload,items=[...job.items,...page.items];
+   if(job.total!=null && page.total!==job.total || new Set(items.map(r=>r.type+"/"+r.id)).size!==items.length)error="La lista cambió durante la lectura. Vuelve a actualizar.";
+   else if(page.next){
+    const next=new URL(page.next);
+    const expected=(Number(job.url.match(/pagina-(\d+)/)?.[1])||1)+1;
+    if(next.origin!=="https://www.idealista.com" || next.search || next.pathname.replace(/\/$/,"")!=="/usuario/favoritos/pagina-"+expected || items.length>=page.total)error="No se pudo validar la página siguiente.";
+    else{await session.set({[key(id)]:{...job,url:next.href,items,total:page.total}});await chrome.tabs.update(id,{url:next.href});return {next:true}}
+   }else if(items.length!==page.total)error="Lectura incompleta: "+items.length+" de "+page.total+" favoritos.";
+   else payload={format:"idealista-favoritos-v1",at:new Date().toISOString(),complete:true,total:page.total,items};
+  }
+  const receipt=await chrome.tabs.sendMessage(job.dashboard,{action:"finish",payload,error});
   await session.remove(key(id));
-  if(receipt?.saved){await chrome.tabs.update(job.dashboard,{active:true});await chrome.tabs.remove(id)}
+  await chrome.tabs.update(job.dashboard,{active:true});if(receipt?.saved)await chrome.tabs.remove(id);
   return receipt;
  }
 }

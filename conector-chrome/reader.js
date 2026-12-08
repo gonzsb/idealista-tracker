@@ -2,9 +2,8 @@ async function readFavorites(){
   const home="https://www.idealista.com/usuario/favoritos/";
   const num = value => value ? Number(value.replace(/\./g,"").replace(",",".")) : null;
   const pageTotal = doc => {
-    const headings = [...doc.querySelectorAll("h1,h2,h3,[role=heading]")];
-    const match = headings.map(el => el.textContent.match(/^\s*Todos tus favoritos\s*\(\s*([\d.]+)\s*\)/i)).find(Boolean);
-    if (!match) throw Error("Idealista no ha mostrado el total de Todos tus favoritos. Comprueba tu sesión.");
+    const match=(doc.body?.innerText||"").replace(/\s+/g," ").match(/Todos tus favoritos\s*\(\s*([\d.]+)\s*\)/i);
+    if(!match)return null;
     return num(match[1]);
   };
   const pageRows = doc => {
@@ -30,25 +29,15 @@ async function readFavorites(){
     }
     return rows;
   };
-  {
-    const total = pageTotal(document), rows = new Map(), visited = new Set();
-    let doc = document, url = home;
-    for (;;) {
-      if (visited.has(url) || pageTotal(doc) !== total) throw Error("La lista cambió durante la lectura. Vuelve a intentarlo.");
-      visited.add(url);
-      const page = pageRows(doc);
-      for (const row of page) rows.set(row.type + "/" + row.id, row);
-      const next = [...doc.querySelectorAll("a[href]")].find(a => new URL(a.getAttribute("href"),url).pathname.startsWith("/usuario/favoritos/pagina-") && (a.rel === "next" || /siguiente/i.test(a.getAttribute("aria-label") || a.textContent)));
-      if (!next) break;
-      const dest = new URL(next.getAttribute("href"),url);
-      if (dest.origin !== location.origin || !/^\/usuario\/favoritos\/pagina-\d+\/?$/.test(dest.pathname) || !page.length || dest.search)
-        throw Error("No se pudo verificar la página siguiente.");
-      url=dest.href;
-      const response=await fetch(url,{credentials:"same-origin",redirect:"error",cache:"no-store"});
-      if (!response.ok) throw Error("Idealista no ha entregado todas las páginas.");
-      doc=new DOMParser().parseFromString(await response.text(),"text/html");
+  for(let i=0;i<60;i++){
+    const total=pageTotal(document),items=pageRows(document);
+    if(total!==null && (total===0 || items.length)){
+      const next=[...document.querySelectorAll("a[href]")].find(a=>
+        /^\/usuario\/favoritos\/pagina-\d+\/?$/.test(new URL(a.href).pathname) &&
+        (a.rel==="next" || /siguiente/i.test((a.getAttribute("aria-label")||"")+" "+a.textContent)));
+      return {total,items,next:next?.href||null};
     }
-    if (rows.size !== total) throw Error("Se han podido leer " + rows.size + " de " + total + " favoritos.");
-    return {format:"idealista-favoritos-v1",at:new Date().toISOString(),complete:true,total,items:[...rows.values()]};
+    await new Promise(resolve=>setTimeout(resolve,250));
   }
+  throw Error("No se pudo leer el total y los anuncios en la página de favoritos. Comprueba tu sesión.");
 }
