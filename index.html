@@ -4,9 +4,9 @@
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#4a2231"><meta name="referrer" content="no-referrer">
   <title>Tracker Idealista</title>
-  <link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="stylesheet" href="tracker.css?v=20261208-panorama1">
-  <script defer src="preferences.js?v=20261208-panorama1"></script><script defer src="model.js?v=20261208-panorama1"></script><script defer src="capture.js?v=20261208-panorama1"></script><script defer src="tracker.js?v=20261208-panorama1"></script><script defer src="decisions.js?v=20261208-panorama1"></script><script defer src="panorama.js?v=20261208-panorama1"></script><script defer src="intelligence.js?v=20261208-panorama1"></script>
-<link rel="stylesheet" href="panorama.css?v=20261208-panorama1"></head>
+  <link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="stylesheet" href="tracker.css?v=20261208-sync1">
+  <script defer src="preferences.js?v=20261208-sync1"></script><script defer src="model.js?v=20261208-sync1"></script><script defer src="capture.js?v=20261208-sync1"></script><script defer src="tracker.js?v=20261208-sync1"></script><script defer src="decisions.js?v=20261208-sync1"></script><script defer src="panorama.js?v=20261208-sync1"></script><script defer src="intelligence.js?v=20261208-sync1"></script>
+<link rel="stylesheet" href="panorama.css?v=20261208-sync1"><meta name="tracker-sync-version" content="1"></head>
 <body>
 <header><div class="wrap bar"><a class="brand" href="./"><img src="icon.svg" alt="" width="34" height="34">Tracker Idealista</a></div></header>
 <main class="wrap">
@@ -27,7 +27,7 @@
   </div>
 </main>
 <dialog id="sync-dialog"><form method="dialog"><button class="close" aria-label="Cerrar">×</button></form><h2>Actualizar favoritos</h2>
-  <ol class="steps"><li>Arrastra este botón a la barra de marcadores de tu navegador. Solo hace falta la primera vez.<br><a id="bookmark" class="bookmark" draggable="true">Leer mis favoritos</a></li>
+  <p>Para actualizar con un clic en Chrome, instala el conector una sola vez. Descomprime el ZIP y selecciona su carpeta en Chrome → Extensiones → Modo de desarrollador → Cargar descomprimida.</p><a href="conector-chrome.zip" download>Descargar conector para Chrome</a><h3>Alternativa con marcador</h3><ol class="steps"><li>Arrastra este botón a la barra de marcadores de tu navegador. Solo hace falta la primera vez.<br><a id="bookmark" class="bookmark" draggable="true">Leer mis favoritos</a></li>
   <li><a href="https://www.idealista.com/usuario/favoritos/" target="_blank" rel="noopener">Abre todos tus favoritos en Idealista</a> y pulsa el marcador. Se leerán las páginas de tu lista con la sesión abierta.</li></ol>
   <p>Si el navegador descarga un archivo, impórtalo aquí. Los datos se guardan en este navegador.</p><button id="upload" class="primary">Importar archivo</button>
   <details><summary>Pegar una lectura JSON</summary><label>Contenido del archivo<textarea id="paste" rows="4"></textarea></label><button id="apply" class="quiet">Aplicar lectura</button></details><p id="sync-error" role="alert"></p>

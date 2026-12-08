@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "Tracker Idealista · Favoritos",
+  "version": "1.0.0",
+  "minimum_chrome_version": "102",
+  "description": "Actualiza el tracker desde tu sesión de Idealista al pulsar Actualizar favoritos.",
+  "permissions": [
+    "storage"
+  ],
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://gonzsb.github.io/idealista-tracker/*"
+      ],
+      "js": [
+        "dashboard.js"
+      ]
+    },
+    {
+      "matches": [
+        "https://www.idealista.com/usuario/favoritos/"
+      ],
+      "js": [
+        "reader.js",
+        "favorites.js"
+      ]
+    }
+  ]
+}

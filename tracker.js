@@ -174,3 +174,16 @@ if(location.hash==="#recibir") {
   });
 }
 render();
+
+window.addEventListener("tracker-import",async event=>{
+ let result="error";
+ try{
+  const snapshot=JSON.parse(event.detail);
+  if(snapshot?.format!==Tracker.SNAPSHOT)throw Error("La lectura no tiene el formato esperado.");
+  const old=readState(),known=new Set(old.items.map(Tracker.key));
+  const ok=await ingest(snapshot);
+  if(ok){const added=snapshot.items.filter(r=>!known.has(Tracker.key(r))).length;
+   $("notice").textContent="Actualización completada · "+snapshot.total+" favoritos · "+added+" nuevos.";result="ok";}
+ }catch(error){$("notice").textContent="No se ha actualizado la selección. "+error.message}
+ window.dispatchEvent(new CustomEvent("tracker-import-result",{detail:result}));
+});
