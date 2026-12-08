@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#4a2231"><meta name="referrer" content="no-referrer">
-  <title>Idealista Tracker</title>
+  <title>Tracker Idealista</title>
   <link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="stylesheet" href="tracker.css">
   <script defer src="model.js"></script><script defer src="capture.js"></script><script defer src="tracker.js"></script>
 </head>
 <body>
-<header><div class="wrap bar"><a class="brand" href="./"><img src="icon.svg" alt="" width="34" height="34">Idealista Tracker</a><button id="theme" class="quiet" type="button">Tema oscuro</button></div></header>
+<header><div class="wrap bar"><a class="brand" href="./"><img src="icon.svg" alt="" width="34" height="34">Tracker Idealista</a><button id="theme" class="quiet" type="button">Tema oscuro</button></div></header>
 <main class="wrap">
   <div class="intro"><div><h1>Mis favoritos</h1><p id="fresh">Pendiente de la primera lectura de Idealista</p></div><button id="sync" class="primary">Actualizar favoritos</button></div>
   <section class="stats" aria-label="Resumen de la selección">
@@ -20,7 +20,7 @@
   <div class="workspace">
     <section aria-labelledby="list-title"><div class="section-head"><h2 id="list-title">Viviendas</h2><button id="csv" class="quiet" disabled>Exportar CSV</button></div>
       <div class="filters"><label>Buscar<input type="search" id="search" placeholder="Calle, zona o referencia"></label><label>Mostrar<select id="filter"><option value="active">Todos los favoritos</option><option value="drops">Con bajada</option><option value="obra-nueva">Obra nueva</option><option value="archived">Fuera de favoritos</option></select></label><label>Orden<select id="sort"><option value="list">Orden de Idealista</option><option value="low">Menor precio</option><option value="high">Mayor precio</option><option value="unit">Menor €/m²</option></select></label></div>
-      <div class="list-tools"><span id="results"></span><button id="compare" class="quiet" disabled>Comparar (0/3)</button></div>
+      <div class="list-tools"><span id="results"></span><button id="compare" class="quiet" disabled>Comparar todos</button></div>
       <div id="list"></div>
     </section>
     <aside><div class="section-head"><h2>Movimientos</h2></div><div id="activity"></div><details class="backups"><summary>Copias privadas</summary><p>Lleva tu selección y su historial a otro navegador.</p><button id="backup" class="quiet" disabled>Descargar copia</button><button id="restore" class="quiet">Importar archivo</button></details></aside>
