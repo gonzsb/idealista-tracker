@@ -63,9 +63,11 @@ function button(text,onClick,cls="quiet") {
 function blank(text) {const box=el("div",null,"empty");box.append(el("p",text));return box;}
 function external(label,url) {const a=el("a",label);a.href=url;a.target="_blank";a.rel="noopener noreferrer";return a;}
 function showDetail(row) {
-  const content=$("detail-body");content.replaceChildren(el("h2",row.title),el("p",meta(row)));
-  content.append(el("strong",price(row)),el("p","Referencia "+row.id+" · "+(row.history.length?"Vista el "+humanDate(row.seen):"Datos iniciales sin verificar; confirmar en Idealista")));
-  content.append(external("Ver anuncio en Idealista",Tracker.link(row)));
+  const content=$("detail-body");content.replaceChildren();
+  const head=el("div",null,"detail-head");head.append(el("small",(row.type==="obra-nueva"?"Promoción":"Vivienda")+" · Ref. "+row.id),el("h2",row.title),el("p",meta(row)));content.append(head);
+  const figures=el("div",null,"detail-metrics");
+  for(const [label,value] of [["Precio anunciado",price(row)],["Precio por m²",unit(row)?money(unit(row)):"—"],["Superficie",row.size?row.size+" m²":"—"]]){const k=el("div");k.append(el("small",label),el("strong",value));figures.append(k)}
+  content.append(figures,el("p",row.history.length?"Última lectura · "+humanDate(row.seen):"Datos iniciales pendientes de verificar","sub"),external("Ver anuncio en Idealista ↗",Tracker.link(row)));
   content.append(el("h3","Historial de precios"));
   if (!row.history.length) content.append(el("p","Precio inicial provisional, no confirmado. El historial comenzará con una lectura real de Idealista."));
   for (const point of [...row.history].reverse()) {

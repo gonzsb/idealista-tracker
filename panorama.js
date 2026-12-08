@@ -12,6 +12,13 @@ function drawMadridOverview(context) {
  };
  const filtered=rows.filter(r=>(!overviewFilters.district||districtOf(r)===overviewFilters.district)&&(!overviewFilters.max||r.price>0&&r.price<=Number(overviewFilters.max))&&(!overviewFilters.kind||r.type===overviewFilters.kind));
  const homes=filtered.filter(r=>r.type==="inmueble"&&!r.from),priced=homes.filter(r=>r.price>0);
+ const strip=add(body,"section",null,"keyfigures");strip.setAttribute("aria-label","Indicadores de la selección");
+ const metrics=[
+ ["Favoritos",filtered.length,homes.length+" viviendas · "+filtered.filter(r=>r.type==="obra-nueva").length+" promociones","Favoritos"],
+ ["Precio mediano",money(median(priced.map(r=>r.price))),priced.length+" viviendas con precio","Mercado"],
+ ["Precio por m²",money(median(homes.map(unit).filter(Boolean))),"Mediana de las viviendas","Ranking"],
+ ["Superficie mediana",homes.some(r=>r.size)?new Intl.NumberFormat("es-ES").format(median(homes.map(r=>r.size).filter(Boolean)))+" m²":"—","Superficie construida","Comparador"]];
+ for(const [label,v,note,icon] of metrics){const k=add(strip,"div",null,"keyfigure"),top=add(k,"div",null,"metric-title");top.append(uiIcon(icon));add(top,"span",label);add(k,"strong",String(v));add(k,"small",note)}
  const layout=add(body,"div",null,"panorama"),left=add(layout,"div",null,"overview-left"),rail=add(layout,"div",null,"overview-rail");
  const panel=(parent,title)=>{const box=add(parent,"section",null,"surface");add(box,"h3",title);return box};
  const mapcard=panel(left,"Favoritos por distrito");
@@ -21,6 +28,7 @@ function drawMadridOverview(context) {
  add(mapcard,"p","Medianas por distrito. El encaje requiere al menos un 60 % de cobertura. La distancia usa las coordenadas privadas disponibles.","caption");
  const maprow=add(mapcard,"div",null,"maprow"),map=add(maprow,"div",null,"district-map");map.innerHTML=madridDistrictMap;
  const svg=map.firstChild,ns=svg.namespaceURI;
+ svg.setAttribute("viewBox","104 165 560 432");
  const dot=(tag,attrs,txt)=>{const e=document.createElementNS(ns,tag);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,v);if(txt)e.textContent=txt;svg.append(e);return e};
  const coords=[["Tetuán",275,307,-95,-37],["Chamartín",428,290,0,-89],["Ciudad Lineal",573,419,-125,32],["Salamanca",421,513,-141,-45]];
  for(const [name,x,y,dx,dy] of coords){const group=filtered.filter(r=>districtOf(r)===name),n=group.length;if(!n)continue;
@@ -35,8 +43,11 @@ function drawMadridOverview(context) {
  add(mapcard,"p",filtered.filter(r=>districtOf(r)==="Sin asignar").length+" anuncios sin distrito asignado · Ubicación agregada","caption");
  const lower=add(left,"div",null,"overview-lower"),dist=panel(lower,"Distribución de precios");add(dist,"p",priced.length+" viviendas con precio","caption");
  const bands=[["< 600 mil",0,6e5],["600–800 mil",6e5,8e5],["800 mil–1 M",8e5,1e6],["≥ 1 M",1e6,Infinity]].map(([l,a,b])=>[l,priced.filter(r=>r.price>=a&&r.price<b).length]);const high=Math.max(1,...bands.map(x=>x[1]));for(const [label,n] of bands){const line=add(dist,"div",null,"barline");add(line,"small",label);const track=add(line,"span");add(track,"i").style.width=(n/high*100)+"%";add(line,"b",String(n))}
- const indicators=panel(lower,"Indicadores de vivienda"),grid=add(indicators,"div",null,"ministats");
- for(const [t,v] of [["Mediana €/m²",money(median(homes.map(unit).filter(Boolean)))],["Superficie mediana",homes.some(r=>r.size)?median(homes.map(r=>r.size).filter(Boolean))+" m²":"—"],["Con histórico",homes.filter(r=>r.history.length).length],["Último cambio a la baja",homes.filter(r=>Tracker.change(r)<0).length]]){const c=add(grid,"div");add(c,"small",t);add(c,"strong",String(v))}
- const summary=panel(rail,"Resumen de la selección");for(const [t,v] of [["Precio mediano",money(median(priced.map(r=>r.price)))],["Viviendas",homes.length],["Promociones",filtered.filter(r=>r.type==="obra-nueva").length]]){const line=add(summary,"div",null,"summarymetric");add(line,"small",t);add(line,"strong",String(v))}summary.append(button("Abrir comparador  →",()=>open("Comparador"),"primary"));
- const chosen=panel(rail,"Menor precio por m²");add(chosen,"p","Viviendas de la selección filtrada","caption");for(const r of homes.filter(r=>unit(r)).sort((a,b)=>unit(a)-unit(b)).slice(0,3)){const b=button("",()=>showDetail(r),"propertylink");add(b,"strong",r.title);add(b,"small",money(unit(r))+"/m² · "+r.size+" m²");chosen.append(b)}if(!homes.some(r=>unit(r)))add(chosen,"p","Sin viviendas con precio y superficie.","caption");
+ const indicators=panel(lower,"Seguimiento de precios"),grid=add(indicators,"div",null,"ministats");
+ for(const [t,v] of [["Con histórico",homes.filter(r=>r.history.length).length],["Último cambio a la baja",homes.filter(r=>Tracker.change(r)<0).length],["Último cambio al alza",homes.filter(r=>Tracker.change(r)>0).length],["Pendientes de lectura",homes.filter(r=>!r.history.length).length]]){const c=add(grid,"div");add(c,"small",t);add(c,"strong",String(v))}
+ const summary=panel(rail,"Comparar viviendas");summary.classList.add("citycard");
+ const photograph=add(summary,"img");photograph.alt="Vista de la Gran Vía de Madrid desde el Círculo de Bellas Artes";photograph.src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/GRAN_VIA_MADRID_%28ESPA%C3%91A%29.JPG/960px-GRAN_VIA_MADRID_%28ESPA%C3%91A%29.JPG";photograph.referrerPolicy="no-referrer";photograph.onerror=()=>{photograph.hidden=true;summary.classList.add("no-photo")};
+ const cityContent=add(summary,"div",null,"city-content");add(cityContent,"p",homes.length+" viviendas en la selección");cityContent.append(button("Abrir comparador  →",()=>open("Comparador"),"primary"));
+ const credit=add(summary,"small",null,"credit");credit.append(external("Gran Vía · O.lpzsz","https://commons.wikimedia.org/wiki/File:GRAN_VIA_MADRID_(ESPA%C3%91A).JPG")," · ",external("CC BY-SA 3.0 ES","https://creativecommons.org/licenses/by-sa/3.0/es/"));
+ const chosen=panel(rail,"Menor precio por m²");chosen.classList.add("shortlist");add(chosen,"p","Viviendas de la selección filtrada","caption");for(const r of homes.filter(r=>unit(r)).sort((a,b)=>unit(a)-unit(b)).slice(0,3)){const b=button("",()=>showDetail(r),"propertylink");const info=add(b,"span",null,"short-info");add(info,"strong",r.title);add(info,"small",r.size+" m² · "+price(r));add(b,"span",money(unit(r))+"/m²","short-price");chosen.append(b)}if(!homes.some(r=>unit(r)))add(chosen,"p","Sin viviendas con precio y superficie.","caption");
 }

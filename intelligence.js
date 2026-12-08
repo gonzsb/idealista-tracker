@@ -21,12 +21,20 @@ const fold=button("☰ Secciones",()=>{root.classList.toggle("collapsed");fold.s
 fold.setAttribute("aria-expanded","true");root.querySelector(".intel-head").prepend(fold);
 const modules=["Resumen","Decisiones","Favoritos","Ranking","Comparador","Mercado","Price Tracker","Mapa","Simulador","Analista","Pipeline","Calidad","Scoring"];
 let current="Resumen", chosen=null;
+const navLabels={"Price Tracker":"Evolución de precios",Pipeline:"Seguimiento",Scoring:"Modelo de scoring",Calidad:"Calidad de datos"};
+const navGroups={Resumen:"Mi espacio",Mercado:"Inteligencia",Pipeline:"Gestión"};
+$("sync").prepend(uiIcon("sync"));
 const add=(parent,tag,text,cls)=>{const n=el(tag,text,cls);parent.append(n);return n};
 function field(p,label,value,cb,type="number"){const l=add(p,"label",label),i=document.createElement("input");i.type=type;i.value=value??"";if(type==="number")i.step="any";l.append(i);i.onchange=()=>cb(type==="number"?num(i.value):i.value);return i}
 function table(headers,rows){const wrap=add(body,"div",null,"scroll"),t=add(wrap,"table"),h=add(t,"tr");headers.forEach(x=>add(h,"th",x));rows.forEach(row=>{const tr=add(t,"tr");row.forEach(x=>{const td=add(tr,"td");if(x instanceof Node)td.append(x);else td.textContent=x??"—"})})}
 function selectRow(){const rows=active();if(!rows.length){add(body,"p","No hay favoritos.");return null}const s=add(body,"select");for(const r of rows){const o=add(s,"option",r.title+" · "+r.id);o.value=Tracker.key(r)}if(!rows.some(r=>Tracker.key(r)===chosen))chosen=Tracker.key(rows[0]);s.value=chosen;s.onchange=()=>{chosen=s.value;draw()};return rows.find(r=>Tracker.key(r)===chosen)}
 function patch(r,k,v){cfg.rows[Tracker.key(r)]={...data(r),[k]:v};save()}
-function draw(){body.replaceChildren();tabs.replaceChildren();document.querySelector(".workspace").hidden=!["Favoritos","Comparador"].includes(current);root.dataset.view=current;for(const m of modules){const b=button(m,()=>{current=m;draw()},m===current?"primary":"quiet");tabs.append(b)}
+function draw(){body.replaceChildren();tabs.replaceChildren();document.querySelector(".workspace").hidden=!["Favoritos","Comparador"].includes(current);root.dataset.view=current;document.querySelector(".intro h1").textContent=current==="Resumen"?"Panorama inmobiliario":(navLabels[current]||current);
+for(const m of modules){
+ if(navGroups[m])add(tabs,"span",navGroups[m],"nav-section");
+ const b=button(navLabels[m]||m,()=>{current=m;draw();window.scrollTo(0,0)},m===current?"primary":"quiet");
+ b.prepend(uiIcon(m));if(m===current)b.setAttribute("aria-current","page");tabs.append(b);
+}
 if(current==="Favoritos"||current==="Comparador"){drawList();if(current==="Comparador")add(body,"p","Marca las viviendas que quieras comparar y pulsa Comparar.");}
 if(current==="Pipeline"){
   const r=selectRow();if(!r)return;
