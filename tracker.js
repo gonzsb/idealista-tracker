@@ -29,7 +29,7 @@ try {
     const keys = new Set(state.items.map(Tracker.key));
     const additions = importedFavorites.filter(r=>!keys.has(Tracker.key(r))).map(r=>({...r,active:true,first:at,seen:at,membershipAt:at,history:[]}));
     if (additions.length) {
-      state={...state,at:state.at||at,items:[...state.items,...additions]};
+      state={...state,at:state.at&&state.at>at?state.at:at,items:[...state.items,...additions]};
       localStorage.setItem(storageKey,JSON.stringify(state));
     }
     localStorage.setItem(importMarker,"1");
