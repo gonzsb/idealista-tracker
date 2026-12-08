@@ -16,7 +16,7 @@ function readState() {
 }
 try {
   state=readState();
-  document.documentElement.dataset.theme=localStorage.getItem("idealista-tracker/theme") || "light";
+  document.documentElement.dataset.theme="light";
 } catch { $("notice").textContent="No se ha podido leer el almacenamiento de este navegador. Puedes recuperar una copia privada."; }
 
 // Imported conversation inventory: provisional, not a verified Idealista snapshot.
@@ -121,7 +121,7 @@ function render() {
   $("median").parentElement.title="Solo viviendas con precio cerrado. Se excluyen los precios «desde».";
   $("drops").textContent=state.at?active.filter(r=>Tracker.change(r)<0).length:"—";
   $("fresh").textContent=state.at?(active.some(r=>!r.history.length)?"Incluye datos iniciales pendientes de verificar · "+humanDate(state.at):"Lectura de Idealista del "+humanDate(state.at)):"Pendiente de la primera lectura de Idealista";
-  $("backup").disabled=!state.at;$("theme").textContent=document.documentElement.dataset.theme==="dark"?"Tema claro":"Tema oscuro";
+  $("backup").disabled=!state.at;
   picked=new Set([...picked].filter(k=>state.items.some(r=>Tracker.key(r)===k)));drawList();
   const activity=$("activity");activity.replaceChildren();
   const events=[];
@@ -161,7 +161,6 @@ $("upload").onclick=$("restore").onclick=()=>$("file").click();
 $("file").onchange=async e=>{const f=e.target.files[0];e.target.value="";if(f)await importText(await f.text());};
 $("backup").onclick=()=>download("idealista-tracker-copia.json",JSON.stringify(state),"application/json");$("csv").onclick=exportCsv;
 $("compare").onclick=showComparison;$("search").oninput=drawList;$("filter").onchange=$("sort").onchange=drawList;
-$("theme").onclick=()=>{const theme=document.documentElement.dataset.theme==="dark"?"light":"dark";document.documentElement.dataset.theme=theme;try{localStorage.setItem("idealista-tracker/theme",theme);}catch{}render();};
 window.addEventListener("storage",e=>{if(e.key===storageKey){try{state=readState();render();}catch{$("notice").textContent="No se ha podido leer la última actualización.";}}});
 if(location.hash==="#recibir") {
   $("notice").textContent="Esperando la lectura de tu sesión de Idealista…";
