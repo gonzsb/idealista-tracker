@@ -81,6 +81,11 @@ function showComparison() {
   head.append(el("th","Criterio"),...rows.map(r=>el("th",r.title)));table.append(head);
   for (const [label,format] of [
     ["Precio",price],["Superficie",r=>r.size?r.size+" m²":"—"],["Precio por m²",r=>money(unit(r))],
+    ...[
+      ["Efectivo necesario para comprar","cash"],["Ahorro restante","remaining"],
+      ["Vivienda al mes, con gastos","housing"],["Margen mensual disponible","headroom"],
+      ["Vivienda al mes con TIN +2 puntos","stressed"]
+    ].map(([label,key])=>[label,r=>money(window.purchaseFigures?.(r)?.[key])]),
     ["Escenario de compra",r=>window.purchaseDisplay&&r.type==="inmueble"?window.purchaseDisplay(r):"—"],["Habitaciones",r=>r.rooms??"—"],["Planta",r=>r.floor||"—"],["Última variación",r=>money(Tracker.change(r))],["Validación",r=>r.history.length?"Con lectura registrada":"Pendiente"],
     ["Anuncio",r=>external("Ver ficha",Tracker.link(r))]]) {
     const tr=el("tr");tr.append(el("th",label));

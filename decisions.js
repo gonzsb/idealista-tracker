@@ -7,8 +7,17 @@ function purchaseScenario(r,d) {
   const taxes=x.tax!=null?base*x.tax/100:newer?p*.10+base*(base<=120000?.004:base<=180000?.005:.0075):base*.06;
   const renovation=(x.ren??0)>0&&!size?null:(x.ren||0)*(size||0);
   const total=renovation==null?null:p+taxes+p*(x.fees??1.5)/100+renovation;
-  const m=rate/1200,n=12*years,monthly=m?loan*m/-Math.expm1(-n*Math.log1p(m)):loan/n;
-  return {taxes,renovation,total,cash:total==null?null:total-loan,monthly,loan,newer};
+  const n=12*years;
+  function payment(annualRate) {
+    const m=annualRate/1200;
+    return m ? loan*m/-Math.expm1(-n*Math.log1p(m)) : loan/n;
+  }
+  const monthly=payment(rate), cash=total==null?null:total-loan;
+  const running=x.running, housing=running==null?null:monthly+running;
+  const stressed=running==null?null:payment(rate+2)+running;
+  const remaining=x.savings==null||cash==null?null:x.savings-cash;
+  const headroom=x.limit==null||housing==null?null:x.limit-housing;
+  return {taxes,renovation,total,cash,monthly,loan,newer,housing,stressed,remaining,headroom};
 }
 function sessionChanges(items,after,budget,threshold){
  const events=[];
