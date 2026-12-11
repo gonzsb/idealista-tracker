@@ -3,26 +3,27 @@ async function readFavorites(){
   const num = value => value ? Number(value.replace(/\./g,"").replace(",",".")) : null;
   const label = el => (el?.innerText || el?.textContent || "").replace(/\s+/g," ").trim();
   const visible = el => !!el && !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
-  const controls = [...document.querySelectorAll("button,a,[role=tab],[role=button]")].filter(visible);
-  const listTab = controls.find(el => new RegExp("^"+listName+"(?:\\s*\\(\\s*[\\d.]+\\s*\\))?$","i").test(label(el)));
+  const controls = [...document.querySelectorAll("#favorites-lists-tabs button")].filter(visible);
+  const buttonLabel = el => [...(el?.childNodes||[])].filter(n=>n.nodeType===Node.TEXT_NODE).map(n=>n.textContent).join(" ").replace(/\s+/g," ").trim();
+  const listTab = controls.find(el => buttonLabel(el)===listName);
   if (!listTab) throw Error("No encuentro el listado de favoritos «2026». No se ha leído ningún otro listado.");
-  const totalMatch=label(listTab).match(/\(([\d.]+)\)/), total=totalMatch?num(totalMatch[1]):null;
-  if (total===null) throw Error("Idealista no muestra el total del listado «2026»; no puedo validar una lectura segura.");
-  const active = el => {
-    const nodes=[el,el.closest("li"),el.parentElement].filter(Boolean);
-    return nodes.some(n=>n.getAttribute("aria-selected")==="true" || n.getAttribute("aria-current")==="page" || n.getAttribute("aria-pressed")==="true" || /(?:^|\s)(?:active|selected|current)(?:\s|$)/i.test(n.className?.baseVal || n.className || ""));
+  const selectedSummary=()=>{
+    const text=document.body?.innerText||"",match=text.match(new RegExp("(?:^|\\n)\\s*"+listName+"\\s*\\(\\s*([\\d.]+)\\s*\\)\\s*(?=\\n|$)","i"));
+    const map=document.querySelector("#map-view-button")?.href;
+    const listId=map?new URL(map).searchParams.get("favoritesListId"):null;
+    return listId&&match?{id:listId,total:num(match[1])}:null;
   };
-  if (!active(listTab)) { listTab.click(); await new Promise(resolve=>setTimeout(resolve,250)); }
+  if (!selectedSummary()) { listTab.click(); await new Promise(resolve=>setTimeout(resolve,250)); }
   for(let i=0;i<60;i++){
-    const current=[...document.querySelectorAll("button,a,[role=tab],[role=button]")].filter(visible)
-      .find(el=>new RegExp("^"+listName+"(?:\\s*\\(\\s*[\\d.]+\\s*\\))?$","i").test(label(el)));
-    if(current && active(current)) break;
+    if(selectedSummary()) break;
     if(i===59) throw Error("No se pudo confirmar que el listado «2026» está seleccionado. No se ha importado nada.");
     await new Promise(resolve=>setTimeout(resolve,250));
   }
   const pageRows = doc => {
     const rows = [];
     for (const card of doc.querySelectorAll("article")) {
+      const membership=(card.innerText||"").replace(/\s+/g," ");
+      if(!new RegExp("En\\s+\\d+\\s+listas?\\s*:\\s*"+listName+"\\b","i").test(membership)) continue;
       const links = [...card.querySelectorAll("a[href]")];
       const link = links.find(a => {
         const u = new URL(a.getAttribute("href"), home);
@@ -43,18 +44,13 @@ async function readFavorites(){
     }
     return rows;
   };
-  const selectedTotal=()=>{
-    const tab=[...document.querySelectorAll("button,a,[role=tab],[role=button]")].filter(visible)
-      .find(el=>new RegExp("^"+listName+"(?:\\s*\\(\\s*[\\d.]+\\s*\\))?$","i").test(label(el)) && active(el));
-    return num(label(tab)?.match(/\(([\d.]+)\)/)?.[1]||"");
-  };
   for(let i=0;i<60;i++){
-    const liveTotal=selectedTotal(),items=pageRows(document);
-    if(liveTotal===total && (total===0 || items.length)){
+    const summary=selectedSummary(),items=pageRows(document);
+    if(summary && (summary.total===0 || items.length)){
       const next=[...document.querySelectorAll("a[href]")].find(a=>
         /^\/usuario\/favoritos\/pagina-\d+\/?$/.test(new URL(a.href).pathname) &&
         (a.rel==="next" || /siguiente/i.test((a.getAttribute("aria-label")||"")+" "+a.textContent)));
-      return {total,items,next:next?.href||null,listName};
+      return {total:summary.total,items,next:next?.href||null,listName,listId:summary.id};
     }
     await new Promise(resolve=>setTimeout(resolve,250));
   }
