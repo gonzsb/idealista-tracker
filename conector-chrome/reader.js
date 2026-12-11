@@ -5,13 +5,19 @@ async function readFavorites(){
   const visible = el => !!el && !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
   const controls = [...document.querySelectorAll("#favorites-lists-tabs button")].filter(visible);
   const buttonLabel = el => [...(el?.childNodes||[])].filter(n=>n.nodeType===Node.TEXT_NODE).map(n=>n.textContent).join(" ").replace(/\s+/g," ").trim();
-  const listTab = controls.find(el => buttonLabel(el)===listName);
+  const fullButtonLabel = el => label(el).replace(/\s+/g," ").trim();
+  const listTab = controls.find(el => new RegExp("^"+listName+"(?:\\s*\\(\\s*[\\d.]+\\s*\\))?$","i").test(fullButtonLabel(el)) || buttonLabel(el)===listName);
   if (!listTab) throw Error("No encuentro el listado de favoritos «2026». No se ha leído ningún otro listado.");
+  const countLabel=[fullButtonLabel(listTab),buttonLabel(listTab),listTab.getAttribute("aria-label")||"",listTab.title||""]
+    .map(x=>x.replace(/\s+/g," ").trim()).find(x=>new RegExp("^"+listName+"\\s*(?:\\(\\s*[\\d.]+\\s*\\)|[\\d.]+)$","i").test(x));
+  const countMatch=countLabel?.match(new RegExp("^"+listName+"\\s*(?:\\(\\s*([\\d.]+)\\s*\\)|([\\d.]+))$","i"));
+  if(!countMatch) throw Error("Idealista no muestra el total de la lista «2026». No se ha importado nada.");
+  const listTotal=num(countMatch[1]||countMatch[2]);
   const selectedSummary=()=>{
     const text=document.body?.innerText||"",match=text.match(new RegExp("(?:^|\\n)\\s*"+listName+"\\s*\\(\\s*([\\d.]+)\\s*\\)\\s*(?=\\n|$)","i"));
     const map=document.querySelector("#map-view-button")?.href;
     const listId=map?new URL(map).searchParams.get("favoritesListId"):null;
-    return listId&&match?{id:listId,total:num(match[1])}:null;
+    return listId&&match&&num(match[1])===listTotal?{id:listId,total:listTotal}:null;
   };
   if (!selectedSummary()) { listTab.click(); await new Promise(resolve=>setTimeout(resolve,250)); }
   for(let i=0;i<60;i++){
@@ -22,6 +28,9 @@ async function readFavorites(){
   const pageRows = doc => {
     const rows = [];
     for (const card of doc.querySelectorAll("article")) {
+      // The list tabs can update before Idealista refreshes the cards. Keep
+      // only cards explicitly marked as belonging to 2026 on every page.
+      if(!new RegExp("\\bEn\\s+\\d+\\s+listas?\\s*:\\s*"+listName+"\\b","i").test((card.innerText||"").replace(/\s+/g," "))) continue;
       const links = [...card.querySelectorAll("a[href]")];
       const link = links.find(a => {
         const u = new URL(a.getAttribute("href"), home);
@@ -54,3 +63,4 @@ async function readFavorites(){
   }
   throw Error("No se pudo validar la lectura del listado «2026». Comprueba que siga seleccionado en Idealista.");
 }
+
