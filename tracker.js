@@ -76,7 +76,7 @@ function showDetail(row) {
   $("detail").showModal();
 }
 function showComparison() {
-  const content=$("detail-body"), rows=picked.size>=2?state.items.filter(r=>picked.has(Tracker.key(r))):visible;
+  const content=$("detail-body"), selected=state.items.filter(r=>picked.has(Tracker.key(r))&&r.active), rows=(selected.length>=2?selected:visible).slice(0,4);
   const wrapper=el("div",null,"scroll"), table=el("table"), head=el("tr");
   head.append(el("th","Criterio"),...rows.map(r=>el("th",r.title)));table.append(head);
   for (const [label,format] of [
@@ -92,7 +92,7 @@ function showComparison() {
     for (const row of rows) {const td=el("td");td.append(format(row));tr.append(td);}
     table.append(tr);
   }
-  wrapper.append(table);content.replaceChildren(el("h2","Comparar viviendas"),el("p","Los datos sin lectura registrada son provisionales y deben verificarse en Idealista."),wrapper);$("detail").showModal();
+  wrapper.append(table);content.replaceChildren(el("h2","Comparar viviendas"),el("p","Comparativa de hasta cuatro viviendas. Los datos sin lectura registrada son provisionales y deben verificarse en Idealista."),wrapper);$("detail").showModal();
 }
 function drawList() {
   const filter=$("filter").value, needle=norm($("search").value.trim()), sort=$("sort").value;
@@ -105,14 +105,16 @@ function drawList() {
     return sort==="high"?vb-va:va-vb;
   });
   const list=$("list");list.replaceChildren();$("results").textContent=visible.length+" "+(visible.length===1?"resultado":"resultados");
-  $("compare").disabled=visible.length<2&&picked.size<2;$("compare").textContent=picked.size>=2?"Comparar ("+picked.size+")":"Comparar todos ("+visible.length+")";$("csv").disabled=!visible.length;
+  const chosen=state.items.filter(r=>r.active&&picked.has(Tracker.key(r))).length;
+  $("compare").disabled=chosen<2&&visible.length<2;
+  $("compare").textContent=chosen>=2?"Comparar ("+chosen+"/4)":"Comparar "+Math.min(visible.length,4)+(visible.length>4?" primeros":"")+" (máx. 4)";$("csv").disabled=!visible.length;
   if (!visible.length) {
     list.append(blank(state.at?"Ninguna vivienda coincide con esta vista.":"Pulsa «Actualizar favoritos» para traer tu selección de Idealista."));return;
   }
   for (const r of visible) {
     const k=Tracker.key(r), row=el("div",null,"row"), check=el("input");
-    check.type="checkbox";check.checked=picked.has(k);check.disabled=false;
-    check.setAttribute("aria-label","Comparar "+r.title);check.onchange=()=>{check.checked?picked.add(k):picked.delete(k);drawList();};
+    check.type="checkbox";check.checked=picked.has(k);check.disabled=!check.checked&&chosen>=4;
+    check.setAttribute("aria-label","Comparar "+r.title);check.onchange=()=>{if(check.checked&&chosen<4)picked.add(k);else if(!check.checked)picked.delete(k);drawList();};
     const house=el("div",null,"house"), amount=el("div",null,"amount");
     house.append(button(r.title,()=>showDetail(r),""),el("small",meta(r)||"Ref. "+r.id));
     amount.append(el("b",price(r)));const delta=Tracker.change(r);
@@ -190,7 +192,7 @@ window.addEventListener("tracker-import",async event=>{
   const old=readState(),known=new Set(old.items.map(Tracker.key));
   const ok=await ingest(snapshot);
   if(ok){const added=snapshot.items.filter(r=>!known.has(Tracker.key(r))).length;
-   $("notice").textContent="Actualización completada · "+snapshot.total+" favoritos · "+added+" nuevos.";result="ok";}
+   $("notice").textContent="Actualización completada · "+snapshot.total+" favoritos de «2026» · "+added+" nuevos.";result="ok";}
  }catch(error){$("notice").textContent="No se ha actualizado la selección. "+error.message}
  window.dispatchEvent(new CustomEvent("tracker-import-result",{detail:result}));
 });
