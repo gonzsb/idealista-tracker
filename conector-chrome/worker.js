@@ -14,7 +14,14 @@ async function handle(msg,sender){
  }
  if(!sender.url.startsWith(home))return;
  const job=(await session.get(key(id)))[key(id)];
- if(!job||job.url!==sender.url||job.until<Date.now())return;
+ if(!job||job.until<Date.now())return;
+ if(job.url!==sender.url){
+  const expected=new URL(job.url),current=new URL(sender.url);
+  const selected2026=job.items.length===0&&expected.pathname==="/usuario/favoritos/"&&!expected.search&&
+   current.origin===expected.origin&&current.pathname===expected.pathname&&current.searchParams.has("favoritesListId");
+  if(!selected2026)return;
+  job.url=sender.url;await session.set({[key(id)]:job});
+ }
  if(msg.action==="ready")return {read:true};
  if(msg.action==="result"){
   let payload,error=msg.error;

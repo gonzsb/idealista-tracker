@@ -22,8 +22,6 @@ async function readFavorites(){
   const pageRows = doc => {
     const rows = [];
     for (const card of doc.querySelectorAll("article")) {
-      const membership=(card.innerText||"").replace(/\s+/g," ");
-      if(!new RegExp("En\\s+\\d+\\s+listas?\\s*:\\s*"+listName+"\\b","i").test(membership)) continue;
       const links = [...card.querySelectorAll("a[href]")];
       const link = links.find(a => {
         const u = new URL(a.getAttribute("href"), home);
