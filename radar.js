@@ -91,89 +91,93 @@
     return {score:base,coverage:Math.round(baseWeight*100),fails:result.fails,unknown:result.unknown};
   };
 
-  function favoritesChart({body,add,addButton,favorites,data,zone,onZone,open}) {
+  function favoritesChart({body,add,addButton,favorites,data,zone,onZone}) {
     const homes=favorites.filter(r=>r.active&&r.type==="inmueble"&&!r.from);
     const plotted=homes.filter(r=>r.price>0&&r.size>0);
     const labelsFor=new Map(homes.map(r=>[r.type+"/"+r.id,data(r)?.zone||zone(r)||"Sin barrio asignado"]));
     const neighborhoods=[...new Set(labelsFor.values())].sort((a,b)=>a==="Sin barrio asignado"?1:b==="Sin barrio asignado"?-1:a.localeCompare(b,"es"));
-    const calc=r=>r.price/r.size;
-    const items=plotted.map(r=>({row:r,zone:labelsFor.get(r.type+"/"+r.id),unit:calc(r)}));
+    const items=plotted.map(r=>({row:r,zone:labelsFor.get(r.type+"/"+r.id),unit:r.price/r.size}));
     const panel=add(body,"section",null,"radar-price-panel");
-    add(panel,"h3","Panorama de favoritos por barrio");
-    add(panel,"p","Cada punto es una vivienda favorita activa: eje horizontal = precio anunciado; eje vertical = €/m² calculado con la superficie que muestra la ficha. Esa superficie no siempre es la útil.","sub");
+    add(panel,"h3","Favoritos · precio por barrio");
+    add(panel,"p","Un único diagrama reúne todos los pisos favoritos activos. Cada color representa una subdivisión del mapa de Idealista; precio anunciado en horizontal y €/m² anunciado en vertical. La ficha no siempre distingue superficie útil de construida.","sub");
     const stats=add(panel,"div",null,"radar-summary");
-    for(const [label,value] of [["Favoritos de vivienda",homes.length],["En el diagrama",plotted.length],["Sin precio o superficie",homes.length-plotted.length]]){
+    for(const [label,value] of [["Pisos favoritos",homes.length],["En el diagrama",plotted.length],["Pendientes de precio o superficie",homes.length-plotted.length]]){
       const cell=add(stats,"div");add(cell,"small",label);add(cell,"strong",String(value));
     }
-    const bar=add(panel,"div",null,"radar-chart-controls"),lbl=add(bar,"label","Barrio");
-    const select=document.createElement("select"),all=document.createElement("option");all.value="*";all.textContent="Todos los barrios";select.append(all);
+    const bar=add(panel,"div",null,"radar-chart-controls"),lbl=add(bar,"label","Subdivisión");
+    const select=document.createElement("select"),all=document.createElement("option");all.value="*";all.textContent="Todas";select.append(all);
     neighborhoods.forEach(name=>{const o=document.createElement("option");o.value=name;o.textContent=name;select.append(o)});
     lbl.append(select);bar.append(lbl);
+    const legend=add(panel,"div",null,"radar-legend");
     const chart=add(panel,"div",null,"radar-chart-scroll");
     const summary=add(panel,"div",null,"scroll"),table=add(summary,"table"),thead=add(table,"tr");
-    ["Barrio","Viviendas","Mediana €/m²","Mediana de precio"].forEach(x=>add(thead,"th",x));
+    ["Subdivisión","Pisos","Mediana €/m²","Mediana de precio"].forEach(x=>add(thead,"th",x));
     for(const name of neighborhoods){
       const group=items.filter(x=>x.zone===name),tr=add(table,"tr");
       add(tr,"td",name);add(tr,"td",String(group.length));add(tr,"td",group.length?money(median(group.map(x=>x.unit)))+"/m²":"—");
       add(tr,"td",group.length?money(median(group.map(x=>x.row.price))):"—");
     }
-    const ns="http://www.w3.org/2000/svg",palette=["#1d6c61","#326f99","#a16037","#705da0","#66822d","#a24765","#347b81","#7a6942"];
+    const zoneOptions=["Chamartín","El Viso","Hispanoamérica","Nueva España","Prosperidad","Pinar del Rey","Hortaleza","Canillas","Piovera","Arturo Soria","Ciudad Lineal","Pueblo Nuevo","San Blas-Canillejas","Salamanca","Retiro","Moratalaz"];
+    const palette=["#176d5b","#3479b7","#bd5c2c","#7456a2","#759629","#bd3c63","#2b8290","#9a7424","#4566a8","#a04f7d","#4c8748","#c47a32","#375c70","#a14848","#6483a2","#795c3f","#54806c","#9a5d38"];
+    const fixedColors=new Map(zoneOptions.map((name,i)=>[name,palette[i%palette.length]]));
+    const colorFor=name=>{
+      if(name==="Sin barrio asignado")return "#9aa7a4";
+      if(fixedColors.has(name))return fixedColors.get(name);
+      let h=0;for(const c of name)h=(h*31+c.charCodeAt(0))>>>0;
+      return palette[h%palette.length];
+    };
+    neighborhoods.forEach(name=>{
+      const chip=add(legend,"button",null,"radar-legend-item");
+      const swatch=add(chip,"span",null,"radar-swatch");swatch.style.backgroundColor=colorFor(name);
+      add(chip,"span",name+" · "+items.filter(x=>x.zone===name).length);
+      chip.onclick=()=>{select.value=select.value===name?"*":name;draw()};
+    });
+    const ns="http://www.w3.org/2000/svg";
     const svgEl=(tag,attrs={},text=null)=>{const n=document.createElementNS(ns,tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,String(v));if(text!=null)n.textContent=text;return n};
     const draw=()=>{
-      chart.replaceChildren();const selected=select.value;
-      const names=selected==="*"?neighborhoods:[selected],groups=names.map(name=>({name,points:items.filter(x=>x.zone===name)})).filter(x=>x.points.length);
-      if(!groups.length){add(chart,"p","No hay favoritos con precio y superficie anunciados en este barrio.","radar-empty");return;}
-      const width=980,left=178,right=70,top=22,rowH=86,bottom=38,height=top+groups.length*rowH+bottom;
+      chart.replaceChildren();const selected=select.value,points=selected==="*"?items:items.filter(x=>x.zone===selected);
+      if(!points.length){add(chart,"p","No hay favoritos con precio y superficie anunciados en esta subdivisión.","radar-empty");return;}
+      const width=1000,height=570,left=88,right=112,top=48,bottom=62;
       const prices=items.map(x=>x.row.price),units=items.map(x=>x.unit);
       const pMin=Math.min(...prices),pMax=Math.max(...prices),uMin=Math.min(...units),uMax=Math.max(...units);
-      const px=v=>left+(pMax===pMin ? .5 : (v-pMin)/(pMax-pMin))*(width-left-right);
-      const py=(v,y)=>y+rowH-20-(uMax===uMin ? .5 : (v-uMin)/(uMax-uMin))*(rowH-31);
-      const svg=svgEl("svg",{viewBox:"0 0 "+width+" "+height,role:"img","aria-label":"Diagrama de dispersión de precio por metro cuadrado, segmentado por barrio"});
-      svg.append(svgEl("text",{x:left,y:12,class:"radar-axis-title"},"Precio anunciado →"));
-      svg.append(svgEl("text",{x:8,y:12,class:"radar-axis-title"},"Barrio · viviendas"));
-      groups.forEach((g,index)=>{
-        const y=top+index*rowH,color=palette[neighborhoods.indexOf(g.name)%palette.length];
-        svg.append(svgEl("rect",{x:left,y:y+3,width:width-left-right,height:rowH-12,rx:5,fill:index%2?"#f8faf8":"#f2f6f3"}));
-        for(let tick=0;tick<=4;tick++){
-          const x=left+(width-left-right)*tick/4;
-          svg.append(svgEl("line",{x1:x,y1:y+6,x2:x,y2:y+rowH-15,stroke:"#dce6e2","stroke-width":1}));
-        }
-        for(let tick=0;tick<=2;tick++){
-          const gy=y+rowH-20-(rowH-31)*tick/2,value=uMin+(uMax-uMin)*tick/2;
-          svg.append(svgEl("line",{x1:left,y1:gy,x2:width-right,y2:gy,stroke:"#e3eae6","stroke-width":1}));
-          if(index===0)svg.append(svgEl("text",{x:width-right+4,y:gy+3,class:"radar-y-tick"},money(value)));
-        }
-        const mid=y+rowH/2-4;
-        svg.append(svgEl("text",{x:8,y:mid,class:"radar-zone-label"},g.name));
-        svg.append(svgEl("text",{x:8,y:mid+15,class:"radar-zone-count"},g.points.length+" viviendas"));
-        g.points.forEach(({row,unit})=>{
-          const circle=svgEl("circle",{cx:px(row.price),cy:py(unit,y),r:5.5,fill:color,stroke:"#fff","stroke-width":1.5,tabindex:0,role:"button"});
-          circle.append(svgEl("title",{},row.title+" · "+money(row.price)+" · "+row.size+" m² anunciados · "+money(unit)+"/m²"));
-          circle.addEventListener("click",()=>open(row,"Analista"));
-          circle.addEventListener("keydown",event=>{if(event.key==="Enter"||event.key===" "){event.preventDefault();open(row,"Analista")}});
-          svg.append(circle);
-        });
-      });
-      const axisY=top+groups.length*rowH;
+      const plotW=width-left-right,plotH=height-top-bottom;
+      const px=v=>left+(pMax===pMin ? .5 : (v-pMin)/(pMax-pMin))*plotW;
+      const py=v=>top+plotH-(uMax===uMin ? .5 : (v-uMin)/(uMax-uMin))*plotH;
+      const svg=svgEl("svg",{viewBox:"0 0 "+width+" "+height,role:"img","aria-label":"Diagrama de dispersión único de precio y precio por metro cuadrado, coloreado por subdivisión de Idealista"});
+      svg.append(svgEl("text",{x:left,y:20,class:"radar-axis-title"},"Precio anunciado →"));
       for(let tick=0;tick<=4;tick++){
-        const value=pMin+(pMax-pMin)*tick/4,x=left+(width-left-right)*tick/4;
-        svg.append(svgEl("text",{x,y:axisY+15,class:"radar-tick","text-anchor":tick===0?"start":tick===4?"end":"middle"},money(value)));
+        const x=left+plotW*tick/4,v=pMin+(pMax-pMin)*tick/4;
+        svg.append(svgEl("line",{x1:x,y1:top,x2:x,y2:top+plotH,stroke:"#e1e9e5","stroke-width":1}));
+        svg.append(svgEl("text",{x,y:height-27,class:"radar-tick","text-anchor":tick===0?"start":tick===4?"end":"middle"},money(v)));
+        const y=top+plotH-plotH*tick/4,u=uMin+(uMax-uMin)*tick/4;
+        svg.append(svgEl("line",{x1:left,y1:y,x2:left+plotW,y2:y,stroke:"#e1e9e5","stroke-width":1}));
+        svg.append(svgEl("text",{x:left-9,y:y+4,class:"radar-tick","text-anchor":"end"},money(u)));
       }
-      svg.append(svgEl("text",{x:9,y:height/2,class:"radar-axis-vertical",transform:"rotate(-90 9 "+(height/2)+")"},"€/m² anunciado"));
+      svg.append(svgEl("text",{x:10,y:height/2,class:"radar-axis-vertical",transform:"rotate(-90 10 "+(height/2)+")"},"€/m² según superficie anunciada"));
+      points.forEach(({row,zone:zoneName,unit})=>{
+        const link=Tracker.link(row),circle=svgEl("circle",{cx:px(row.price),cy:py(unit),r:6,fill:colorFor(zoneName),stroke:"#fff","stroke-width":1.6,tabindex:0,role:"link",style:"cursor:pointer"});
+        circle.append(svgEl("title",{},row.title+" · "+money(row.price)+" · "+row.size+" m² anunciados · "+money(unit)+"/m² · "+zoneName+" · Abrir anuncio"));
+        const open=()=>window.open(link,"_blank","noopener,noreferrer");
+        circle.addEventListener("click",open);
+        circle.addEventListener("keydown",event=>{if(event.key==="Enter"||event.key===" "){event.preventDefault();open()}});
+        svg.append(circle);
+      });
       chart.append(svg);
     };
     select.onchange=draw;draw();
     const missing=homes.filter(r=>labelsFor.get(r.type+"/"+r.id)==="Sin barrio asignado");
     if(missing.length){
-      add(panel,"h4","Asignar barrio a favoritos sin clasificar · "+missing.length);
-      missing.slice(0,30).forEach(r=>{
-        const row=add(panel,"div",null,"radar-zone-edit"),name=add(row,"span",r.title),input=document.createElement("input"),save=addButton("Guardar barrio",()=>{const v=input.value.trim();if(v)onZone(r,v)},"quiet");
-        input.type="text";input.maxLength=100;input.placeholder="Nombre del barrio";row.append(input,save);
+      add(panel,"h4","Asignar subdivisión a favoritos sin clasificar · "+missing.length);
+      missing.forEach(r=>{
+        const row=add(panel,"div",null,"radar-zone-edit"),name=add(row,"span",r.title),selectZone=document.createElement("select"),blank=document.createElement("option");
+        blank.value="";blank.textContent="Selecciona una subdivisión";selectZone.append(blank);
+        zoneOptions.forEach(z=>{const o=document.createElement("option");o.value=z;o.textContent=z;selectZone.append(o)});
+        const other=document.createElement("input");other.type="text";other.maxLength=100;other.placeholder="Otra (opcional)";
+        const save=addButton("Guardar",()=>{const value=other.value.trim()||selectZone.value;if(value)onZone(r,value)},"quiet");
+        row.append(name,selectZone,other,save);
       });
-      if(missing.length>30)add(panel,"p","Se muestran los primeros 30 sin barrio asignado.","sub");
     }
   }
-
   function render({body,add,button,favorites,data,zone,onZone,open}) {
     const store=read();
     add(body,"h3","Radar de candidatos");
