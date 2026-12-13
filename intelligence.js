@@ -19,7 +19,7 @@ document.querySelector(".stats").after(root);
 const body=root.querySelector("#intel-body"),tabs=root.querySelector("nav");
 const fold=button("☰ Secciones",()=>{root.classList.toggle("collapsed");fold.setAttribute("aria-expanded",String(!root.classList.contains("collapsed")))});
 fold.setAttribute("aria-expanded","true");root.querySelector(".intel-head").prepend(fold);
-const modules=["Resumen","Decisiones","Favoritos","Ranking","Comparador","Mercado","Price Tracker","Mapa","Simulador","Analista","Pipeline","Calidad","Scoring"];
+const modules=["Resumen","Decisiones","Favoritos","Radar","Ranking","Comparador","Mercado","Price Tracker","Mapa","Simulador","Analista","Pipeline","Calidad","Scoring"];
 let current="Resumen", chosen=null;
 const navLabels={"Price Tracker":"Evolución de precios",Pipeline:"Seguimiento",Scoring:"Modelo de scoring",Calidad:"Calidad de datos"};
 const navGroups={Resumen:"Mi espacio",Mercado:"Inteligencia",Pipeline:"Gestión"};
@@ -54,6 +54,7 @@ const openRow=(r,m)=>{chosen=Tracker.key(r);current=m;draw()};
 const set=(key,v)=>{cfg.decisions={...cfg.decisions,[key]:v};save();draw()};
 if(current==="Resumen"){drawMadridOverview({body,rows:active(),zone,median,button,add,showDetail,score,options:opts(),set,open:m=>{current=m;draw()}});}
 if(current==="Decisiones")drawDecisionView({body,add,button,rows:state.items,data,score,zone,median,table,field,openRow,options:opts(),set});
+if(current==="Radar")IdealistaRadar.render({body,add,button,favorites:state.items,data,zone,onZone:(r,v)=>{patch(r,"zone",v);draw()},open:openRow});
 
 if(current==="Ranking"){add(body,"p","Puntuación conservadora: los criterios desconocidos no aportan puntos. Cobertura separada. No equivale a tasación.","sub");table(["Vivienda","Precio","€/m²","Distancia","Conservador","Observado","Intervalo posible","Cobertura"],active().filter(r=>r.type==='inmueble'&&!r.from).map(r=>({r,s:score(r)})).sort((a,b)=>(b.s.score??-1)-(a.s.score??-1)).map(({r,s})=>[button(r.title,()=>{chosen=Tracker.key(r);current="Analista";draw()},"quiet"),price(r),fmt(unit(r)),s.km==null?"—":s.km.toFixed(2)+" km",s.score==null?"—":s.score.toFixed(1),s.coverage?(s.score*100/s.coverage).toFixed(1):"—",[(s.score||0).toFixed(0),((s.score||0)+100-s.coverage).toFixed(0)].join("–"),s.coverage.toFixed(0)+"%"]));}
 if(current==="Scoring"){const models={"Equilibrado":[25,15,15,15,10,10,10],"Calidad de vida":[15,20,15,20,10,15,5],"Valor económico":[40,5,10,5,15,5,20],"Máxima proximidad":[15,40,10,15,10,5,5],"Obra nueva":[20,15,10,15,15,20,5],"Reforma y creación de valor":[30,10,15,10,15,5,15]};
