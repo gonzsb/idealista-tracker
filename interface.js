@@ -9,6 +9,7 @@ const moduleSymbols={
  Analista:"M4 3h11l4 4v5 M15 3v5h4 M4 3v18h7 M7 11h4m-4 4h3 M20 17a4 4 0 1 1-8 0 4 4 0 0 1 8 0zm-1 3 3 3",
  Pipeline:"M3 4h18v16H3z M9 4v16m6-16v16 M5 8h2m4 2h2m4-3h2",
  Calidad:"M12 3l8 3v6c0 5-4 8-8 10-4-2-8-5-8-10V6z M8 12l3 3 5-6",
+ Radar:"M12 3a9 9 0 1 0 9 9 M12 7a5 5 0 1 0 5 5 M12 12l6-6",
  Scoring:"M3 6h9m5 0h4 M3 12h3m5 0h10 M3 18h11m5 0h2 M12 4v4m-6 2v4m8 2v4",
  sync:"M20 7v5h-5 M4 17v-5h5 M6 7a7 7 0 0 1 12-1l2 4 M4 14l2 4a7 7 0 0 0 12-1"
 };
