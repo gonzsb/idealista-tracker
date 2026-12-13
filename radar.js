@@ -123,7 +123,7 @@
       chart.replaceChildren();const selected=select.value;
       const names=selected==="*"?neighborhoods:[selected],groups=names.map(name=>({name,points:items.filter(x=>x.zone===name)})).filter(x=>x.points.length);
       if(!groups.length){add(chart,"p","No hay favoritos con precio y superficie anunciados en este barrio.","radar-empty");return;}
-      const width=980,left=178,right=18,top=22,rowH=86,bottom=38,height=top+groups.length*rowH+bottom;
+      const width=980,left=178,right=70,top=22,rowH=86,bottom=38,height=top+groups.length*rowH+bottom;
       const prices=items.map(x=>x.row.price),units=items.map(x=>x.unit);
       const pMin=Math.min(...prices),pMax=Math.max(...prices),uMin=Math.min(...units),uMax=Math.max(...units);
       const px=v=>left+(pMax===pMin ? .5 : (v-pMin)/(pMax-pMin))*(width-left-right);
@@ -137,6 +137,11 @@
         for(let tick=0;tick<=4;tick++){
           const x=left+(width-left-right)*tick/4;
           svg.append(svgEl("line",{x1:x,y1:y+6,x2:x,y2:y+rowH-15,stroke:"#dce6e2","stroke-width":1}));
+        }
+        for(let tick=0;tick<=2;tick++){
+          const gy=y+rowH-20-(rowH-31)*tick/2,value=uMin+(uMax-uMin)*tick/2;
+          svg.append(svgEl("line",{x1:left,y1:gy,x2:width-right,y2:gy,stroke:"#e3eae6","stroke-width":1}));
+          if(index===0)svg.append(svgEl("text",{x:width-right+4,y:gy+3,class:"radar-y-tick"},money(value)));
         }
         const mid=y+rowH/2-4;
         svg.append(svgEl("text",{x:8,y:mid,class:"radar-zone-label"},g.name));
