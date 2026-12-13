@@ -12,7 +12,7 @@
   const save = value => { localStorage.setItem(KEY, JSON.stringify(value)); };
   const norm = value => String(value || "").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().trim();
   const money = value => new Intl.NumberFormat("es-ES",{style:"currency",currency:"EUR",maximumFractionDigits:0}).format(value);
-  const number = value => Number.isFinite(Number(value)) ? Number(value) : null;
+  const number = value => value==null||value==="" ? null : Number.isFinite(Number(value)) ? Number(value) : null;
   const validate = row => {
     if (!row || typeof row !== "object" || !/^\d{5,12}$/.test(String(row.id)) ||
         !["inmueble","obra-nueva"].includes(row.type) || typeof row.title !== "string" || !row.title.trim())
@@ -52,7 +52,7 @@
     return a.length ? a[Math.floor((a.length-1)/2)] : null;
   };
   const historySimilarity = (r, liked, favorites, data) => {
-    const pool=liked.length ? liked : favorites;
+    const pool=[...favorites,...liked];
     const scores=[];
     const favRooms=pool.map(x=>Number(x.rooms)).filter(Number.isFinite);
     const typicalRooms=median(favRooms);
@@ -98,7 +98,7 @@
     for(const [label,value] of [["Historial usado",favorites.length+" favoritos históricos"],["Aprendizaje explícito",counts.yes+" interesados · "+counts.no+" descartados"],["Candidatos",store.items.length+" importados localmente"]]){
       const cell=add(top,"div");add(cell,"small",label);add(cell,"strong",value);
     }
-    add(body,"p","El modelo usa tus favoritos y las valoraciones de este navegador para estimar similitud. Los datos no salen de este dispositivo.","sub");
+    add(body,"p","El modelo usa los pisos que el tracker conserva como favoritos históricos (precio, habitaciones y zona si está anotada) y tus valoraciones para estimar similitud. Los datos no salen de este dispositivo.","sub");
     const notice=add(body,"div","Para descubrir anuncios nuevos hace falta una fuente con autorización de Idealista. Este módulo no rastrea ni descarga anuncios de Idealista por sí solo.","radar-note");
     const terms=add(notice,"a","Consultar condiciones de Idealista ↗");terms.href="https://www.idealista.com/ayuda/articulos/terminos-y-condiciones-generales-de-idealista/";terms.target="_blank";terms.rel="noopener noreferrer";
     const file=document.createElement("input");file.type="file";file.accept=".json,application/json";file.hidden=true;body.append(file);
