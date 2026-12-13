@@ -39,6 +39,7 @@
     if (r.floorLevel!=null && r.floorLevel>=3 && r.elevator===false) fails.push("tercera planta o superior sin ascensor");
     const unknown=[];
     if (r.totalAcquisition==null) unknown.push("coste total");
+    if (r.price==null) unknown.push("precio anunciado");
     if (r.usefulArea==null) unknown.push("m² útiles");
     if (r.rooms==null) unknown.push("habitaciones");
     if (r.parentsDriveMinutes==null) unknown.push("tiempo en coche");
