@@ -90,7 +90,86 @@
     if (base!=null && similarLiked!=null && similarPassed!=null) base=Math.max(0,Math.min(100,base+(similarLiked-similarPassed)*.12));
     return {score:base,coverage:Math.round(baseWeight*100),fails:result.fails,unknown:result.unknown};
   };
-  function render({body,add,button,favorites,data}) {
+
+  function favoritesChart({body,add,addButton,favorites,data,zone,onZone,open}) {
+    const homes=favorites.filter(r=>r.active&&r.type==="inmueble"&&!r.from);
+    const plotted=homes.filter(r=>r.price>0&&r.size>0);
+    const labelsFor=new Map(homes.map(r=>[r.type+"/"+r.id,data(r)?.zone||zone(r)||"Sin barrio asignado"]));
+    const neighborhoods=[...new Set(labelsFor.values())].sort((a,b)=>a==="Sin barrio asignado"?1:b==="Sin barrio asignado"?-1:a.localeCompare(b,"es"));
+    const calc=r=>r.price/r.size;
+    const items=plotted.map(r=>({row:r,zone:labelsFor.get(r.type+"/"+r.id),unit:calc(r)}));
+    const panel=add(body,"section",null,"radar-price-panel");
+    add(panel,"h3","Panorama de favoritos por barrio");
+    add(panel,"p","Cada punto es una vivienda favorita activa: eje horizontal = precio anunciado; eje vertical = €/m² calculado con la superficie que muestra la ficha. Esa superficie no siempre es la útil.","sub");
+    const stats=add(panel,"div",null,"radar-summary");
+    for(const [label,value] of [["Favoritos de vivienda",homes.length],["En el diagrama",plotted.length],["Sin precio o superficie",homes.length-plotted.length]]){
+      const cell=add(stats,"div");add(cell,"small",label);add(cell,"strong",String(value));
+    }
+    const bar=add(panel,"div",null,"radar-chart-controls"),lbl=add(bar,"label","Barrio");
+    const select=document.createElement("select"),all=document.createElement("option");all.value="*";all.textContent="Todos los barrios";select.append(all);
+    neighborhoods.forEach(name=>{const o=document.createElement("option");o.value=name;o.textContent=name;select.append(o)});
+    lbl.append(select);bar.append(lbl);
+    const chart=add(panel,"div",null,"radar-chart-scroll");
+    const summary=add(panel,"div",null,"scroll"),table=add(summary,"table"),thead=add(table,"tr");
+    ["Barrio","Viviendas","Mediana €/m²","Mediana de precio"].forEach(x=>add(thead,"th",x));
+    for(const name of neighborhoods){
+      const group=items.filter(x=>x.zone===name),tr=add(table,"tr");
+      add(tr,"td",name);add(tr,"td",String(group.length));add(tr,"td",group.length?money(median(group.map(x=>x.unit)))+"/m²":"—");
+      add(tr,"td",group.length?money(median(group.map(x=>x.row.price))):"—");
+    }
+    const ns="http://www.w3.org/2000/svg",palette=["#1d6c61","#326f99","#a16037","#705da0","#66822d","#a24765","#347b81","#7a6942"];
+    const svgEl=(tag,attrs={},text=null)=>{const n=document.createElementNS(ns,tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,String(v));if(text!=null)n.textContent=text;return n};
+    const draw=()=>{
+      chart.replaceChildren();const selected=select.value;
+      const names=selected==="*"?neighborhoods:[selected],groups=names.map(name=>({name,points:items.filter(x=>x.zone===name)})).filter(x=>x.points.length);
+      if(!groups.length){add(chart,"p","No hay favoritos con precio y superficie anunciados en este barrio.","radar-empty");return;}
+      const width=980,left=178,right=18,top=22,rowH=86,bottom=38,height=top+groups.length*rowH+bottom;
+      const prices=items.map(x=>x.row.price),units=items.map(x=>x.unit);
+      const pMin=Math.min(...prices),pMax=Math.max(...prices),uMin=Math.min(...units),uMax=Math.max(...units);
+      const px=v=>left+(pMax===pMin ? .5 : (v-pMin)/(pMax-pMin))*(width-left-right);
+      const py=(v,y)=>y+rowH-20-(uMax===uMin ? .5 : (v-uMin)/(uMax-uMin))*(rowH-31);
+      const svg=svgEl("svg",{viewBox:"0 0 "+width+" "+height,role:"img","aria-label":"Diagrama de dispersión de precio por metro cuadrado, segmentado por barrio"});
+      svg.append(svgEl("text",{x:left,y:12,class:"radar-axis-title"},"Precio anunciado →"));
+      svg.append(svgEl("text",{x:8,y:12,class:"radar-axis-title"},"Barrio · viviendas"));
+      groups.forEach((g,index)=>{
+        const y=top+index*rowH,color=palette[neighborhoods.indexOf(g.name)%palette.length];
+        svg.append(svgEl("rect",{x:left,y:y+3,width:width-left-right,height:rowH-12,rx:5,fill:index%2?"#f8faf8":"#f2f6f3"}));
+        for(let tick=0;tick<=4;tick++){
+          const x=left+(width-left-right)*tick/4;
+          svg.append(svgEl("line",{x1:x,y1:y+6,x2:x,y2:y+rowH-15,stroke:"#dce6e2","stroke-width":1}));
+        }
+        const mid=y+rowH/2-4;
+        svg.append(svgEl("text",{x:8,y:mid,class:"radar-zone-label"},g.name));
+        svg.append(svgEl("text",{x:8,y:mid+15,class:"radar-zone-count"},g.points.length+" viviendas"));
+        g.points.forEach(({row,unit})=>{
+          const circle=svgEl("circle",{cx:px(row.price),cy:py(unit,y),r:5.5,fill:color,stroke:"#fff","stroke-width":1.5,tabindex:0,role:"button"});
+          circle.append(svgEl("title",{},row.title+" · "+money(row.price)+" · "+row.size+" m² anunciados · "+money(unit)+"/m²"));
+          circle.addEventListener("click",()=>open(row,"Analista"));
+          circle.addEventListener("keydown",event=>{if(event.key==="Enter"||event.key===" "){event.preventDefault();open(row,"Analista")}});
+          svg.append(circle);
+        });
+      });
+      const axisY=top+groups.length*rowH;
+      for(let tick=0;tick<=4;tick++){
+        const value=pMin+(pMax-pMin)*tick/4,x=left+(width-left-right)*tick/4;
+        svg.append(svgEl("text",{x,y:axisY+15,class:"radar-tick","text-anchor":tick===0?"start":tick===4?"end":"middle"},money(value)));
+      }
+      svg.append(svgEl("text",{x:9,y:height/2,class:"radar-axis-vertical",transform:"rotate(-90 9 "+(height/2)+")"},"€/m² anunciado"));
+      chart.append(svg);
+    };
+    select.onchange=draw;draw();
+    const missing=homes.filter(r=>labelsFor.get(r.type+"/"+r.id)==="Sin barrio asignado");
+    if(missing.length){
+      add(panel,"h4","Asignar barrio a favoritos sin clasificar · "+missing.length);
+      missing.slice(0,30).forEach(r=>{
+        const row=add(panel,"div",null,"radar-zone-edit"),name=add(row,"span",r.title),input=document.createElement("input"),save=addButton("Guardar barrio",()=>{const v=input.value.trim();if(v)onZone(r,v)},"quiet");
+        input.type="text";input.maxLength=100;input.placeholder="Nombre del barrio";row.append(input,save);
+      });
+      if(missing.length>30)add(panel,"p","Se muestran los primeros 30 sin barrio asignado.","sub");
+    }
+  }
+
+  function render({body,add,button,favorites,data,zone,onZone,open}) {
     const store=read();
     add(body,"h3","Radar de candidatos");
     add(body,"p","Perfil activo: compra hasta 1.300.000 € en coste total · más de 60 m² útiles · 2–4 habitaciones · metro a ≤10 min andando · casa de tus padres a ≤20 min en coche. Desde tercera planta, ascensor obligatorio.","sub");
@@ -100,6 +179,7 @@
       const cell=add(top,"div");add(cell,"small",label);add(cell,"strong",value);
     }
     add(body,"p","El modelo usa los pisos que el tracker conserva como favoritos históricos (precio, habitaciones y zona si está anotada) y tus valoraciones para estimar similitud. Los datos no salen de este dispositivo.","sub");
+    favoritesChart({body,add,addButton:button,favorites,data,zone,onZone,open});
     const notice=add(body,"div","Para descubrir anuncios nuevos hace falta una fuente con autorización de Idealista. Este módulo no rastrea ni descarga anuncios de Idealista por sí solo.","radar-note");
     const terms=add(notice,"a","Consultar condiciones de Idealista ↗");terms.href="https://www.idealista.com/ayuda/articulos/terminos-y-condiciones-generales-de-idealista/";terms.target="_blank";terms.rel="noopener noreferrer";
     const file=document.createElement("input");file.type="file";file.accept=".json,application/json";file.hidden=true;body.append(file);
