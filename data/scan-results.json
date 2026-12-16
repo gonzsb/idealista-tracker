@@ -1,0 +1,3871 @@
+{
+  "schema": "vivienda-source-scan-v2",
+  "scannedAt": "2026-12-16T23:56:19.999608+00:00",
+  "policy": "Discovery evidence only. Human verification required; no availability, price or stock is inferred.",
+  "results": [
+    {
+      "sourceId": "metrovacesa",
+      "name": "Metrovacesa",
+      "url": "https://metrovacesa.com/promociones/madrid",
+      "checkedAt": "2026-12-16T23:56:19.999608+00:00",
+      "status": "ok",
+      "httpStatus": 200,
+      "contentType": "text/html",
+      "finalUrl": "https://metrovacesa.com/promociones/madrid",
+      "pageTitle": "Metrovacesa - Promociones en Madrid",
+      "metaEvidence": [
+        "La mejor selección de promociones de obra nueva en Madrid están en Metrovacesa. Ubicados en las mejores zonas de la ciudad. ¡Encuentra ya tu vivienda!",
+        "Metrovacesa - Promociones en Madrid",
+        "La mejor selección de promociones de obra nueva en Madrid están en Metrovacesa. Ubicados en las mejores zonas de la ciudad. ¡Encuentra ya tu vivienda!",
+        "Metrovacesa - Promociones en Madrid"
+      ],
+      "contentSha256": "164080f635b88ba57d9e151c0f1b5ce7cc4982ff8a520471b1e988b2cf7a6cb1",
+      "candidateLinks": [
+        {
+          "title": "Español",
+          "url": "https://metrovacesa.com/promociones/madrid",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Català",
+          "url": "https://metrovacesa.com/ca/promocions/madrid",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Promociones",
+          "url": "https://metrovacesa.com/promociones",
+          "evidenceType": "link"
+        },
+        {
+          "title": "A Coruña",
+          "url": "https://metrovacesa.com/promociones/a-coruna",
+          "evidenceType": "link"
+        },
+        {
+          "title": "A Coruña",
+          "url": "https://metrovacesa.com/promociones/a-coruna/a-coruna-capital",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Alicante",
+          "url": "https://metrovacesa.com/promociones/alicante",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Alicante/alacant",
+          "url": "https://metrovacesa.com/promociones/alicante/alicante-alacant",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Almería",
+          "url": "https://metrovacesa.com/promociones/almeria",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Pulpí",
+          "url": "https://metrovacesa.com/promociones/almeria/pulpi",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Asturias",
+          "url": "https://metrovacesa.com/promociones/asturias",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Oviedo",
+          "url": "https://metrovacesa.com/promociones/asturias/oviedo",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Barcelona",
+          "url": "https://metrovacesa.com/promociones/barcelona",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Arenys de Mar",
+          "url": "https://metrovacesa.com/promociones/barcelona/arenys-de-mar",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Barberà del Vallès",
+          "url": "https://metrovacesa.com/promociones/barcelona/barbera-del-valles",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Barcelona",
+          "url": "https://metrovacesa.com/promociones/barcelona/barcelona-capital",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Castellar del Vallès",
+          "url": "https://metrovacesa.com/promociones/barcelona/castellar-del-valles",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Manresa",
+          "url": "https://metrovacesa.com/promociones/barcelona/manresa",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Mollet del Vallès",
+          "url": "https://metrovacesa.com/promociones/barcelona/mollet-del-valles",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Prat de Llobregat",
+          "url": "https://metrovacesa.com/promociones/barcelona/prat-de-llobregat",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Sabadell",
+          "url": "https://metrovacesa.com/promociones/barcelona/sabadell",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Sitges",
+          "url": "https://metrovacesa.com/promociones/barcelona/stges",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Terrassa",
+          "url": "https://metrovacesa.com/promociones/barcelona/terrassa",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Cádiz",
+          "url": "https://metrovacesa.com/promociones/cadiz",
+          "evidenceType": "link"
+        },
+        {
+          "title": "La Alcaidesa",
+          "url": "https://metrovacesa.com/promociones/cadiz/la-alcaidesa",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Tarifa",
+          "url": "https://metrovacesa.com/promociones/cadiz/tarifa",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Castellón",
+          "url": "https://metrovacesa.com/promociones/castellon",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Avenida Enrique Jimeno",
+          "url": "https://metrovacesa.com/promociones/castellon/avenida-enrique-gimeno",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Castellón de la Plana",
+          "url": "https://metrovacesa.com/promociones/castellon/castellon-de-la-plana",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Girona",
+          "url": "https://metrovacesa.com/promociones/girona",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Castell-Platja d’Aro",
+          "url": "https://metrovacesa.com/promociones/girona/castell-platja-daro",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Granada",
+          "url": "https://metrovacesa.com/promociones/granada",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Granada",
+          "url": "https://metrovacesa.com/promociones/granada/granada-capital",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Illes Balears",
+          "url": "https://metrovacesa.com/promociones/illes-balears",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Palma de Mallorca",
+          "url": "https://metrovacesa.com/promociones/illes-balears/palma-de-mallorca",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Lleida",
+          "url": "https://metrovacesa.com/promociones/lleida",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Lleida",
+          "url": "https://metrovacesa.com/promociones/lleida/lleida-capital",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Getafe",
+          "url": "https://metrovacesa.com/promociones/madrid/getafe",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Madrid",
+          "url": "https://metrovacesa.com/promociones/madrid/madrid-capital",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Pozuelo",
+          "url": "https://metrovacesa.com/promociones/madrid/pozuelo",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Valdecarros",
+          "url": "https://metrovacesa.com/promociones/madrid/valdecarros",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Málaga",
+          "url": "https://metrovacesa.com/promociones/malaga",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Benahavís",
+          "url": "https://metrovacesa.com/promociones/malaga/benahavis",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Casares",
+          "url": "https://metrovacesa.com/promociones/malaga/casares",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Estepona",
+          "url": "https://metrovacesa.com/promociones/malaga/estepona",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Málaga",
+          "url": "https://metrovacesa.com/promociones/malaga/malaga-capital",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Manilva",
+          "url": "https://metrovacesa.com/promociones/malaga/manilva",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Marbella",
+          "url": "https://metrovacesa.com/promociones/malaga/marbella",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Mijas",
+          "url": "https://metrovacesa.com/promociones/malaga/mijas",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Murcia",
+          "url": "https://metrovacesa.com/promociones/murcia",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Murcia",
+          "url": "https://metrovacesa.com/promociones/murcia/murcia-capital",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Pontevedra",
+          "url": "https://metrovacesa.com/promociones/pontevedra",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Pontevedra ciudad",
+          "url": "https://metrovacesa.com/promociones/pontevedra/pontevedra-capital",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Sevilla",
+          "url": "https://metrovacesa.com/promociones/sevilla",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Dos Hermanas",
+          "url": "https://metrovacesa.com/promociones/sevilla/dos-hermanas",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Sevilla",
+          "url": "https://metrovacesa.com/promociones/sevilla/sevilla-capital",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Tarragona",
+          "url": "https://metrovacesa.com/promociones/tarragona",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Torredembarra",
+          "url": "https://metrovacesa.com/promociones/tarragona/torredembarra",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Tenerife",
+          "url": "https://metrovacesa.com/promociones/tenerife",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Adeje",
+          "url": "https://metrovacesa.com/promociones/tenerife/adeje",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Arico",
+          "url": "https://metrovacesa.com/promociones/tenerife/arico",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Valencia",
+          "url": "https://metrovacesa.com/promociones/valencia",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Alboraya",
+          "url": "https://metrovacesa.com/promociones/valencia/alboraya",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Puig",
+          "url": "https://metrovacesa.com/promociones/valencia/puig",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Quart de Poblet",
+          "url": "https://metrovacesa.com/promociones/valencia/quart-de-poblet",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Sagunto/sagunt",
+          "url": "https://metrovacesa.com/promociones/valencia/sagunto-sagunt",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Valencia",
+          "url": "https://metrovacesa.com/promociones/valencia/valencia-capital",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Valladolid",
+          "url": "https://metrovacesa.com/promociones/valladolid",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Promoción destacada",
+          "url": "https://metrovacesa.com/promociones/madrid/madrid-capital/alyssa-los-cerros-f1",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Viviendas Sostenibles",
+          "url": "https://metrovacesa.com/sostenibilidad/compromiso-con-la-vivienda-sostenible",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Ventana a la sostenibilidad",
+          "url": "https://metrovacesa.com/sostenibilidad/videos-sostenibilidad-en-las-promociones",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Saber más 135",
+          "url": "https://metrovacesa.com/sostenibilidad/videos-sostenibilidad-en-las-promociones/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Ver promoción 135",
+          "url": "https://metrovacesa.com/promociones/madrid/madrid-capital/zinnia-los-cerros-f2",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Ver promoción 135",
+          "url": "https://metrovacesa.com/promociones/madrid/madrid-capital/mesena-82-fase-2-madrid",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Ver promoción 135",
+          "url": "https://metrovacesa.com/promociones/madrid/madrid-capital/mesena-82",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Ver promoción 135",
+          "url": "https://metrovacesa.com/promociones/madrid/madrid-capital/mesena-80",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Futuras promociones",
+          "url": "https://metrovacesa.com/la-casa-que-eres",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Metrovacesa - Promociones en Madrid",
+          "url": "https://metrovacesa.com/promociones/madrid",
+          "evidenceType": "json-ld"
+        },
+        {
+          "title": "Promociones",
+          "url": "https://metrovacesa.com/promociones/madrid",
+          "evidenceType": "json-ld"
+        }
+      ],
+      "jsonLdEvidence": [
+        {
+          "type": "Organization",
+          "name": "Metrovacesa",
+          "url": "https://metrovacesa.com/"
+        },
+        {
+          "type": "WebSite",
+          "name": "Metrovacesa",
+          "url": "https://metrovacesa.com/"
+        },
+        {
+          "type": "WebPage",
+          "name": "Metrovacesa - Promociones en Madrid",
+          "url": "https://metrovacesa.com/promociones/madrid",
+          "description": "La mejor selección de promociones de obra nueva en Madrid están en Metrovacesa. Ubicados en las mejores zonas de la ciudad. ¡Encuentra ya tu vivienda!"
+        },
+        {
+          "type": "BreadcrumbList",
+          "url": "https://metrovacesa.com/promociones/madrid#breadcrumb"
+        },
+        {
+          "type": "ListItem",
+          "name": "Inicio"
+        },
+        {
+          "type": "ListItem",
+          "name": "Promociones"
+        },
+        {
+          "type": "ListItem",
+          "name": "Madrid"
+        }
+      ],
+      "keywordEvidence": [
+        "Metrovacesa - Promociones en Madrid window.dataLayer = window.dataLayer || []; (function(){const gtmPageType = \"promociones\"; const gtmLanguage = \"es\"; (function () { var pa",
+        "nes en Madrid window.dataLayer = window.dataLayer || []; (function(){const gtmPageType = \"promociones\"; const gtmLanguage = \"es\"; (function () { var payload = { language: gtmLanguage }; if (gtmPageType) payload.page_type = gtmPageType; window.dataLa",
+        "p:Math.max(0,l),behavior:`smooth`}),history.replaceState(null,``,t)}}}); Tu área personal Promociones Locales Diseña tu hogar Sostenibilidad Conoce Metrovacesa Blog Tu área personal Promociones A Coruña A Coruña Alicante Alicante/alacant Almería Pul",
+        "omociones Locales Diseña tu hogar Sostenibilidad Conoce Metrovacesa Blog Tu área personal Promociones A Coruña A Coruña Alicante Alicante/alacant Almería Pulpí Asturias Oviedo Barcelona Arenys de Mar Barberà del Vallès Barcelona Castellar del Vallès",
+        "ife Adeje Arico Valencia Alboraya Puig Quart de Poblet Sagunto/sagunt Valencia Valladolid Promoción destacada document.addEventListener(`click`,function(e){let t=(e?.target)?.closest(`a[data-scroll-overflow][href^=\"#\"]`);if(t){let n=t.getAttribute(`",
+        "rrollo Urbano Sostenible Líneas de Acción Desarrollo Urbano Sostenible El Barrio Que Eres Viviendas Sostenibles Compromiso con la vivienda sostenible Líneas de Acción de Edificación Sostenible Ventana a la sostenibilidad Calculadora de eficiencia en",
+        "Adeje Arico Valencia Alboraya Puig Quart de Poblet Sagunto/sagunt Valencia Valladolid 113 viviendas Madrid / Madrid Alyssa (Los Cerros F1) Desde 358.000€ + IVA Plurifamiliar 244 369 627 867 2-3 dormitorios 135 665 Desde 88,6m 2 Ver promoción 135 Gan",
+        "de 358.000€ + IVA Plurifamiliar 244 369 627 867 2-3 dormitorios 135 665 Desde 88,6m 2 Ver promoción 135 Gana 100€ diseñando el hogar de tus sueños Cuéntanos cómo es La Casa que Eres y gana una Tarjeta Regalo de 100€. Saber más 135 Encuentra tu próxi",
+        "List.toggle(`is-open`);s.setAttribute(`aria-expanded`,t?`true`:`false`)})}); × 135 Buscar Promoción Otros resultados (function() { 'use strict'; // Detectar si es una recarga de página usando sessionStorage const reloadKey = 'provincia_reload_' + wi",
+        "removeItem(reloadKey); const url = new URL(window.location.href); // Solo eliminar status_promocion y order en recarga const paramsToDelete = [ 'status_promocion', 'order' ]; // Eliminar solo status_promocion y order let hasChanges = false; paramsTo",
+        "f); // Solo eliminar status_promocion y order en recarga const paramsToDelete = [ 'status_promocion', 'order' ]; // Eliminar solo status_promocion y order let hasChanges = false; paramsToDelete.forEach(key => { if (url.searchParams.has(key)) { url.s",
+        "n recarga const paramsToDelete = [ 'status_promocion', 'order' ]; // Eliminar solo status_promocion y order let hasChanges = false; paramsToDelete.forEach(key => { if (url.searchParams.has(key)) { url.searchParams.delete(key); hasChanges = true; } }",
+        " marcar para detectar recargas futuras sessionStorage.setItem(reloadKey, 'true'); } })(); Obra nueva en Madrid document.querySelectorAll(`.page-hero`).forEach(e=>{if(!e.querySelector(`.page-hero__media`))return;let t=window.matchMedia(`(min-width: 99",
+        ",t.addEventListener(`change`,o),n.addEventListener(`change`,o)}); Descubre todas nuestras promociones Todas las provincias Todas las provincias A Coruña Alicante Almería Asturias Barcelona Cádiz Castellón Girona Granada Illes Balears Lleida Madrid M",
+        "ener('DOMContentLoaded', initModalButtons); } else { initModalButtons(); } })(); Inicio › Promociones › Madrid Estado de la promoción En venta 135 386 Inicio de construcción 135 Fin de construcción 135 318 Entrega de viviendas 135 287 Vendidas 135 ("
+      ]
+    },
+    {
+      "sourceId": "acciona",
+      "name": "Acciona Inmobiliaria",
+      "url": "https://inmobiliaria.acciona.com/promociones-viviendas/madrid/",
+      "checkedAt": "2026-12-16T23:56:19.999608+00:00",
+      "status": "ok",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "finalUrl": "https://inmobiliaria.acciona.com/promociones-viviendas/madrid/",
+      "pageTitle": "Promotora inmobiliaria Madrid. Promociones obra nueva",
+      "metaEvidence": [
+        "Promociones de obra nueva en Madrid con eficiencia energ&#xE9;tica, sello de sostenibilidad BREEAM y acabados de alta calidad. Promotora inmobiliaria en Madrid",
+        "Promotora inmobiliaria Madrid. Promociones obra nueva",
+        "Promociones de obra nueva en Madrid con eficiencia energ&#xE9;tica, sello de sostenibilidad BREEAM y acabados de alta calidad. Promotora inmobiliaria en Madrid",
+        "Promotora inmobiliaria Madrid. Promociones obra nueva"
+      ],
+      "contentSha256": "1aa5245f1fdf80fdb2395f4fc7f91dabba0ea2358fbdd824e1ba04c0c6e735f9",
+      "candidateLinks": [
+        {
+          "title": "Promociones viviendas",
+          "url": "https://inmobiliaria.acciona.com/promociones-viviendas/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "A Coruña",
+          "url": "https://inmobiliaria.acciona.com/promociones-viviendas/a-coruna/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Barcelona",
+          "url": "https://inmobiliaria.acciona.com/promociones-viviendas/barcelona/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Cádiz",
+          "url": "https://inmobiliaria.acciona.com/promociones-viviendas/cadiz/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Cantabria",
+          "url": "https://inmobiliaria.acciona.com/promociones-viviendas/cantabria/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Girona",
+          "url": "https://inmobiliaria.acciona.com/promociones-viviendas/girona/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Madrid",
+          "url": "https://inmobiliaria.acciona.com/promociones-viviendas/madrid/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Málaga",
+          "url": "https://inmobiliaria.acciona.com/promociones-viviendas/malaga/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Pamplona",
+          "url": "https://inmobiliaria.acciona.com/promociones-viviendas/pamplona/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Pontevedra",
+          "url": "https://inmobiliaria.acciona.com/promociones-viviendas/pontevedra/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Sevilla",
+          "url": "https://inmobiliaria.acciona.com/promociones-viviendas/sevilla/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Valencia",
+          "url": "https://inmobiliaria.acciona.com/promociones-viviendas/valencia/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Vizcaya",
+          "url": "https://inmobiliaria.acciona.com/promociones-viviendas/vizcaya/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Conoce más en profundidad Nuevo Puerta de Hierro",
+          "url": "https://inmobiliaria.acciona.com/promociones-viviendas/madrid/nuevo-puerta-de-hierro/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Natura Torrelodones",
+          "url": "https://inmobiliaria.acciona.com/promociones-viviendas/madrid/natura-torrelodones/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Próximo lanzamiento Tu espacio de vida - La Solana, Madrid La Solana Moraleja Descubre más",
+          "url": "https://inmobiliaria.acciona.com/promociones-viviendas/madrid/la-solana/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Promociones de viviendas",
+          "url": "https://inmobiliaria.acciona.com/promociones-viviendas/",
+          "evidenceType": "json-ld"
+        }
+      ],
+      "jsonLdEvidence": [
+        {
+          "type": "BreadcrumbList"
+        },
+        {
+          "type": "ListItem"
+        },
+        {
+          "name": "ES",
+          "url": "https://inmobiliaria.acciona.com/"
+        },
+        {
+          "name": "Promociones de viviendas",
+          "url": "https://inmobiliaria.acciona.com/promociones-viviendas/"
+        },
+        {
+          "name": "Madrid",
+          "url": "https://inmobiliaria.acciona.com/promociones-viviendas/madrid/"
+        }
+      ],
+      "keywordEvidence": [
+        "Promotora inmobiliaria Madrid. Promociones obra nueva !function(e){var n=\"https://s.go-mpulse.net/boomerang/\";if(\"False\"==\"True\")e.BOOMR_config=e.BOOMR_config||{},e.BOOMR_config.PageParams=e",
+        "Promotora inmobiliaria Madrid. Promociones obra nueva !function(e){var n=\"https://s.go-mpulse.net/boomerang/\";if(\"False\"==\"True\")e.BOOMR_config=e.BOOMR_config||{},e.BOOMR_config.PageParams=e.BOOMR_config",
+        "r.rv,null,null),r.i=!0}return this},is_complete:function(){return!0}}}}()}(window); ES EN Promociones viviendas A Coruña Barcelona Cádiz Cantabria Girona Madrid Málaga Pamplona Pontevedra Sevilla Valencia Vizcaya Arquitectura, interiorismo y paisaji",
+        "ll),r.i=!0}return this},is_complete:function(){return!0}}}}()}(window); ES EN Promociones viviendas A Coruña Barcelona Cádiz Cantabria Girona Madrid Málaga Pamplona Pontevedra Sevilla Valencia Vizcaya Arquitectura, interiorismo y paisajismo Contacto",
+        "ra Sevilla Valencia Vizcaya Arquitectura, interiorismo y paisajismo Contacto ES EN Inicio Promociones viviendas A Coruña Barcelona Cádiz Cantabria Girona Madrid Málaga Pamplona Pontevedra Sevilla Valencia Vizcaya Arquitectura, paisajismo e interiori",
+        "alencia Vizcaya Arquitectura, interiorismo y paisajismo Contacto ES EN Inicio Promociones viviendas A Coruña Barcelona Cádiz Cantabria Girona Madrid Málaga Pamplona Pontevedra Sevilla Valencia Vizcaya Arquitectura, paisajismo e interiorismo Compromi",
+        "a Sevilla Valencia Vizcaya SELECCIONA EL ESTADO QUE TE INTERESA Todas Próximo-Lanzamiento Pre-comercialización En-Comercialización Últimas-Viviendas Vendida --None-- --None-- nombre apellidos Email Teléfono 🇦🇫 +93 🇦🇽 +358 🇦🇱 +355 🇩🇿 +213 🇦🇸 +1684 🇦🇩 +376 🇦🇴 +2",
+        "ya SELECCIONA EL ESTADO QUE TE INTERESA Todas Próximo-Lanzamiento Pre-comercialización En-Comercialización Últimas-Viviendas Vendida --None-- --None-- nombre apellidos Email Teléfono 🇦🇫 +93 🇦🇽 +358 🇦🇱 +355 🇩🇿 +213 🇦🇸 +1684 🇦🇩 +376 🇦🇴 +244 🇦🇮 +1264 🇦🇬 +1268",
+        "UE TE INTERESA Todas Próximo-Lanzamiento Pre-comercialización En-Comercialización Últimas-Viviendas Vendida --None-- --None-- nombre apellidos Email Teléfono 🇦🇫 +93 🇦🇽 +358 🇦🇱 +355 🇩🇿 +213 🇦🇸 +1684 🇦🇩 +376 🇦🇴 +244 🇦🇮 +1264 🇦🇬 +1268 🇦🇷 +54 🇦🇲 +374 🇦🇼",
+        "sePhonePrefixFields(form); form.submit(); } else { form.reportValidity(); } } }) ; Inicio Promociones de viviendas Madrid ; [data-style-id=\"173704\"]{@media (min-width: 1000px) {padding-top: 120px !important;}@media (max-width: 1000px) {padding-top: ",
+        "elds(form); form.submit(); } else { form.reportValidity(); } } }) ; Inicio Promociones de viviendas Madrid ; [data-style-id=\"173704\"]{@media (min-width: 1000px) {padding-top: 120px !important;}@media (max-width: 1000px) {padding-top: 72px !important",
+        "e sus pulmones verdes o degustar platos en algunos de los mejores restaurantes del mundo. Obra nueva cerca de Madrid centro Como promotora de obra nueva en Madrid podemos destacar la gran cantidad de planes que te ofrece. Esta ciudad alberga algunos ",
+        "e los mejores restaurantes del mundo. Obra nueva cerca de Madrid centro Como promotora de obra nueva en Madrid podemos destacar la gran cantidad de planes que te ofrece. Esta ciudad alberga algunos de los museos más prestigiosos del mundo , como el P",
+        "capital que te permitirá disfrutar de la naturaleza con una escapada desde tu vivienda de obra nueva en Madrid . En nuestros pisos de obra nueva cerca de Madrid centro la movilidad no es un problema. La ciudad cuenta con una excelente red de carreter",
+        "uraleza con una escapada desde tu vivienda de obra nueva en Madrid . En nuestros pisos de obra nueva cerca de Madrid centro la movilidad no es un problema. La ciudad cuenta con una excelente red de carreteras, así como de transporte público que inclu"
+      ]
+    },
+    {
+      "sourceId": "impar",
+      "name": "Impar Properties",
+      "url": "https://imparproperties.com/proyectos",
+      "checkedAt": "2026-12-16T23:56:19.999608+00:00",
+      "status": "http-error",
+      "httpStatus": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "sourceId": "aedas",
+      "name": "AEDAS Homes",
+      "url": "https://www.aedashomes.com/viviendas-obra-nueva/madrid",
+      "checkedAt": "2026-12-16T23:56:19.999608+00:00",
+      "status": "ok",
+      "httpStatus": 200,
+      "contentType": "text/html;charset=UTF-8",
+      "finalUrl": "https://www.aedashomes.com/viviendas-obra-nueva/madrid",
+      "pageTitle": "Obra nueva en Madrid · Casas en venta | AEDAS Homes",
+      "metaEvidence": [
+        "Casas y pisos de obra nueva en Madrid, Las Rozas, Colmenar Viejo, Alcalá de Henares o Majadahonda. AEDAS Homes, casas de calidad en Madrid para vivir."
+      ],
+      "contentSha256": "283e4a2349994544ba084511b41c3076770c595e4263e71be0bec72be861ff07",
+      "candidateLinks": [
+        {
+          "title": "Promociones",
+          "url": "https://www.aedashomes.com/viviendas-obra-nueva",
+          "evidenceType": "link"
+        },
+        {
+          "title": "A Coruña",
+          "url": "https://www.aedashomes.com/viviendas-obra-nueva-a-coruña-provincia",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Alicante",
+          "url": "https://www.aedashomes.com/viviendas-obra-nueva-alicante-provincia",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Almería",
+          "url": "https://www.aedashomes.com/viviendas-obra-nueva-almeria",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Andorra",
+          "url": "https://www.aedashomes.com/viviendas-obra-nueva-andorra",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Barcelona",
+          "url": "https://www.aedashomes.com/viviendas-obra-nueva-barcelona-provincia",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Bizkaia",
+          "url": "https://www.aedashomes.com/viviendas-obra-nueva-bizkaia-provincia",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Cádiz",
+          "url": "https://www.aedashomes.com/viviendas-obra-nueva-cadiz",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Cantabria",
+          "url": "https://www.aedashomes.com/viviendas-obra-nueva-cantabria",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Castellon",
+          "url": "https://www.aedashomes.com/viviendas-obra-nueva-castellon",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Córdoba",
+          "url": "https://www.aedashomes.com/viviendas-obra-nueva-cordoba",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Girona",
+          "url": "https://www.aedashomes.com/viviendas-obra-nueva-girona-provincia",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Granada",
+          "url": "https://www.aedashomes.com/viviendas-obra-nueva-granada",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Las Palmas",
+          "url": "https://www.aedashomes.com/viviendas-obra-nueva-las-palmas-de-gran-canaria",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Madrid",
+          "url": "https://www.aedashomes.com/viviendas-obra-nueva-madrid-provincia",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Málaga",
+          "url": "https://www.aedashomes.com/viviendas-obra-nueva-malaga-provincia",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Mallorca",
+          "url": "https://www.aedashomes.com/viviendas-obra-nueva-mallorca",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Murcia",
+          "url": "https://www.aedashomes.com/viviendas-obra-nueva-murcia",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Navarra",
+          "url": "https://www.aedashomes.com/viviendas-obra-nueva-navarra",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Pontevedra",
+          "url": "https://www.aedashomes.com/viviendas-obra-nueva-pontevedra",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Sevilla",
+          "url": "https://www.aedashomes.com/viviendas-obra-nueva-sevilla",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Tarragona",
+          "url": "https://www.aedashomes.com/viviendas-obra-nueva-tarragona",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Tenerife",
+          "url": "https://www.aedashomes.com/viviendas-obra-nueva-en-santa-cruz-de-tenerife",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Valencia",
+          "url": "https://www.aedashomes.com/viviendas-obra-nueva-valencia",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Valladolid",
+          "url": "https://www.aedashomes.com/viviendas-obra-nueva-valladolid",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Zaragoza",
+          "url": "https://www.aedashomes.com/viviendas-obra-nueva-zaragoza",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Costas de España",
+          "url": "https://www.aedashomes.com/viviendas-obra-nueva-costas-espana",
+          "evidenceType": "link"
+        },
+        {
+          "title": "capital",
+          "url": "https://www.aedashomes.com/viviendas-obra-nueva-madrid-capital",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Boadilla del Monte",
+          "url": "https://www.aedashomes.com/viviendas-obra-nueva-boadilla-del-monte",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Colmenar Viejo",
+          "url": "https://www.aedashomes.com/viviendas-obra-nueva-colmenar-viejo",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Collado Villalba",
+          "url": "https://www.aedashomes.com/viviendas-obra-nueva-collado-villalba",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Las Rozas",
+          "url": "https://www.aedashomes.com/viviendas-obra-nueva-las-rozas",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Pozuelo de Alarcón",
+          "url": "https://www.aedashomes.com/viviendas-obra-nueva-pozuelo-de-alarcon",
+          "evidenceType": "link"
+        },
+        {
+          "title": "San Sebastián de los Reyes",
+          "url": "https://www.aedashomes.com/viviendas-obra-nueva-san-sebastian-de-los-reyes",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Alcalá de Henares",
+          "url": "https://www.aedashomes.com/viviendas-obra-nueva-alcala-de-henares",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Majadahonda",
+          "url": "https://www.aedashomes.com/viviendas-obra-nueva-majadahonda",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Móstoles",
+          "url": "https://www.aedashomes.com/viviendas-obra-nueva-mostoles",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Torrejón de Ardoz",
+          "url": "https://www.aedashomes.com/viviendas-obra-nueva-torrejon-de-ardoz",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Villanueva del Pardillo",
+          "url": "https://www.aedashomes.com/viviendas-obra-nueva-villanueva-del-pardillo",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Cobeña",
+          "url": "https://www.aedashomes.com/viviendas-obra-nueva-cobena",
+          "evidenceType": "link"
+        },
+        {
+          "title": "El Cañaveral",
+          "url": "https://www.aedashomes.com/viviendas-obra-nueva-canaveral",
+          "evidenceType": "link"
+        },
+        {
+          "title": "En comercialización Jaspe Madrid 1 a 2 baños Desde 39,28 a 81,48m 2 Desde 285.000 €",
+          "url": "https://www.aedashomes.com/pisos-en-venta-en-los-cerros",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> En comercialización Kyrenia Madrid 1 a 3 baños Desde 91,80 a 83,69m 2 Desde 427.000 €",
+          "url": "https://www.aedashomes.com/pisos-en-venta-en-berrocales-obra-nueva-kyrenia",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> Nueva Promoción Hylé Alcalá de Henares 1 a 2 baños Desde 40,02 a 62,21m 2 Desde 240.000 €",
+          "url": "https://www.aedashomes.com/promo-hyle-viviendas-obra-nueva-alcala-de-henares",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> En comercialización Orbia Collado Villalba 1 a 2 baños Desde 40.2 a 68.4 m 2 Desde 282.000 €",
+          "url": "https://www.aedashomes.com/pisos-en-venta-en-collado-villalba-obra-nueva-orbia",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> NUEVA PROMOCIÓN Dryas II Alcalá de Henares 3 baños Desde 158.5 a 184m 2 Desde 562.000 €",
+          "url": "https://www.aedashomes.com/chalets-en-venta-en-alcala-de-henares-dryas-II",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> OBRA INICIADA EN COMERCIALIZACIÓN Velia Madrid 2 baños Desde 76,89 a 76,89m 2 Desde 391.000 €",
+          "url": "https://www.aedashomes.com/viviendas-en-venta-en-madrid-obra-nueva-velia",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> OBRA INICIADA EN COMERCIALIZACIÓN Finley Madrid 1 a 2 baños Desde 42,05 a 90,60m 2 Desde 385.000 €",
+          "url": "https://www.aedashomes.com/viviendas-en-venta-en-madrid-obra-nueva-finley",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> Promoción vendida Korys Alcalá de Henares 2 a 3 baños Desde 69,24 a 83,05m 2 Promoción vendida",
+          "url": "https://www.aedashomes.com/promo-korys-pisos-obra-nueva-alcala-de-henares",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> promoción vendida Alondra I Cobeña 1 a 3 baños Desde 87,30 a 154m 2 Promoción vendida",
+          "url": "https://www.aedashomes.com/pisos-en-venta-en-madrid-obra-nueva-alondra",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> Sinán Madrid 1 a 2 baños Desde 83,88 a 147m 2 Promoción vendida",
+          "url": "https://www.aedashomes.com/pisos-en-venta-en-madrid-obra-nueva-sinan",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> PROMOCIÓN VENDIDA Éneo Alcalá de Henares 2 baños Desde 90 a 271m 2 Promoción vendida",
+          "url": "https://www.aedashomes.com/promo-eneo-pisos-obra-nueva-alcala-de-henares",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> promoción vendida Freya Madrid 1 a 2 baños Desde 105 a 220m 2 Promoción vendida",
+          "url": "https://www.aedashomes.com/promo-freya-pisos-obra-nueva-canaveral",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> Promoción vendida Gaetana IV Torrejón de Ardoz 3 baños Desde 224 a 190m 2 Promoción vendida",
+          "url": "https://www.aedashomes.com/promo-gaetana-iv-chalets-obra-nueva-torrejon-de-ardoz",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> PROMOCIÓN VENDIDA La Maquia I Alcalá de Henares 3 baños Desde 162 a 181m 2 Promoción vendida",
+          "url": "https://www.aedashomes.com/promo-la-maquia-chalets-obra-nueva-alcala-de-henares",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> PROMOCIÓN VENDIDA Veranda Las Rozas de Madrid 1 a 2 baños Desde 58 a 145m 2 Promoción vendida",
+          "url": "https://www.aedashomes.com/promo-veranda-pisos-obra-nueva-las-rozas",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> Promoción vendida Etheria Gardens II Madrid 3 baños Desde 177 a 189m 2 Promoción vendida",
+          "url": "https://www.aedashomes.com/chalets-en-venta-en-madrid-obra-nueva-etheria-gardens-I-y-II",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> Promoción vendida Gaetana III Torrejón de Ardoz 3 baños Desde 181 a 192m 2 Promoción vendida",
+          "url": "https://www.aedashomes.com/chalets-en-venta-en-torrejon-de-ardoz-obra-nueva-gaetana-3",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> PROMOCIÓN VENDIDA Caelia Móstoles 3 baños Desde 136 a 144m 2 Promoción vendida",
+          "url": "https://www.aedashomes.com/promo-caelia-casas-obra-nueva-mostoles",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> promoción vendida Cupre Pozuelo de Alarcón 3 baños Desde 180 a 182m 2 Promoción vendida",
+          "url": "https://www.aedashomes.com/promo-cupre-viviendas-obra-nueva-pozuelo-alarcon",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> PROMOCIÓN VENDIDA Zimara Boadilla del Monte 4 baños Desde 277 a 306m 2 Promoción vendida",
+          "url": "https://www.aedashomes.com/promo-zimara-viviendas-obra-nueva-boadilla-del-monte",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> promoción vendida Maranta Boadilla del Monte 4 baños Desde 279,00 a 327m 2 Promoción vendida",
+          "url": "https://www.aedashomes.com/promo-maranta-viviendas-obra-nueva-boadilla-del-monte",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> promoción vendida Elion Madrid 2 baños Desde 86 a 220m 2 Promoción vendida",
+          "url": "https://www.aedashomes.com/pisos-en-venta-en-madrid-obra-nueva-aedas-canaveral",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> PROMOCIÓN VENDIDA Salix Alcalá de Henares 2 baños Desde 89 a 243m 2 Promoción vendida",
+          "url": "https://www.aedashomes.com/pisos-en-venta-en-alcala-de-henares-lassedas-obra-nueva-salix",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> PROMOCIÓN VENDIDA Gumiel Alcalá de Henares 3 baños Desde 176 a 176m 2 Promoción vendida",
+          "url": "https://www.aedashomes.com/pisos-en-venta-en-alcala-de-henares-gumiel",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> PROMOCIÓN VENDIDA Anzio Pozuelo de Alarcón 5 baños Desde 292,12 a 342m 2 Promoción vendida",
+          "url": "https://www.aedashomes.com/promo-anzio-chalets-lujo-obra-nueva-pozuelo-alarcon",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> PROMOCIÓN VENDIDA Ácea Alcalá de Henares 2 baños Desde 77 a 204m 2 Promoción vendida",
+          "url": "https://www.aedashomes.com/pisos-en-venta-en-alcala-de-henares-lassedas-obra-nueva-acea",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> promoción vendida Sanabria II Villanueva del Pardillo 4 baños Desde 233 a 260m 2 Promoción vendida",
+          "url": "https://www.aedashomes.com/chalets-obra-nueva-sanabria-2-villanueva-del-pardillo",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> promoción vendida Gaetana II Torrejón de Ardoz 3 baños Desde 223 a 223m 2 Promoción vendida",
+          "url": "https://www.aedashomes.com/chalets-en-venta-en-torrejon-de-ardoz-obra-nueva-gaetana-2",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> Promoción vendida Langara Valley Torrejón de Ardoz 1 a 2 baños Desde 70 a 119m 2 Promoción vendida",
+          "url": "https://www.aedashomes.com/pisos-en-venta-en-torrejon-de-ardoz-obra-nueva-langara-valley",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> Promoción vendida Tinné Boadilla del Monte 5 baños Desde 291 a 290m 2 Promoción vendida",
+          "url": "https://www.aedashomes.com/promo-tinne-chalet-obra-nueva-boadilla-del-monte",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> Promoción vendida Arana II Villanueva del Pardillo 2 a 3 baños Desde 73 a 122m 2 Promoción vendida",
+          "url": "https://www.aedashomes.com/pisos-obra-nueva-arana-villanueva-del-pardillo",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> Promoción vendida Argea Colmenar Viejo 3 baños Desde 290 a 225m 2 Promoción vendida",
+          "url": "https://www.aedashomes.com/viviendas-obra-nueva/madrid",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> Promoción vendida Mendoza Colmenar Viejo 2 baños Desde 142 a 150m 2 Promoción vendida",
+          "url": "https://www.aedashomes.com/pisos-obra-nueva-mendoza-colmenar-viejo",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> Promoción vendida Gaetana Torrejón de Ardoz 3 baños Desde 223 a 224m 2 Promoción vendida",
+          "url": "https://www.aedashomes.com/chalets-en-venta-en-torrejon-de-ardoz-obra-nueva-gaetana",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> Promoción vendida Sanabria Villanueva del Pardillo 4 baños Desde 236 a 269m 2 Promoción vendida",
+          "url": "https://www.aedashomes.com/chalets-obra-nueva-sanabria-villanueva-del-pardillo",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> Promoción vendida Lambot Madrid 2 baños Desde 88 a 150m 2 Promoción vendida",
+          "url": "https://www.aedashomes.com/pisos-en-venta-en-madrid-obra-nueva-lambot",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> Promoción vendida Escalonia III Las Rozas de Madrid 2 baños Desde 94 a 168m 2 Promoción vendida",
+          "url": "https://www.aedashomes.com/pisos-en-venta-obra-nueva-escalonia-III-las-rozas",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> Promoción vendida Merian II Torrejón de Ardoz 3 baños Desde 197 a 196m 2 Promoción vendida",
+          "url": "https://www.aedashomes.com/chalets-en-venta-en-torrejon-de-ardoz-obra-nueva-merian-2",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> Promoción vendida Etheria Madrid 3 baños Desde 162 a 167m 2 Promoción vendida",
+          "url": "https://www.aedashomes.com/chalets-en-venta-en-madrid-obra-nueva-etheria",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> Promoción vendida Merian Torrejón de Ardoz 2 baños Desde 197 a 210m 2 Promoción vendida",
+          "url": "https://www.aedashomes.com/chalets-en-venta-en-torrejon-de-ardoz-obra-nueva-merian",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> Promoción vendida Terrazas de los Fresnos II Boadilla del Monte 2 baños Desde 140 a 184m 2 Promoción vendida",
+          "url": "https://www.aedashomes.com/pisos-en-venta-en-boadilla-del-monte-obra-nueva-terrazas-de-los-fresnos-II",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> Promoción vendida Escalonia II Las Rozas de Madrid 2 baños Desde 118 a 161m 2 Promoción vendida",
+          "url": "https://www.aedashomes.com/pisos-en-venta-obra-nueva-escalonia-II-las-rozas-01",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> Promoción vendida Piteas Pozuelo de Alarcón 2 a 4 baños Desde 195 a 234m 2 Promoción vendida",
+          "url": "https://www.aedashomes.com/pisos-obra-nueva-piteas-pozuelo-de-alarcon",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> Promoción vendida Cabot Madrid 2 baños Desde 97 a 141m 2 Promoción vendida",
+          "url": "https://www.aedashomes.com/pisos-en-venta-en-madrid-obra-nueva-cabot",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> Promoción vendida Altos del Pilar Madrid 2 a 3 baños Desde 95 a 148m 2 Promoción vendida",
+          "url": "https://www.aedashomes.com/pisos-en-venta-en-madrid-obra-nueva-altos-del-pilar",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> Promoción vendida Escalonia I Las Rozas de Madrid 2 a 3 baños Desde 89 a 149m 2 Promoción vendida",
+          "url": "https://www.aedashomes.com/venta-pisos-obra-nueva-escalonia-las-rozas-01",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> Promoción vendida Terrazas de Los Fresnos I Boadilla del Monte 3 a 4 baños Desde 129 a 180m 2 Promoción vendida",
+          "url": "https://www.aedashomes.com/pisos-en-venta-en-boadilla-del-monte-obra-nueva-terrazas-de-los-fresnos-01",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> Promoción vendida Altos de Los Fresnos Boadilla del Monte 4 baños Desde 211 a 364m 2 Promoción vendida",
+          "url": "https://www.aedashomes.com/venta-chalet-boadilla-del-monte-obra-nueva-altos-de-los-fresnos",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> Promoción vendida Altos de La Reserva Boadilla del Monte 4 baños Desde 283 a 291m 2 Promoción vendida",
+          "url": "https://www.aedashomes.com/venta-chalet-boadilla-del-monte-obra-nueva-altos-de-la-reserva",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> Promoción vendida Qian Majadahonda 2 a 4 baños Desde 175 a 236m 2 Promoción vendida",
+          "url": "https://www.aedashomes.com/promo-qian-pisos-obra-nueva-majadahonda",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> Promoción vendida Merian Gardens Torrejón de Ardoz 3 baños Desde 212 a 212m 2 Promoción vendida",
+          "url": "https://www.aedashomes.com/chalets-en-venta-en-torrejon-de-ardoz-obra-nueva-merian-gardens",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> Promoción vendida Orellana II Alcalá de Henares 1 a 3 baños Desde 156 a 395m 2 Promoción vendida",
+          "url": "https://www.aedashomes.com/pisos-en-venta-en-alcala-de-henares-obra-nueva-orellana-2",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> Promoción vendida Orellana Alcalá de Henares 2 a 3 baños Desde 150 a 332m 2 Promoción vendida",
+          "url": "https://www.aedashomes.com/pisos-en-venta-en-alcala-de-henares-obra-nueva-orellana",
+          "evidenceType": "link"
+        },
+        {
+          "title": "/> Promoción vendida Lángara Torrejón de Ardoz 2 a 3 baños Desde 53 a 172m 2 Promoción vendida",
+          "url": "https://www.aedashomes.com/pisos-en-venta-en-torrejon-de-ardoz-obra-nueva-langara",
+          "evidenceType": "link"
+        },
+        {
+          "title": "AEDAS Homes Madrid - Promociones Obra Nueva",
+          "url": "https://www.aedashomes.com/viviendas-obra-nueva-madrid-provincia",
+          "evidenceType": "json-ld"
+        },
+        {
+          "title": "AEDAS Homes",
+          "url": "https://www.aedashomes.com",
+          "evidenceType": "json-ld"
+        },
+        {
+          "title": "Obra nueva",
+          "url": "https://www.aedashomes.com/viviendas-obra-nueva/madrid",
+          "evidenceType": "json-ld"
+        }
+      ],
+      "jsonLdEvidence": [
+        {
+          "type": "LocalBusiness",
+          "name": "AEDAS Homes Madrid - Promociones Obra Nueva",
+          "url": "https://www.aedashomes.com/viviendas-obra-nueva-madrid-provincia",
+          "address": "P.º de la Castellana, 42, Planta 8"
+        },
+        {
+          "type": "PostalAddress"
+        },
+        {
+          "type": "Organization",
+          "name": "AEDAS Homes",
+          "url": "https://www.aedashomes.com",
+          "description": "Somos una promotora inmobiliaria de nueva generación, especializada en la obra nueva residencial. Ofrecemos proyectos residenciales diseñados por los mejores arquitectos, con un diseño moderno y racional. Trabajamos para crear viviendas con estilo propio, cuidadas en cada detalle y comprometidas con el desarrollo sostenible. Para que personas como tú disfruten al máximo su nuevo hogar.",
+          "address": "Paseo de la Castellana, 42"
+        },
+        {
+          "type": "ContactPoint"
+        },
+        {
+          "type": "BreadcrumbList"
+        },
+        {
+          "type": "ListItem",
+          "name": "Inicio"
+        },
+        {
+          "type": "ListItem",
+          "name": "Obra nueva"
+        },
+        {
+          "type": "ListItem",
+          "name": "Madrid"
+        }
+      ],
+      "keywordEvidence": [
+        "Obra nueva en Madrid · Casas en venta | AEDAS Homes var contexto = \"\"; var urlredirect = '/gracias-contacto'; window.dataLayer = window.dataLayer || []; (functi",
+        " namesForms = [\"Formulario SFMC Newsletter\", \"Formulario SFMC Contacto\", \"Formulario SFMC Promocion\", \"Formulario SFMC Granada\", \"Formulario SFMC Offsite\", \"Formulario SFMC Multi Promocion\"]; for (var n = 0; n < namesForms.length; n++) { var namePre",
+        " Promocion\", \"Formulario SFMC Granada\", \"Formulario SFMC Offsite\", \"Formulario SFMC Multi Promocion\"]; for (var n = 0; n < namesForms.length; n++) { var namePreIframe = '.codegena_iframe[data-name=\"' + namesForms[n] + '\"]'; if (document.querySelecto",
+        ") { procd = data_prod; } localStorage.setItem(\"data_prod\", procd); } init(); }); Contacto Promociones A Coruña Alicante Almería Andorra Barcelona Bizkaia Cádiz Cantabria Castellon Córdoba Girona Granada Las Palmas Madrid Málaga Mallorca Murcia Navar",
+        "eCookie(\"darkMode\"); } }); }); }); Linkedin Facebook Instagram Youtube Chalets y pisos de obra nueva en Madrid Inicio Obra nueva Madrid Obra nueva en Madrid AEDAS Homes ofrece opciones de obra nueva en Madrid para todos los gustos y necesidades. Por ",
+        "); }); Linkedin Facebook Instagram Youtube Chalets y pisos de obra nueva en Madrid Inicio Obra nueva Madrid Obra nueva en Madrid AEDAS Homes ofrece opciones de obra nueva en Madrid para todos los gustos y necesidades. Por lo que si estás pensando en ",
+        "cebook Instagram Youtube Chalets y pisos de obra nueva en Madrid Inicio Obra nueva Madrid Obra nueva en Madrid AEDAS Homes ofrece opciones de obra nueva en Madrid para todos los gustos y necesidades. Por lo que si estás pensando en comprar una vivien",
+        "va en Madrid Inicio Obra nueva Madrid Obra nueva en Madrid AEDAS Homes ofrece opciones de obra nueva en Madrid para todos los gustos y necesidades. Por lo que si estás pensando en comprar una vivienda o en cambio prefieres adquirir un chalet de ensue",
+        "nda o en cambio prefieres adquirir un chalet de ensueño, echa un vistazo a las diferentes promociones de obra nueva en Madrid que te ofrecemos en nuestra página web. En AEDAS Homes podrás encontrar las mejores viviendas de obra nueva en Madrid en el",
+        " prefieres adquirir un chalet de ensueño, echa un vistazo a las diferentes promociones de obra nueva en Madrid que te ofrecemos en nuestra página web. En AEDAS Homes podrás encontrar las mejores viviendas de obra nueva en Madrid en el corazón de su c",
+        "adrid que te ofrecemos en nuestra página web. En AEDAS Homes podrás encontrar las mejores viviendas de obra nueva en Madrid en el corazón de su capital , así como en los municipios emblemáticos y los barrios más exclusivos de esta moderna y cosmopol",
+        "ofrecemos en nuestra página web. En AEDAS Homes podrás encontrar las mejores viviendas de obra nueva en Madrid en el corazón de su capital , así como en los municipios emblemáticos y los barrios más exclusivos de esta moderna y cosmopolita ciudad: Bo",
+        "ing, zonas de juegos infantiles y un largo etcétera de dotaciones que harán de tu casa de obra nueva el lugar para el descanso que siempre has querido. En los interiores de tu vivienda de obra nueva en Madrid notarás que hemos empleado los materiales",
+        "va el lugar para el descanso que siempre has querido. En los interiores de tu vivienda de obra nueva en Madrid notarás que hemos empleado los materiales de la más alta calidad, lo que permite la máxima durabilidad y seguridad en sus estructuras. Adem",
+        "bitaciones Tamaño 0-50m2 50-100m2 100-200m2 Más de 200m2 Aplicar 63 resultados: Madrid En comercialización Jaspe Madrid 1 a 2 baños Desde 39,28 a 81,48m 2 Desde 285.000 € /> En comercialización Kyrenia Madrid 1 a 3 baños Desde 91,80 a 83,69m 2 Desde 427.00"
+      ]
+    },
+    {
+      "sourceId": "pryconsa",
+      "name": "Pryconsa",
+      "url": "https://www.pryconsa.es/",
+      "checkedAt": "2026-12-16T23:56:19.999608+00:00",
+      "status": "ok",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "finalUrl": "https://www.pryconsa.es/",
+      "pageTitle": "Pryconsa: Constructora y promotora de obra nueva",
+      "metaEvidence": [
+        "¿Buscas vivienda? Pryconsa, grupo inmobiliario nº 1 en venta y alquiler de viviendas en España, te ofrece pisos, casas y locales para comprar o alquilar ¡Infórmate!",
+        "Pryconsa: Constructora y promotora de obra nueva",
+        "¿Buscas vivienda? Pryconsa, grupo inmobiliario nº 1 en venta y alquiler de viviendas en España, te ofrece pisos, casas y locales para comprar o alquilar ¡Infórmate!"
+      ],
+      "contentSha256": "c345f12d14bdb911f771989e4f34b68e6f7396893aadcffb88f4e3ed6ef44182",
+      "candidateLinks": [
+        {
+          "title": "Venta de viviendas",
+          "url": "https://www.pryconsa.es/venta-de-viviendas",
+          "evidenceType": "link"
+        },
+        {
+          "title": "VER PROMOCIONES DEL SURESTE",
+          "url": "https://www.pryconsa.es/venta-viviendas-madrid/sureste",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Residencial Campus Valdebernardo Vallecas (Madrid)",
+          "url": "https://www.pryconsa.es/campus-valdebernardo",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Mirador de la Albufera II Vallecas (Madrid)",
+          "url": "https://www.pryconsa.es/alquiler-venta-de-viviendas/mirador-de-la-albufera-ii-2",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Valene Valdecarros Ensanche de Vallecas (Madrid)",
+          "url": "https://www.pryconsa.es/alquiler-venta-de-viviendas/vallecasvaldecarros",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Ailén III Los Berrocales (Madrid)",
+          "url": "https://www.pryconsa.es/alquiler-venta-de-viviendas/ailen-iii",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Acalia II Los Ahijones (Madrid)",
+          "url": "https://www.pryconsa.es/alquiler-venta-de-viviendas/los-ahijones-2",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Residencial Santa Victoria Parque de las Norias (Valladolid)",
+          "url": "https://www.pryconsa.es/alquiler-venta-de-viviendas/residencial-santa-victoria",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Residencial Jardines de San Lucas Málaga",
+          "url": "https://www.residencialjardinesdesanlucas.com/es/index.html",
+          "evidenceType": "link"
+        },
+        {
+          "title": "El Nocedal III Valdemoro (Madrid)",
+          "url": "https://www.pryconsa.es/alquiler-venta-de-viviendas/el-nocedal-3",
+          "evidenceType": "link"
+        },
+        {
+          "title": "El Nocedal II Valdemoro (Madrid)",
+          "url": "https://www.pryconsa.es/alquiler-venta-de-viviendas/el-nocedal-2",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Idara Sevilla",
+          "url": "https://www.pryconsa.es/alquiler-venta-de-viviendas/entrenucleos",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Palmara Sevilla",
+          "url": "https://www.pryconsa.es/alquiler-venta-de-viviendas/palmara",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Claria Cáceres",
+          "url": "https://www.grupoprogemisa.com/venta-de-viviendas/claria",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Son Güells Mallorca",
+          "url": "https://www.pryconsa.es/alquiler-venta-de-viviendas/son-guells-2",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Zelina, zona Distrito Zeta Málaga",
+          "url": "https://www.pryconsa.es/alquiler-venta-de-viviendas/malaga",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Ailén Los Berrocales (Madrid)",
+          "url": "https://www.pryconsa.es/alquiler-venta-de-viviendas/los-berrocales",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Barakaldo Urban Vizcaya",
+          "url": "https://www.prygesa.es/venta-de-viviendas/barakaldo-urban",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Canela Green Huelva/Isla Canela",
+          "url": "https://www.islacanela.es/venta-de-viviendas-apartamentos/canela-green",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Los Tucanes Huelva/Isla Canela",
+          "url": "https://www.islacanela.es/venta-de-viviendas-apartamentos/los-tucanes",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Los Camaleones Huelva/Isla Canela",
+          "url": "https://www.islacanela.es/alquiler-venta-de-viviendas/los-camaleones",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Terrazas de Benavente Cáceres",
+          "url": "https://www.grupoprogemisa.com/venta-de-viviendas/terrazas-de-benavente",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Terrazas de Macondo Cáceres",
+          "url": "https://www.grupoprogemisa.com/venta-de-viviendas/terrazas-de-macondo",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Urbanización La Heredad Mérida (Badajoz)",
+          "url": "https://www.grupoprogemisa.com/venta-de-viviendas/urbanizacion-la-heredad",
+          "evidenceType": "link"
+        },
+        {
+          "title": "ARPO Pozuelo (Madrid)",
+          "url": "https://www.pryconsa.es/alquiler-venta-de-viviendas/arpo",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Nadina Montegancedo Pozuelo (Madrid)",
+          "url": "https://www.pryconsa.es/alquiler-venta-de-viviendas/montegancedo",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Atria Palma-Son Bordoy Mallorca",
+          "url": "https://www.pryconsa.es/alquiler-venta-de-viviendas/son-bordoy",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Senderos del Agua Arroyo de la Encomienda (Valladolid)",
+          "url": "https://www.pryconsa.es/alquiler-venta-de-viviendas/senderosdelagua",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Cerro del Baile San Sebastián de los Reyes (Madrid)",
+          "url": "https://www.pryconsa.es/alquiler-venta-de-viviendas/cerro-del-baile",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Vilalta Sun Estepona (Málaga)",
+          "url": "https://www.pryconsa.es/alquiler-venta-de-viviendas/vilaltasun",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Cleo- Carabanchel Carabanchel (Madrid)",
+          "url": "https://www.pryconsa.es/alquiler-venta-de-viviendas/carabanchel",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Ailén II Los Berrocales (Madrid)",
+          "url": "https://www.pryconsa.es/alquiler-venta-de-viviendas/ailen-ii",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Acalia Los Ahijones (Madrid)",
+          "url": "https://www.pryconsa.es/alquiler-venta-de-viviendas/los-ahijones",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Villanueva de la Torre Plaza Villanueva de la Torre (Guadalajara)",
+          "url": "https://www.prygesa.es/venta-de-viviendas/villanueva-de-la-torre-plaza",
+          "evidenceType": "link"
+        },
+        {
+          "title": "El Nocedal Valdemoro (Madrid)",
+          "url": "https://www.pryconsa.es/alquiler-venta-de-viviendas/el-nocedal",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Alicante Provincia",
+          "url": "https://www.pryconsa.es/venta-de-viviendas?_sft_provincia=alicante",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Huelva/Isla Canela Provincia",
+          "url": "https://www.pryconsa.es/venta-de-viviendas?_sft_provincia=huelva",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Madrid Provincia",
+          "url": "https://www.pryconsa.es/venta-de-viviendas?_sft_provincia=madrid",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Sevilla Provincia",
+          "url": "https://www.pryconsa.es/venta-de-viviendas?_sft_provincia=sevilla",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Valladolid Provincia",
+          "url": "https://www.pryconsa.es/venta-de-viviendas?_sft_provincia=valladolid",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Valencia Provincia",
+          "url": "https://www.pryconsa.es/venta-de-viviendas?_sft_provincia=valencia",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Asturias Provincia",
+          "url": "https://www.pryconsa.es/venta-de-viviendas?_sft_provincia=asturias",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Cáceres Provincia",
+          "url": "https://www.pryconsa.es/venta-de-viviendas?_sft_provincia=caceres",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Guadalajara Provincia",
+          "url": "https://www.pryconsa.es/venta-de-viviendas?_sft_provincia=guadalajara",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Mallorca Provincia",
+          "url": "https://www.pryconsa.es/venta-de-viviendas?_sft_provincia=mallorca",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Badajoz Provincia",
+          "url": "https://www.pryconsa.es/venta-de-viviendas?_sft_provincia=badajoz",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Murcia Provincia",
+          "url": "https://www.pryconsa.es/venta-de-viviendas?_sft_provincia=murcia",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Málaga Provincia",
+          "url": "https://www.pryconsa.es/venta-de-viviendas?_sft_provincia=malaga",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Palencia Provincia",
+          "url": "https://www.pryconsa.es/venta-de-viviendas?_sft_provincia=palencia",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Vizcaya Provincia",
+          "url": "https://www.pryconsa.es/venta-de-viviendas?_sft_provincia=vizcaya",
+          "evidenceType": "link"
+        },
+        {
+          "title": "ALQUILER de viviendas",
+          "url": "https://www.prygesa.es/obra-nueva?_sft_tipologia=alquiler",
+          "evidenceType": "link"
+        },
+        {
+          "title": "TU CASA EN CUDILLERO Asegura tus vacaciones perfectas cada año y no gastes más en alquileres vacacionales.",
+          "url": "https://www.pryconsa.es/venta-viviendas/asturias",
+          "evidenceType": "link"
+        },
+        {
+          "title": "JUNTO AL MAR Descubre nuestras viviendas junto al mar, diseñadas para disfrutar cada día de la costa.",
+          "url": "https://www.pryconsa.es/venta-de-viviendas?_sft_provincia=vizcaya,huelva,asturias,mallorca,murcia,malaga,alicante",
+          "evidenceType": "link"
+        },
+        {
+          "title": "PRYCONSA EXCELLENCE Nuestras promociones de lujo en el norte de Madrid. Visita nuestras viviendas más excusivas.",
+          "url": "https://www.pryconsa.es/venta-de-viviendas?_sfm_tipologia=excellence",
+          "evidenceType": "link"
+        },
+        {
+          "title": "OPORTUNIDADES DE INVERSIÓN Si consideras invertir para alquilar y obtener una rentabilidad, mira nuestras promociones de 1 y 2 dormitorios.",
+          "url": "https://www.pryconsa.es/venta-de-viviendas?_sfm_etiquetas=invertir",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Noticia Grupo Pryconsa inicia las obras de Jávea Garden, un nuevo residencial de 72 viviendas en una de las zonas más demandadas de la costa blanca",
+          "url": "https://www.pryconsa.es/noticias/grupo-pryconsa-inicia-las-obras-de-javea-garden-un-nuevo-residencial-de-72-viviendas-en-una-de-las-zonas-mas-demandadas-de-la-costa-blanca",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Noticia Pryconsa presenta Palmara, un nuevo residencial en Palmas Altas con piscina y espacios para disfrutar en comunidad",
+          "url": "https://www.pryconsa.es/noticias/pryconsa-presenta-palmara-un-nuevo-residencial-en-palmas-altas-con-piscina-y-espacios-para-disfrutar-en-comunidad",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Noticia Pryconsa inicia la comercialización de la tercera fase de Villanueva de La Torre Plaza con 98 viviendas",
+          "url": "https://www.pryconsa.es/noticias/pryconsa-inicia-la-comercializacion-de-la-tercera-fase-de-villanueva-de-la-torre-plaza-con-98-viviendas",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Alquiler de viviendas",
+          "url": "https://www.pryconsa.es/alquiler-de-viviendas",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Pryconsa: Constructora y promotora de obra nueva",
+          "url": "https://www.pryconsa.es/",
+          "evidenceType": "json-ld"
+        }
+      ],
+      "jsonLdEvidence": [
+        {
+          "type": "WebPage",
+          "name": "Pryconsa: Constructora y promotora de obra nueva",
+          "url": "https://www.pryconsa.es/",
+          "description": "¿Buscas vivienda? Pryconsa, grupo inmobiliario nº 1 en venta y alquiler de viviendas en España, te ofrece pisos, casas y locales para comprar o alquilar ¡Infórmate!"
+        },
+        {
+          "type": "ReadAction"
+        },
+        {
+          "type": "ImageObject",
+          "url": "https://www.pryconsa.es/media/2020/05/slider-home-calanda.jpg"
+        },
+        {
+          "type": "BreadcrumbList",
+          "url": "https://www.pryconsa.es/#breadcrumb"
+        },
+        {
+          "type": "ListItem",
+          "name": "Pryconsa"
+        },
+        {
+          "type": "WebSite",
+          "name": "Pryconsa",
+          "url": "https://www.pryconsa.es/",
+          "description": "Tenemos tu casa"
+        },
+        {
+          "type": "SearchAction"
+        },
+        {
+          "type": "EntryPoint"
+        },
+        {
+          "type": "PropertyValueSpecification"
+        }
+      ],
+      "keywordEvidence": [
+        "Pryconsa: Constructora y promotora de obra nueva // DEFINE DATALAYER AND THE GTAG FUNCTION. window.dataLayer = window.dataLayer || []; function gtag() { dataLayer.push(arguments); } // DEFAULT vars ",
+        "e_when_almost_visible { opacity: 1; } Trabaja con nosotros Clientes 91 514 03 00 Venta de viviendas Garajes Locales y lofts Empresa Historia Sala de Prensa Sostenibilidad Trabaja con nosotros Noticias Noticias Pryconsa Blog Área de clientes Venta de",
+        "enibilidad Trabaja con nosotros Noticias Noticias Pryconsa Blog Área de clientes Venta de viviendas Garajes Locales y lofts Empresa Historia Sala de Prensa Sostenibilidad Trabaja con nosotros Noticias Noticias Pryconsa Blog Área de clientes Hacemos ",
+        "alencia Sevilla Valencia Valladolid Vizcaya Scroll PRYCONSA CUENTA CON LA MAYOR OFERTA DE VIVIENDAS DE OBRA NUEVA EN EL SURESTE DE MADRID VER PROMOCIONES DEL SURESTE TE AYUDAMOS A ENCONTRAR TU CASA IDEAL Venta de viviendas OBRA NUEVA EN MÁS DE 14 PR",
+        "la Valencia Valladolid Vizcaya Scroll PRYCONSA CUENTA CON LA MAYOR OFERTA DE VIVIENDAS DE OBRA NUEVA EN EL SURESTE DE MADRID VER PROMOCIONES DEL SURESTE TE AYUDAMOS A ENCONTRAR TU CASA IDEAL Venta de viviendas OBRA NUEVA EN MÁS DE 14 PROVINCIAS Sures",
+        "RYCONSA CUENTA CON LA MAYOR OFERTA DE VIVIENDAS DE OBRA NUEVA EN EL SURESTE DE MADRID VER PROMOCIONES DEL SURESTE TE AYUDAMOS A ENCONTRAR TU CASA IDEAL Venta de viviendas OBRA NUEVA EN MÁS DE 14 PROVINCIAS Sureste de Madrid Madrid Residencial Campus",
+        "ESTE DE MADRID VER PROMOCIONES DEL SURESTE TE AYUDAMOS A ENCONTRAR TU CASA IDEAL Venta de viviendas OBRA NUEVA EN MÁS DE 14 PROVINCIAS Sureste de Madrid Madrid Residencial Campus Valdebernardo Vallecas (Madrid) Mirador de la Albufera II Vallecas (Ma",
+        "DRID VER PROMOCIONES DEL SURESTE TE AYUDAMOS A ENCONTRAR TU CASA IDEAL Venta de viviendas OBRA NUEVA EN MÁS DE 14 PROVINCIAS Sureste de Madrid Madrid Residencial Campus Valdebernardo Vallecas (Madrid) Mirador de la Albufera II Vallecas (Madrid) Valen",
+        "CASA IDEAL Venta de viviendas OBRA NUEVA EN MÁS DE 14 PROVINCIAS Sureste de Madrid Madrid Residencial Campus Valdebernardo Vallecas (Madrid) Mirador de la Albufera II Vallecas (Madrid) Valene Valdecarros Ensanche de Vallecas (Madrid) Ailén III Los Ber",
+        "ilén III Los Berrocales (Madrid) Amanda Vallecas (Madrid) Acalia II Los Ahijones (Madrid) Residencial Santa Victoria Parque de las Norias (Valladolid) Paseo del Pisuerga Arroyo de la Encomienda (Valladolid) Residencial Jardines de San Lucas Málaga CAI",
+        "Parque de las Norias (Valladolid) Paseo del Pisuerga Arroyo de la Encomienda (Valladolid) Residencial Jardines de San Lucas Málaga CAILIN Boadilla del Monte (Madrid) El Bedul Cudillero (Asturias) Canelia Cartagena (Murcia) El Nocedal III Valdemoro (Ma",
+        "a Málaga Provincia Palencia Provincia Vizcaya Provincia No se han encontrado resultados 3 Promociones en ALICANTE 3 Promociones en HUELVA/ISLA CANELA 23 Promociones en MADRID 2 Promociones en SEVILLA 3 Promociones en VALLADOLID 2 Promociones en VALE",
+        "a Provincia Vizcaya Provincia No se han encontrado resultados 3 Promociones en ALICANTE 3 Promociones en HUELVA/ISLA CANELA 23 Promociones en MADRID 2 Promociones en SEVILLA 3 Promociones en VALLADOLID 2 Promociones en VALENCIA 1 Promoción en ASTURI",
+        "an encontrado resultados 3 Promociones en ALICANTE 3 Promociones en HUELVA/ISLA CANELA 23 Promociones en MADRID 2 Promociones en SEVILLA 3 Promociones en VALLADOLID 2 Promociones en VALENCIA 1 Promoción en ASTURIAS 3 Promociones en CáCERES 2 Promoci",
+        " 3 Promociones en ALICANTE 3 Promociones en HUELVA/ISLA CANELA 23 Promociones en MADRID 2 Promociones en SEVILLA 3 Promociones en VALLADOLID 2 Promociones en VALENCIA 1 Promoción en ASTURIAS 3 Promociones en CáCERES 2 Promociones en GUADALAJARA 2 Pr"
+      ]
+    },
+    {
+      "sourceId": "darya",
+      "name": "Darya Homes",
+      "url": "https://www.daryahomes.com/",
+      "checkedAt": "2026-12-16T23:56:19.999608+00:00",
+      "status": "ok",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "finalUrl": "https://www.daryahomes.com/",
+      "pageTitle": "Promotora Inmobiliaria de obra nueva | Darya Homes",
+      "metaEvidence": [
+        "Exclusivas viviendas de obra nueva en las mejores ubicaciones de Madrid y Costa del Sol. ¡Contáctanos para encontrar tu hogar!",
+        "Promotora Inmobiliaria de obra nueva | Darya Homes",
+        "Exclusivas viviendas de obra nueva en las mejores ubicaciones de Madrid y Costa del Sol. ¡Contáctanos para encontrar tu hogar!"
+      ],
+      "contentSha256": "25fb999211442d3a69a990fd18797e3509c0937fcea6227fc7b60843cb1e738a",
+      "candidateLinks": [],
+      "jsonLdEvidence": [],
+      "keywordEvidence": [
+        "Promotora Inmobiliaria de obra nueva | Darya Homes var sitio=\"\"; var sitio=\"\"; $(function(){ $(\"h1\").each(function(){ $(this).append(\"<div></div>\"); }); $(\"h2\").each(function(){ $(this).",
+        "url\\\":\\\"perchel\\\",\\\"hiddenh1\\\":\\\"\\\",\\\"seodescription\\\":\\\"Darya Homes | Perchel Exclusivas viviendas de obra nueva en Perchel Málaga\\\",\\\"seoh1\\\":\\\"Darya Homes | Promotora inmobiliaria de obra nueva\\\",\\\"seoname\\\":\\\"Darya Homes | Promotora inmobiliaria",
+        "el\\\",\\\"hiddenh1\\\":\\\"\\\",\\\"seodescription\\\":\\\"Darya Homes | Perchel Exclusivas viviendas de obra nueva en Perchel Málaga\\\",\\\"seoh1\\\":\\\"Darya Homes | Promotora inmobiliaria de obra nueva\\\",\\\"seoname\\\":\\\"Darya Homes | Promotora inmobiliaria de obra nueva",
+        "das de obra nueva en Perchel Málaga\\\",\\\"seoh1\\\":\\\"Darya Homes | Promotora inmobiliaria de obra nueva\\\",\\\"seoname\\\":\\\"Darya Homes | Promotora inmobiliaria de obra nueva\\\"},{\\\"visible\\\":0,\\\"language\\\":\\\"EN\\\",\\\"name\\\":\\\"\\\",\\\"description\\\":\\\"\\\",\\\"tags\\\":",
+        "motora inmobiliaria de obra nueva\\\",\\\"seoname\\\":\\\"Darya Homes | Promotora inmobiliaria de obra nueva\\\"},{\\\"visible\\\":0,\\\"language\\\":\\\"EN\\\",\\\"name\\\":\\\"\\\",\\\"description\\\":\\\"\\\",\\\"tags\\\":\\\"\\\",\\\"url\\\":\\\"jardines-del-paseo-del-prado\\\",\\\"hiddenh1\\\":\\\"\\\"}]\",",
+        "el nuevo pulso de M%26aacute%3Blaga.%3C%2Fp%3E%0A%0A%3Cp%3ECinco plantas que albergan 138 viviendas de diferentes tipolog%26iacute%3Bas%2C desde estudios hasta d%26uacute%3Bplex de 4 dormitorios%2C todas con terraza y pensadas para adaptarse a cada ",
+        " 10:33:37\",\"importacion\":null,\"pos\":null,\"seoh1\":\"Darya Homes | Promotora inmobiliaria de obra nueva\",\"user\":\"inesturegano\",\"user_create\":null,\"seoname\":\"Darya Homes | Promotora inmobiliaria de obra nueva\",\"seodescription\":\"Darya Homes | Perchel Excl",
+        "ser\":\"inesturegano\",\"user_create\":null,\"seoname\":\"Darya Homes | Promotora inmobiliaria de obra nueva\",\"seodescription\":\"Darya Homes | Perchel Exclusivas viviendas de obra nueva en Perchel Málaga\",\"isurl\":1,\"url_cont\":\"proyectos\",\"url_lang\":\"[\\n {\\n \\",
+        " Promotora inmobiliaria de obra nueva\",\"seodescription\":\"Darya Homes | Perchel Exclusivas viviendas de obra nueva en Perchel Málaga\",\"isurl\":1,\"url_cont\":\"proyectos\",\"url_lang\":\"[\\n {\\n \\\"language\\\": \\\"ES\\\",\\n \\\"url\\\": \\\"proyectos\\\"\\n },\\n {\\n \\\"lan",
+        "mobiliaria de obra nueva\",\"seodescription\":\"Darya Homes | Perchel Exclusivas viviendas de obra nueva en Perchel Málaga\",\"isurl\":1,\"url_cont\":\"proyectos\",\"url_lang\":\"[\\n {\\n \\\"language\\\": \\\"ES\\\",\\n \\\"url\\\": \\\"proyectos\\\"\\n },\\n {\\n \\\"language\\\": \\\"EN\\",
+        "\",\\\"url\\\":\\\"san-enrique\\\",\\\"hiddenh1\\\":\\\"\\\",\\\"seodescription\\\":\\\"Darya Homes | Exclusivas viviendas de obra nueva en Madrid \\\",\\\"date_publish\\\":\\\"2024-12-22\\\",\\\"seoname\\\":\\\"San Enrique - Darya Homes\\\"},{\\\"visible\\\":1,\\\"language\\\":\\\"EN\\\",\\\"name\\\":\\\"S",
+        "an-enrique\\\",\\\"hiddenh1\\\":\\\"\\\",\\\"seodescription\\\":\\\"Darya Homes | Exclusivas viviendas de obra nueva en Madrid \\\",\\\"date_publish\\\":\\\"2024-12-22\\\",\\\"seoname\\\":\\\"San Enrique - Darya Homes\\\"},{\\\"visible\\\":1,\\\"language\\\":\\\"EN\\\",\\\"name\\\":\\\"San Enrique\\\",\\",
+        "te\":null,\"seoname\":\"San Enrique - Darya Homes\",\"seodescription\":\"Darya Homes | Exclusivas viviendas de obra nueva en Madrid \",\"isurl\":1,\"url_cont\":\"proyectos\",\"url_lang\":\"[\\n {\\n \\\"language\\\": \\\"ES\\\",\\n \\\"url\\\": \\\"proyectos\\\"\\n },\\n {\\n \\\"language\\\"",
+        "name\":\"San Enrique - Darya Homes\",\"seodescription\":\"Darya Homes | Exclusivas viviendas de obra nueva en Madrid \",\"isurl\":1,\"url_cont\":\"proyectos\",\"url_lang\":\"[\\n {\\n \\\"language\\\": \\\"ES\\\",\\n \\\"url\\\": \\\"proyectos\\\"\\n },\\n {\\n \\\"language\\\": \\\"EN\\\",\\n \\\"",
+        "\\\":\\\"\\\",\\\"url\\\":\\\"bera-los-berrocales-madrid\\\",\\\"hiddenh1\\\":\\\"\\\",\\\"seodescription\\\":\\\"165 viviendas de obra nueva de 1 a 3 dormitorios con garaje y trastero en Los Berrocales, Madrid. Piscinas, gimnasio, sauna, cine y terraza en azotea con vistas al"
+      ]
+    },
+    {
+      "sourceId": "habitat",
+      "name": "Habitat Inmobiliaria",
+      "url": "https://www.habitatinmobiliaria.com/promociones/",
+      "checkedAt": "2026-12-16T23:56:19.999608+00:00",
+      "status": "ok",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "finalUrl": "https://www.habitatinmobiliaria.com/promociones/",
+      "pageTitle": "▷Casas en venta | Promociones de Obra Nueva",
+      "metaEvidence": [
+        "En Habitat contamos con las mejores promociones de Obra Nueva. ¡Encuentra tu vivienda de nueva construcción en las mejores zonas! 🏠",
+        "▷Casas en venta | Promociones de Obra Nueva",
+        "En Habitat contamos con las mejores promociones de Obra Nueva. ¡Encuentra tu vivienda de nueva construcción en las mejores zonas! 🏠"
+      ],
+      "contentSha256": "4ad913d43558b5f5d146a51ca217a1e816df6551d4fefc67cca11b619792b6aa",
+      "candidateLinks": [
+        {
+          "title": "Ver todas",
+          "url": "https://www.habitatinmobiliaria.com/promociones/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Promociones en A Coruña",
+          "url": "https://www.habitatinmobiliaria.com/promociones/a-coruna/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Promociones en Alicante",
+          "url": "https://www.habitatinmobiliaria.com/promociones/alicante/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Promociones en Asturias",
+          "url": "https://www.habitatinmobiliaria.com/promociones/asturias/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Promociones en Barcelona",
+          "url": "https://www.habitatinmobiliaria.com/promociones/barcelona/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Promociones en Cantabria",
+          "url": "https://www.habitatinmobiliaria.com/promociones/cantabria/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Promociones en Castellón",
+          "url": "https://www.habitatinmobiliaria.com/promociones/castellon/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Promociones en Córdoba",
+          "url": "https://www.habitatinmobiliaria.com/promociones/cordoba/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Promociones en Girona",
+          "url": "https://www.habitatinmobiliaria.com/promociones/girona/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Promociones en Gran Canaria",
+          "url": "https://www.habitatinmobiliaria.com/promociones/gran-canaria/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Promociones en Madrid",
+          "url": "https://www.habitatinmobiliaria.com/promociones/madrid/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Promociones en Málaga",
+          "url": "https://www.habitatinmobiliaria.com/promociones/malaga/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Promociones en Murcia",
+          "url": "https://www.habitatinmobiliaria.com/promociones/murcia/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Promociones en Pontevedra",
+          "url": "https://www.habitatinmobiliaria.com/promociones/pontevedra/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Promociones en Sevilla",
+          "url": "https://www.habitatinmobiliaria.com/promociones/sevilla/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Promociones en Valencia",
+          "url": "https://www.habitatinmobiliaria.com/promociones/valencia/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Promociones en Valladolid",
+          "url": "https://www.habitatinmobiliaria.com/promociones/valladolid/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Promociones Entregadas",
+          "url": "https://www.habitatinmobiliaria.com/promociones-entregadas/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Obras iniciadas Habitat Parque Ahijones Madrid, Madrid 2, 3 Dormitorios Desde 463.000 € Promoción en construcción",
+          "url": "https://www.habitatinmobiliaria.com/promociones/madrid/habitat-parque-ahijones/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Promoción vendida Habitat Paseo Berrocales Madrid, Madrid Promoción en construcción",
+          "url": "https://www.habitatinmobiliaria.com/promociones/madrid/habitat-paseo-berrocales/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Plazas de garaje disponible Habitat Paseo del Cañaveral Madrid, Madrid",
+          "url": "https://www.habitatinmobiliaria.com/promociones/madrid/habitat-paseo-del-canaveral/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Habitat La Encina Tres Cantos, Madrid Promoción entregada",
+          "url": "https://www.habitatinmobiliaria.com/promociones/madrid/habitat-la-encina/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Habitat Ronda de Segovia Madrid, Madrid Promoción entregada",
+          "url": "https://www.habitatinmobiliaria.com/promociones/madrid/habitat-ronda-de-segovia/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Habitat El Almez Tres Cantos, Madrid Promoción entregada",
+          "url": "https://www.habitatinmobiliaria.com/promociones/madrid/habitat-el-almez/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Habitat Soto del Cañaveral Madrid, Madrid Promoción entregada",
+          "url": "https://www.habitatinmobiliaria.com/promociones/madrid/habitat-soto-del-canaveral/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Habitat Villalba Collado Villalba, Madrid Promoción entregada",
+          "url": "https://www.habitatinmobiliaria.com/promociones/madrid/habitat-villalba/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Habitat Valdemoro Valdemoro, Madrid Promoción entregada",
+          "url": "https://www.habitatinmobiliaria.com/promociones/madrid/habitat-valdemoro/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Habitat Pintor Velázquez , Promoción entregada",
+          "url": "https://www.habitatinmobiliaria.com/promociones/madrid/habitat-pintor-velazquez/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Habitat Jardines de Rivas Rivas-Vaciamadrid, Madrid Promoción entregada",
+          "url": "https://www.habitatinmobiliaria.com/promociones/madrid/habitat-jardines-de-rivas/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Habitat Jardines de Velilla Madrid, Madrid Promoción entregada",
+          "url": "https://www.habitatinmobiliaria.com/promociones/madrid/habitat-jardines-de-velilla/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "2",
+          "url": "https://www.habitatinmobiliaria.com/promociones/?page=2",
+          "evidenceType": "link"
+        },
+        {
+          "title": "3",
+          "url": "https://www.habitatinmobiliaria.com/promociones/?page=3",
+          "evidenceType": "link"
+        },
+        {
+          "title": "4",
+          "url": "https://www.habitatinmobiliaria.com/promociones/?page=4",
+          "evidenceType": "link"
+        },
+        {
+          "title": "8",
+          "url": "https://www.habitatinmobiliaria.com/promociones/?page=8",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Últimas viviendas. Entrega 2027 Habitat Nuevo San Lucas Málaga, Málaga 1, 2, 3 dormitorios Desde 285.000 € Promoción en construcción",
+          "url": "https://www.habitatinmobiliaria.com/promociones/malaga/habitat-nuevo-san-lucas/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Obras Avanzadas Habitat Z2 Collection Málaga, Málaga 2 dormitorios Desde 370.000 €",
+          "url": "https://www.habitatinmobiliaria.com/promociones/malaga/habitat-z2-collection/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Inicio de Obras Habitat La Vega Gayarre Arroyo de la Encomienda, Valladolid 2, 3, 4 dormitorios Desde 218.000 €",
+          "url": "https://www.habitatinmobiliaria.com/promociones/valladolid/habitat-la-vega-gayarre/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Obras iniciadas Habitat Sala Badrinas Terrassa, Barcelona 2 dormitorios Desde 243.500 €",
+          "url": "https://www.habitatinmobiliaria.com/promociones/barcelona/habitat-sala-badrinas/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Obras Iniciadas Habitat Alvareda Dos Hermanas, Sevilla 2, 3, 4 dormitorios Desde 236.000 € Promoción en construcción",
+          "url": "https://www.habitatinmobiliaria.com/promociones/sevilla/habitat-alvareda/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Obras iniciadas Habitat Jardines de Lemos Sevilla, Sevilla 2, 3, 4 dormitorios Desde 242.000 € Promoción en construcción",
+          "url": "https://www.habitatinmobiliaria.com/promociones/sevilla/habitat-jardines-de-lemos/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Promoción entregada Habitat Sophia Mairena del Aljarafe, Sevilla",
+          "url": "https://www.habitatinmobiliaria.com/promociones/sevilla/habitat-sophia/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "▷Habitat Inmobiliaria | Encuentra Tu Casa de Obra Nueva",
+          "url": "https://www.habitatinmobiliaria.com/",
+          "evidenceType": "json-ld"
+        },
+        {
+          "title": "▷Habitat Inmobiliaria | Encuentra Tu Casa de Obra Nueva",
+          "url": "https://www.habitatinmobiliaria.com/promociones/",
+          "evidenceType": "json-ld"
+        }
+      ],
+      "jsonLdEvidence": [
+        {
+          "type": "WebSite, Organization, BreadcrumbList",
+          "name": "▷Habitat Inmobiliaria | Encuentra Tu Casa de Obra Nueva",
+          "url": "https://www.habitatinmobiliaria.com/",
+          "description": "En Habitat contamos con las mejores promociones de Obra Nueva. ¡Encuentra tu vivienda de nueva construcción en las mejores zonas! 🏠"
+        },
+        {
+          "type": "ListItem",
+          "name": "▷Habitat Inmobiliaria | Encuentra Tu Casa de Obra Nueva"
+        }
+      ],
+      "keywordEvidence": [
+        "▷Casas en venta | Promociones de Obra Nueva // Picture element HTML5 shiv document.createElement( \"picture\" ); var dataLayer = [] (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'",
+        "▷Casas en venta | Promociones de Obra Nueva // Picture element HTML5 shiv document.createElement( \"picture\" ); var dataLayer = [] (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new ",
+        "HPH6'); Español English #} Català #} Llámanos GRATIS al 900 100 420 Contáctanos Ver todas Promociones en A Coruña Promociones en Alicante Promociones en Asturias Promociones en Barcelona Promociones en Cantabria Promociones en Castellón Promociones ",
+        "#} Català #} Llámanos GRATIS al 900 100 420 Contáctanos Ver todas Promociones en A Coruña Promociones en Alicante Promociones en Asturias Promociones en Barcelona Promociones en Cantabria Promociones en Castellón Promociones en Córdoba Promociones e",
+        "ATIS al 900 100 420 Contáctanos Ver todas Promociones en A Coruña Promociones en Alicante Promociones en Asturias Promociones en Barcelona Promociones en Cantabria Promociones en Castellón Promociones en Córdoba Promociones en Girona Promociones en ",
+        "áctanos Ver todas Promociones en A Coruña Promociones en Alicante Promociones en Asturias Promociones en Barcelona Promociones en Cantabria Promociones en Castellón Promociones en Córdoba Promociones en Girona Promociones en Gran Canaria Promociones",
+        "ones en A Coruña Promociones en Alicante Promociones en Asturias Promociones en Barcelona Promociones en Cantabria Promociones en Castellón Promociones en Córdoba Promociones en Girona Promociones en Gran Canaria Promociones en Madrid Promociones en",
+        "nes en Alicante Promociones en Asturias Promociones en Barcelona Promociones en Cantabria Promociones en Castellón Promociones en Córdoba Promociones en Girona Promociones en Gran Canaria Promociones en Madrid Promociones en Málaga Promociones en Mu",
+        "es en Asturias Promociones en Barcelona Promociones en Cantabria Promociones en Castellón Promociones en Córdoba Promociones en Girona Promociones en Gran Canaria Promociones en Madrid Promociones en Málaga Promociones en Murcia Promociones en Ponte",
+        "nes en Barcelona Promociones en Cantabria Promociones en Castellón Promociones en Córdoba Promociones en Girona Promociones en Gran Canaria Promociones en Madrid Promociones en Málaga Promociones en Murcia Promociones en Pontevedra Promociones en Se",
+        "ciones en Cantabria Promociones en Castellón Promociones en Córdoba Promociones en Girona Promociones en Gran Canaria Promociones en Madrid Promociones en Málaga Promociones en Murcia Promociones en Pontevedra Promociones en Sevilla Promociones en V",
+        "nes en Castellón Promociones en Córdoba Promociones en Girona Promociones en Gran Canaria Promociones en Madrid Promociones en Málaga Promociones en Murcia Promociones en Pontevedra Promociones en Sevilla Promociones en Valencia Promociones en Valla",
+        "ciones en Córdoba Promociones en Girona Promociones en Gran Canaria Promociones en Madrid Promociones en Málaga Promociones en Murcia Promociones en Pontevedra Promociones en Sevilla Promociones en Valencia Promociones en Valladolid Promociones Entr",
+        "ociones en Girona Promociones en Gran Canaria Promociones en Madrid Promociones en Málaga Promociones en Murcia Promociones en Pontevedra Promociones en Sevilla Promociones en Valencia Promociones en Valladolid Promociones Entregadas Promociones Loc",
+        "ociones en Gran Canaria Promociones en Madrid Promociones en Málaga Promociones en Murcia Promociones en Pontevedra Promociones en Sevilla Promociones en Valencia Promociones en Valladolid Promociones Entregadas Promociones Locales Locales en Alican"
+      ]
+    },
+    {
+      "sourceId": "lucasfox-newbuild",
+      "name": "Lucas Fox · Obra nueva Madrid",
+      "url": "https://www.lucasfox.es/obra-nueva-en-madrid.html",
+      "checkedAt": "2026-12-16T23:56:19.999608+00:00",
+      "status": "ok",
+      "httpStatus": 200,
+      "contentType": "text/html;charset=utf-8",
+      "finalUrl": "https://www.lucasfox.es/obra-nueva-en-madrid.html",
+      "pageTitle": "Obra nueva en Madrid - Promociones en venta - Dils Lucas Fox",
+      "metaEvidence": [
+        "Descubre promociones de obra nueva en Madrid con Dils Lucas Fox. Pisos y casas de lujo en zonas destacadas y asesoramiento durante todo el proceso."
+      ],
+      "contentSha256": "1b98538f8d8750c8d1312514449c3e3c0bfceae115fdbec63261dbd08b69f6e6",
+      "candidateLinks": [
+        {
+          "title": "Obra Nueva",
+          "url": "https://www.lucasfox.es/obra-nueva-de-lujo.html",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Summit Valdemarín — Exclusiva promoción de obra nueva en Valdemarín, Madrid.",
+          "url": "https://www.lucasfox.es/obra-nueva/summit-valdemarin.html",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Venta de viviendas",
+          "url": "https://www.lucasfox.es/venta-de-viviendas.html",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Barcelona Ciudad",
+          "url": "https://www.lucasfox.es/viviendas/espana/barcelona/barcelona-ciudad.html",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Costa Brava",
+          "url": "https://www.lucasfox.es/viviendas/espana/costa-brava.html",
+          "evidenceType": "link"
+        },
+        {
+          "title": "La Cerdanya",
+          "url": "https://www.lucasfox.es/viviendas/espana/la-cerdanya.html",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Madrid",
+          "url": "https://www.lucasfox.es/viviendas/espana/madrid.html",
+          "evidenceType": "link"
+        },
+        {
+          "title": "La Moraleja",
+          "url": "https://www.lucasfox.es/viviendas/espana/madrid/la-moraleja.html",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Maresme",
+          "url": "https://www.lucasfox.es/viviendas/espana/barcelona/maresme.html",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Valencia",
+          "url": "https://www.lucasfox.es/viviendas/espana/valencia.html",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Sitges",
+          "url": "https://www.lucasfox.es/viviendas/espana/barcelona/sitges.html",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Andorra",
+          "url": "https://www.lucasfox.es/viviendas/andorra.html",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Tarragona",
+          "url": "https://www.lucasfox.es/viviendas/espana/costa-dorada/tarragona.html",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Vilanova",
+          "url": "https://www.lucasfox.es/viviendas/espana/barcelona/vilanova-i-la-geltru.html",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Playa de San Juan",
+          "url": "https://www.lucasfox.es/viviendas/espana/costa-blanca/alicante/playa-de-san-juan.html",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Calafell",
+          "url": "https://www.lucasfox.es/viviendas/espana/costa-dorada/calafell.html",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Obra Nueva",
+          "url": "https://www.lucasfox.es/obra-nueva-de-lujo.html",
+          "evidenceType": "json-ld"
+        }
+      ],
+      "jsonLdEvidence": [
+        {
+          "type": "BreadcrumbList"
+        },
+        {
+          "type": "ListItem"
+        },
+        {
+          "name": "Obra Nueva",
+          "url": "https://www.lucasfox.es/obra-nueva-de-lujo.html"
+        },
+        {
+          "name": "Madrid",
+          "url": "https://www.lucasfox.es/obra-nueva-en-madrid.html"
+        }
+      ],
+      "keywordEvidence": [
+        "if(document.documentElement){document.documentElement.className='js';} Obra nueva en Madrid - Promociones en venta - Dils Lucas Fox dataLayer = [{\"page_language\":\"es\"}]; (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': ne",
+        "ocument.documentElement){document.documentElement.className='js';} Obra nueva en Madrid - Promociones en venta - Dils Lucas Fox dataLayer = [{\"page_language\":\"es\"}]; (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),eve",
+        "edad MyLucasFox Cerrar sesión Inicio Comprar Alquilar Vender Propiedad Alquilar Propiedad Obra Nueva Localidades Contacto Navegación del sitio web Real Estate Inicio Comprar Alquilar Vender Propiedad Alquilar Propiedad Obra Nueva Localidades Contacto",
+        "ión del sitio web Real Estate Inicio Comprar Alquilar Vender Propiedad Alquilar Propiedad Obra Nueva Localidades Contacto Compañía Sobre nosotros Servicios Blog Español Busca una propiedad MyLucasFox Cerrar sesión Busca una propiedad Atrás English De",
+        "iedad Atrás English Deutsch Русский Català Français Português Nederlands Svenska Italiano Promociones de obra nueva en Madrid En Dils Lucas Fox nos enorgullecemos de ofrecer algunas de las mejores propiedades de nueva construcción en venta en Madrid",
+        "lish Deutsch Русский Català Français Português Nederlands Svenska Italiano Promociones de obra nueva en Madrid En Dils Lucas Fox nos enorgullecemos de ofrecer algunas de las mejores propiedades de nueva construcción en venta en Madrid Barcelona Costa",
+        "Maresme Menorca Tarragona Valencia Vigo Andorra Francia Portugal Estepona Miami Todas las promociones de obra nueva Madrid Tenemos 27 promociones disponibles en 12 localidades incluyendo Ciudad de Madrid, Boadilla del Monte & Aravaca function map_in",
+        " Tarragona Valencia Vigo Andorra Francia Portugal Estepona Miami Todas las promociones de obra nueva Madrid Tenemos 27 promociones disponibles en 12 localidades incluyendo Ciudad de Madrid, Boadilla del Monte & Aravaca function map_initialize_5442(){",
+        "rra Francia Portugal Estepona Miami Todas las promociones de obra nueva Madrid Tenemos 27 promociones disponibles en 12 localidades incluyendo Ciudad de Madrid, Boadilla del Monte & Aravaca function map_initialize_5442(){ // console.log(\"map_initial",
+        "tps://images.lucasfox.com/development/4x3_280w/38D9AF27B6.jpg\",\"lng\":-3.776600,\"summary\":\"Promoción de obra nueva con villas pareadas y adosadas de 300 m² con 3 y 4 dormitorios en venta en una de las zonas residenciales más deseadas de Pozuelo.\",\"re",
+        "lucasfox.com/development/4x3_280w/38D9AF27B6.jpg\",\"lng\":-3.776600,\"summary\":\"Promoción de obra nueva con villas pareadas y adosadas de 300 m² con 3 y 4 dormitorios en venta en una de las zonas residenciales más deseadas de Pozuelo.\",\"reference\":\"ALIC",
+        "n villas pareadas y adosadas de 300 m² con 3 y 4 dormitorios en venta en una de las zonas residenciales más deseadas de Pozuelo.\",\"reference\":\"ALICANTE-POZUELO\",\"title\":\"ALICANTE EN POZUELO\",\"pricestring\":\"Precio desde 1.390.000 €\",\"url\":\"/obra-nueva/",
+        "es.lucasfox.com/development/4x3_280w/1F111321AC.jpg\",\"lng\":-3.663373,\"summary\":\"Exclusiva promoción de pisos de obra nueva con piscina comunitaria, gimnasio, terrazas y jardines en venta en Arturo Soria, Madrid\",\"reference\":\"ALLENDESALAZAR\",\"title\":",
+        "pment/4x3_280w/1F111321AC.jpg\",\"lng\":-3.663373,\"summary\":\"Exclusiva promoción de pisos de obra nueva con piscina comunitaria, gimnasio, terrazas y jardines en venta en Arturo Soria, Madrid\",\"reference\":\"ALLENDESALAZAR\",\"title\":\"ALLENDESALAZAR\",\"price",
+        "es.lucasfox.com/development/4x3_280w/2DE1E1F2EB.jpg\",\"lng\":-3.657190,\"summary\":\"Exclusiva promoción de obra nueva en Arturo Soria, con pisos con amplias terrazas, jardines y zonas comunes en venta en una de las áreas residenciales más prestigiosas d"
+      ]
+    },
+    {
+      "sourceId": "habitaclia-newbuild",
+      "name": "Habitaclia · Obra nueva Ciudad Lineal",
+      "url": "https://www.habitaclia.com/promociones-obra-nueva/comprar/pisos/madrid-provincia/madrid-capital/ciudad-lineal/s",
+      "checkedAt": "2026-12-16T23:56:19.999608+00:00",
+      "status": "ok",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "finalUrl": "https://www.habitaclia.com/promociones-obra-nueva/comprar/pisos/madrid-provincia/madrid-capital/ciudad-lineal/s",
+      "pageTitle": "6 promociones de obra nueva en Ciudad Lineal - habitaclia",
+      "metaEvidence": [
+        "6 promociones de obra nueva en Ciudad Lineal - habitaclia",
+        "Descubre las 6 promociones de obra nueva en Ciudad Lineal. Pisos, chalets y más de promotoras.",
+        "Descubre las 6 promociones de obra nueva en Ciudad Lineal. Pisos, chalets y más de promotoras."
+      ],
+      "contentSha256": "07c811e7d1e7d3bacaccc8fd54192569ae2da579943cad8b540098829dd9661c",
+      "candidateLinks": [
+        {
+          "title": "Mapa",
+          "url": "https://www.habitaclia.com/promociones-obra-nueva/comprar/pisos/madrid-provincia/madrid-capital/ciudad-lineal/sm",
+          "evidenceType": "link"
+        },
+        {
+          "title": "RESIDENCIAL LAGO CONSTANZA: 10 viviendas. Una manera más exclusiva de vivir.",
+          "url": "https://www.habitaclia.com/promocion-obra-nueva/residencial-lago-constanza-10-viviendas-una-manera-mas-exclusiva-de-vivir/calle-del-lago-constanza-12/ciudad-lineal/madrid-capital/ca3c8758-75bb-46c9-a1a9-4ff5841ddd45/d",
+          "evidenceType": "link"
+        },
+        {
+          "title": "ALMA GPC40",
+          "url": "https://www.habitaclia.com/promocion-obra-nueva/alma-gpc40/calle-german-perez-carrasco-40/ciudad-lineal/madrid-capital/73981c88-486e-454a-826c-6ccf360d3456/d",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Un proyecto residencial de 19 viviendas de 1, 2 y 3 dormitorios en López de Hoyos 247, cerca de Arturo S",
+          "url": "https://www.habitaclia.com/promocion-obra-nueva/un-proyecto-residencial-de-19-viviendas-de-1-2-y-3-dormitorios-en-lopez-de-hoyos-247-cerca-de-arturo-s/calle-de-lopez-de-hoyos-247/ciudad-lineal/madrid-capital/00c88ac5-d214-4304-adec-04256fdd88a3/d",
+          "evidenceType": "link"
+        },
+        {
+          "title": "ALCALÁ 254",
+          "url": "https://www.habitaclia.com/promocion-obra-nueva/alcala-254/ciudad-lineal/madrid-capital/f0b8bbed-a6dd-4108-8280-1910f22b4740/d",
+          "evidenceType": "link"
+        },
+        {
+          "title": "VAE ARTURO SORIA",
+          "url": "https://www.habitaclia.com/promocion-obra-nueva/vae-arturo-soria/ciudad-lineal/madrid-capital/40358d25-8e8b-4d7d-9c05-f98567545c7f/d",
+          "evidenceType": "link"
+        },
+        {
+          "title": "LAS ROSAS PLAZA | Obra Nueva en Calle Villaescusa, 62",
+          "url": "https://www.habitaclia.com/promocion-obra-nueva/las-rosas-plaza-obra-nueva-en-calle-villaescusa-62/calle-de-villaescusa-62/ciudad-lineal/madrid-capital/52d55ac3-671a-4f0a-85d0-993e2f1370a1/d",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Madrid provincia",
+          "url": "https://www.habitaclia.com/promociones-obra-nueva/comprar/pisos/madrid-provincia/s",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Madrid, Zona de",
+          "url": "https://www.habitaclia.com/promociones-obra-nueva/comprar/pisos/madrid-provincia/madrid-zona-de/s",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Madrid Capital",
+          "url": "https://www.habitaclia.com/promociones-obra-nueva/comprar/pisos/madrid-provincia/madrid-capital/s",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Ventas 2",
+          "url": "https://www.habitaclia.com/promociones-obra-nueva/comprar/pisos/madrid-provincia/madrid-capital/ciudad-lineal/ventas/s",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Colina 2",
+          "url": "https://www.habitaclia.com/promociones-obra-nueva/comprar/pisos/madrid-provincia/madrid-capital/ciudad-lineal/colina/s",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Quintana 1",
+          "url": "https://www.habitaclia.com/promociones-obra-nueva/comprar/pisos/madrid-provincia/madrid-capital/ciudad-lineal/quintana/s",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Pueblo Nuevo 1",
+          "url": "https://www.habitaclia.com/promociones-obra-nueva/comprar/pisos/madrid-provincia/madrid-capital/ciudad-lineal/pueblo-nuevo/s",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Vicálvaro 15",
+          "url": "https://www.habitaclia.com/promociones-obra-nueva/comprar/pisos/madrid-provincia/madrid-capital/vicalvaro/s",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Tetuán 5",
+          "url": "https://www.habitaclia.com/promociones-obra-nueva/comprar/pisos/madrid-provincia/madrid-capital/tetuan/s",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Carabanchel 4",
+          "url": "https://www.habitaclia.com/promociones-obra-nueva/comprar/pisos/madrid-provincia/madrid-capital/carabanchel/s",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Barrio de Salamanca 3",
+          "url": "https://www.habitaclia.com/promociones-obra-nueva/comprar/pisos/madrid-provincia/madrid-capital/barrio-de-salamanca/s",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Puente de Vallecas 3",
+          "url": "https://www.habitaclia.com/promociones-obra-nueva/comprar/pisos/madrid-provincia/madrid-capital/puente-de-vallecas/s",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Chamartín 2",
+          "url": "https://www.habitaclia.com/promociones-obra-nueva/comprar/pisos/madrid-provincia/madrid-capital/chamartin/s",
+          "evidenceType": "link"
+        },
+        {
+          "title": "San Blas 2",
+          "url": "https://www.habitaclia.com/promociones-obra-nueva/comprar/pisos/madrid-provincia/madrid-capital/san-blas/s",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Villa de Vallecas 2",
+          "url": "https://www.habitaclia.com/promociones-obra-nueva/comprar/pisos/madrid-provincia/madrid-capital/villa-de-vallecas/s",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Villaverde 1",
+          "url": "https://www.habitaclia.com/promociones-obra-nueva/comprar/pisos/madrid-provincia/madrid-capital/villaverde/s",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Latina 1",
+          "url": "https://www.habitaclia.com/promociones-obra-nueva/comprar/pisos/madrid-provincia/madrid-capital/latina/s",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Hortaleza 1",
+          "url": "https://www.habitaclia.com/promociones-obra-nueva/comprar/pisos/madrid-provincia/madrid-capital/hortaleza/s",
+          "evidenceType": "link"
+        },
+        {
+          "title": "RESIDENCIAL LAGO CONSTANZA: 10 viviendas. Una manera más exclusiva de vivir.",
+          "url": "https://www.habitaclia.com/promocion-obra-nueva/residencial-lago-constanza-10-viviendas-una-manera-mas-exclusiva-de-vivir/calle-del-lago-constanza-12/ciudad-lineal/madrid-capital/ca3c8758-75bb-46c9-a1a9-4ff5841ddd45/d",
+          "evidenceType": "json-ld"
+        },
+        {
+          "title": "Un proyecto residencial de 19 viviendas de 1, 2 y 3 dormitorios en López de Hoyos 247, cerca de Arturo S",
+          "url": "https://www.habitaclia.com/promocion-obra-nueva/un-proyecto-residencial-de-19-viviendas-de-1-2-y-3-dormitorios-en-lopez-de-hoyos-247-cerca-de-arturo-s/calle-de-lopez-de-hoyos-247/ciudad-lineal/madrid-capital/00c88ac5-d214-4304-adec-04256fdd88a3/d",
+          "evidenceType": "json-ld"
+        },
+        {
+          "title": "LAS ROSAS PLAZA | Obra Nueva en Calle Villaescusa, 62",
+          "url": "https://www.habitaclia.com/promocion-obra-nueva/las-rosas-plaza-obra-nueva-en-calle-villaescusa-62/calle-de-villaescusa-62/ciudad-lineal/madrid-capital/52d55ac3-671a-4f0a-85d0-993e2f1370a1/d",
+          "evidenceType": "json-ld"
+        }
+      ],
+      "jsonLdEvidence": [
+        {
+          "type": "BreadcrumbList"
+        },
+        {
+          "type": "ListItem",
+          "name": "habitaclia"
+        },
+        {
+          "type": "ListItem",
+          "name": "Madrid provincia"
+        },
+        {
+          "type": "ListItem",
+          "name": "Madrid, Zona de"
+        },
+        {
+          "type": "ListItem",
+          "name": "Madrid Capital"
+        },
+        {
+          "type": "ListItem",
+          "name": "Ciudad Lineal"
+        },
+        {
+          "type": "ItemList"
+        },
+        {
+          "type": "ListItem"
+        },
+        {
+          "type": "Product, Residence",
+          "name": "RESIDENCIAL LAGO CONSTANZA: 10 viviendas. Una manera más exclusiva de vivir.",
+          "url": "https://www.habitaclia.com/promocion-obra-nueva/residencial-lago-constanza-10-viviendas-una-manera-mas-exclusiva-de-vivir/calle-del-lago-constanza-12/ciudad-lineal/madrid-capital/ca3c8758-75bb-46c9-a1a9-4ff5841ddd45/d",
+          "priceEvidence": "425000"
+        },
+        {
+          "type": "PostalAddress"
+        },
+        {
+          "type": "AggregateOffer"
+        },
+        {
+          "type": "Product, Residence",
+          "name": "ALMA GPC40",
+          "url": "https://www.habitaclia.com/promocion-obra-nueva/alma-gpc40/calle-german-perez-carrasco-40/ciudad-lineal/madrid-capital/73981c88-486e-454a-826c-6ccf360d3456/d",
+          "priceEvidence": "499000"
+        },
+        {
+          "type": "Product, Residence",
+          "name": "Un proyecto residencial de 19 viviendas de 1, 2 y 3 dormitorios en López de Hoyos 247, cerca de Arturo S",
+          "url": "https://www.habitaclia.com/promocion-obra-nueva/un-proyecto-residencial-de-19-viviendas-de-1-2-y-3-dormitorios-en-lopez-de-hoyos-247-cerca-de-arturo-s/calle-de-lopez-de-hoyos-247/ciudad-lineal/madrid-capital/00c88ac5-d214-4304-adec-04256fdd88a3/d",
+          "priceEvidence": "624000"
+        },
+        {
+          "type": "Product, Residence",
+          "name": "ALCALÁ 254",
+          "url": "https://www.habitaclia.com/promocion-obra-nueva/alcala-254/ciudad-lineal/madrid-capital/f0b8bbed-a6dd-4108-8280-1910f22b4740/d",
+          "priceEvidence": "317700"
+        },
+        {
+          "type": "Product, Residence",
+          "name": "VAE ARTURO SORIA",
+          "url": "https://www.habitaclia.com/promocion-obra-nueva/vae-arturo-soria/ciudad-lineal/madrid-capital/40358d25-8e8b-4d7d-9c05-f98567545c7f/d",
+          "priceEvidence": "575000"
+        },
+        {
+          "type": "Product, Residence",
+          "name": "LAS ROSAS PLAZA | Obra Nueva en Calle Villaescusa, 62",
+          "url": "https://www.habitaclia.com/promocion-obra-nueva/las-rosas-plaza-obra-nueva-en-calle-villaescusa-62/calle-de-villaescusa-62/ciudad-lineal/madrid-capital/52d55ac3-671a-4f0a-85d0-993e2f1370a1/d",
+          "priceEvidence": "382500"
+        }
+      ],
+      "keywordEvidence": [
+        "6 promociones de obra nueva en Ciudad Lineal - habitaclia @font-face{font-family:Ubuntu;font-style:normal;src:url('https://frtassets.fotocasa.es/statics/font/ubu",
+        "6 promociones de obra nueva en Ciudad Lineal - habitaclia @font-face{font-family:Ubuntu;font-style:normal;src:url('https://frtassets.fotocasa.es/statics/font/ubuntu-latin-400.wo",
+        "void 0}(); Buscar una ubicación 9 Filtros (9) Precio Superficie Habitaciones Baños Mapa 6 promociones de obra nueva en Ciudad Lineal Comprar (665) Alquilar (243) Obra nueva (6) Relevancia Relevancia Promoción obra nueva 7 viviendas disponibles Desde",
+        "ar una ubicación 9 Filtros (9) Precio Superficie Habitaciones Baños Mapa 6 promociones de obra nueva en Ciudad Lineal Comprar (665) Alquilar (243) Obra nueva (6) Relevancia Relevancia Promoción obra nueva 7 viviendas disponibles Desde 425.000 € hasta",
+        "ones Baños Mapa 6 promociones de obra nueva en Ciudad Lineal Comprar (665) Alquilar (243) Obra nueva (6) Relevancia Relevancia Promoción obra nueva 7 viviendas disponibles Desde 425.000 € hasta 680.000 € RESIDENCIAL LAGO CONSTANZA: 10 viviendas. Una ",
+        " nueva en Ciudad Lineal Comprar (665) Alquilar (243) Obra nueva (6) Relevancia Relevancia Promoción obra nueva 7 viviendas disponibles Desde 425.000 € hasta 680.000 € RESIDENCIAL LAGO CONSTANZA: 10 viviendas. Una manera más exclusiva de vivir. Ciuda",
+        "Ciudad Lineal Comprar (665) Alquilar (243) Obra nueva (6) Relevancia Relevancia Promoción obra nueva 7 viviendas disponibles Desde 425.000 € hasta 680.000 € RESIDENCIAL LAGO CONSTANZA: 10 viviendas. Una manera más exclusiva de vivir. Ciudad Lineal, M",
+        " Comprar (665) Alquilar (243) Obra nueva (6) Relevancia Relevancia Promoción obra nueva 7 viviendas disponibles Desde 425.000 € hasta 680.000 € RESIDENCIAL LAGO CONSTANZA: 10 viviendas. Una manera más exclusiva de vivir. Ciudad Lineal, Madrid Capita",
+        "a Relevancia Promoción obra nueva 7 viviendas disponibles Desde 425.000 € hasta 680.000 € RESIDENCIAL LAGO CONSTANZA: 10 viviendas. Una manera más exclusiva de vivir. Ciudad Lineal, Madrid Capital 64 – 89 m² 1 – 2 hab. Promoción obra nueva 2 viviendas",
+        "va 7 viviendas disponibles Desde 425.000 € hasta 680.000 € RESIDENCIAL LAGO CONSTANZA: 10 viviendas. Una manera más exclusiva de vivir. Ciudad Lineal, Madrid Capital 64 – 89 m² 1 – 2 hab. Promoción obra nueva 2 viviendas disponibles Desde 499.000 € ",
+        "s. Una manera más exclusiva de vivir. Ciudad Lineal, Madrid Capital 64 – 89 m² 1 – 2 hab. Promoción obra nueva 2 viviendas disponibles Desde 499.000 € hasta 559.000 € ALMA GPC40 Ciudad Lineal, Madrid Capital 72 – 92 m² 2 hab. Promoción obra nueva 5 ",
+        "era más exclusiva de vivir. Ciudad Lineal, Madrid Capital 64 – 89 m² 1 – 2 hab. Promoción obra nueva 2 viviendas disponibles Desde 499.000 € hasta 559.000 € ALMA GPC40 Ciudad Lineal, Madrid Capital 72 – 92 m² 2 hab. Promoción obra nueva 5 viviendas d",
+        "siva de vivir. Ciudad Lineal, Madrid Capital 64 – 89 m² 1 – 2 hab. Promoción obra nueva 2 viviendas disponibles Desde 499.000 € hasta 559.000 € ALMA GPC40 Ciudad Lineal, Madrid Capital 72 – 92 m² 2 hab. Promoción obra nueva 5 viviendas disponibles D",
+        "esde 499.000 € hasta 559.000 € ALMA GPC40 Ciudad Lineal, Madrid Capital 72 – 92 m² 2 hab. Promoción obra nueva 5 viviendas disponibles Desde 624.000 € hasta 1.344.000 € Un proyecto residencial de 19 viviendas de 1, 2 y 3 dormitorios en López de Hoyo",
+        "00 € hasta 559.000 € ALMA GPC40 Ciudad Lineal, Madrid Capital 72 – 92 m² 2 hab. Promoción obra nueva 5 viviendas disponibles Desde 624.000 € hasta 1.344.000 € Un proyecto residencial de 19 viviendas de 1, 2 y 3 dormitorios en López de Hoyos 247, cerc"
+      ]
+    },
+    {
+      "sourceId": "yaencontre-newbuild",
+      "name": "Yaencontre · Obra nueva Ciudad Lineal",
+      "url": "https://www.yaencontre.com/promocion/obra-nueva/madrid/distrito-ciudad-lineal",
+      "checkedAt": "2026-12-16T23:56:19.999608+00:00",
+      "status": "http-error",
+      "httpStatus": 403,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "sourceId": "fotocasa-ciudad-lineal",
+      "name": "Fotocasa · Obra nueva Ciudad Lineal",
+      "url": "https://www.fotocasa.es/es/promociones-obra-nueva/comprar/viviendas/madrid-capital/ciudad-lineal/l",
+      "checkedAt": "2026-12-16T23:56:19.999608+00:00",
+      "status": "ok",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "finalUrl": "https://www.fotocasa.es/es/promociones-obra-nueva/comprar/viviendas/madrid-capital/ciudad-lineal/l",
+      "pageTitle": "6 Promociones de obra nueva en Ciudad Lineal, Madrid",
+      "metaEvidence": [
+        "6 anuncios de Promociones de obra nueva en Venta en Ciudad Lineal, Madrid con fotos. Compara GRATIS los precios de particulares y agencias. ¡Encuentra tu casa ideal!"
+      ],
+      "contentSha256": "08a1375f9f8737869acf49140205dac78157d68d47db3258d5f128f7e84d647b",
+      "candidateLinks": [
+        {
+          "title": "Gilmar Obra Nueva",
+          "url": "https://www.fotocasa.es/es/comprar/obra-nueva/madrid-capital/20527155",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Promoción LAS ROSAS PLAZA | Obra Nueva en Calle Villaescusa, 62",
+          "url": "https://www.fotocasa.es/es/comprar/obra-nueva/madrid-capital/20818002",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Promoción VAE ARTURO SORIA",
+          "url": "https://www.fotocasa.es/es/comprar/obra-nueva/madrid-capital/20768871",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Promoción ALCALÁ 254",
+          "url": "https://www.fotocasa.es/es/comprar/obra-nueva/madrid-capital/20705027",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Barrio de Salamanca",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/barrio-de-salamanca/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Chamartín",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/chamartin/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Fuencarral - El Pardo",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/fuencarral-el-pardo/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Hortaleza",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/hortaleza/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Moratalaz",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/moratalaz/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Retiro",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/retiro/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "San Blas",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/san-blas/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Vicálvaro",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/vicalvaro/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Madrid",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-provincia/todas-las-zonas/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Madrid, Zona de",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-provincia/madrid-zona-de/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Madrid Capital",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/todas-las-zonas/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Casas y pisos en venta en Ciudad Lineal",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/ciudad-lineal/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Terrenos residenciales en venta en Ciudad Lineal",
+          "url": "https://www.fotocasa.es/es/comprar/terrenos-residenciales/madrid-capital/ciudad-lineal/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Casas y pisos en venta en Pueblo Nuevo",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/pueblo-nuevo/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Casas y pisos en venta en Ventas",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/ventas/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Casas y pisos en venta en Quintana",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/quintana/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Casas y pisos para comprar en San Pascual",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/san-pascual/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Casas y pisos de compra en Concepción",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/concepcion/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Casas y pisos de compra en San Juan Bautista",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/san-juan-bautista/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Comprar casas y pisos en Colina",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/colina/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Venta de casas y pisos en Costillares",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/costillares/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Casas y pisos para comprar en Atalaya",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/atalaya/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Casas y pisos de compra en Fuenlabrada",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/fuenlabrada/todas-las-zonas/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Comprar casas y pisos en Alcalá de Henares",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/alcala-de-henares/todas-las-zonas/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Comprar casas y pisos en Móstoles",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/mostoles/todas-las-zonas/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Casas y pisos en venta en Parla",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/parla/todas-las-zonas/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Comprar casas y pisos en Getafe",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/getafe/todas-las-zonas/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Casas y pisos para comprar en Torrejón de Ardoz",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/torrejon-de-ardoz/todas-las-zonas/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Casas y pisos para comprar en Las Rozas de Madrid",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/las-rozas-de-madrid/todas-las-zonas/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Casas y pisos para comprar en Leganés",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/leganes/todas-las-zonas/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Casas y pisos para comprar en Alcorcón",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/alcorcon/todas-las-zonas/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Casas y pisos de compra en Pozuelo de Alarcón",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/pozuelo-de-alarcon/todas-las-zonas/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Casas y pisos para comprar en Aranjuez",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/aranjuez/todas-las-zonas/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Casas y pisos en venta en Boadilla del Monte",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/boadilla-del-monte/todas-las-zonas/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Casas y pisos en venta en Valdemoro",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/valdemoro/todas-las-zonas/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Comprar casas y pisos en San Sebastián de los Reyes",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/san-sebastian-de-los-reyes/todas-las-zonas/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Venta de casas y pisos en Collado Villalba",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/collado-villalba/todas-las-zonas/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Venta de casas y pisos en Alcobendas",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/alcobendas/todas-las-zonas/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Casas y pisos de compra en Arganda del Rey",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/arganda-del-rey/todas-las-zonas/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Venta de casas y pisos en Majadahonda",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/majadahonda/todas-las-zonas/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Casas y pisos para comprar en Pinto",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/pinto/todas-las-zonas/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Casas y pisos de alquiler en Ciudad Lineal",
+          "url": "https://www.fotocasa.es/es/alquiler/viviendas/madrid-capital/ciudad-lineal/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Alquiler habitación en Ciudad Lineal",
+          "url": "https://www.fotocasa.es/es/compartir/viviendas/madrid-capital/ciudad-lineal/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Casas y pisos baratos en Ciudad Lineal",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/ciudad-lineal/l?sortType=price&sortOrderDesc=false",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Obra nueva en venta en Ciudad Lineal",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/ciudad-lineal/obra-nueva/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Casas y pisos con terraza en Ciudad Lineal",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/ciudad-lineal/terraza/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Casas y pisos con ascensor en Ciudad Lineal",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/ciudad-lineal/ascensor/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Casas y pisos con piscina en Ciudad Lineal",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/ciudad-lineal/piscina/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Casas y pisos de particulares en Ciudad Lineal",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/particulares/madrid-capital/ciudad-lineal/pl",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Casas y pisos con jardín en Ciudad Lineal",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/ciudad-lineal/jardin/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Casas y pisos amuebladas en Ciudad Lineal",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/ciudad-lineal/amueblado/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Casas y pisos sin amueblar en Ciudad Lineal",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/ciudad-lineal/no-amueblado/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Casas y pisos con 1 habitación en Ciudad Lineal",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/ciudad-lineal/1-habitacion/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Casas y pisos con 2 habitaciones en Ciudad Lineal",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/ciudad-lineal/2-habitaciones/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Casas y pisos con 3 habitaciones en Ciudad Lineal",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/ciudad-lineal/3-habitaciones/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Casas y pisos con 4 habitaciones en Ciudad Lineal",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/ciudad-lineal/4-habitaciones/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Casas y pisos VPO en Ciudad Lineal",
+          "url": "https://www.fotocasa.es/es/tag/comprar/viviendas/madrid-capital/ciudad-lineal/vpo/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Casas y pisos con ayuda pública en Ciudad Lineal",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/ciudad-lineal/con-ayudas/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Casas y pisos de las últimas 48h en Ciudad Lineal",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/ciudad-lineal/publicado-ultimas-48-horas/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Casas y pisos a reformar en Ciudad Lineal",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/ciudad-lineal/a-reformar/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Casas y pisos reformados en Ciudad Lineal",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/ciudad-lineal/reformado/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Casas y pisos cerca de Parque Calero, Madrid",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/poi/parque-calero-madrid/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Casas y pisos cerca de Metro Quintana, Madrid",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/poi/metro-quintana-madrid/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Casas y pisos cerca de Metro El Carmen, Madrid",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/poi/metro-el-carmen-madrid/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Casas y pisos cerca de Metro Ascao, Madrid",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/poi/metro-ascao-madrid/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Casas y pisos cerca de Metro Avenida de la Paz, Madrid",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/poi/metro-avenida-de-la-paz-madrid/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Casas y pisos cerca de Metro Ciudad Lineal, Madrid",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/poi/metro-ciudad-lineal-madrid/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Casas y pisos cerca de Metro García Noblejas, Madrid",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/poi/metro-garcia-noblejas-madrid/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Casas y pisos cerca de Metro Barrio de la Concepción, Madrid",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/poi/metro-barrio-de-la-concepcion-madrid/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Casas y pisos cerca de Metro Pinar de Chamartín, Madrid",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/poi/metro-pinar-de-chamartin-madrid/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Pisos de segunda mano",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/espana/todas-las-zonas/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Pisos de obra nueva",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/espana/todas-las-zonas/obra-nueva/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Alquiler de pisos",
+          "url": "https://www.fotocasa.es/es/alquiler/viviendas/espana/todas-las-zonas/l",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Fotocasa",
+          "url": "https://www.fotocasa.es/",
+          "evidenceType": "json-ld"
+        }
+      ],
+      "jsonLdEvidence": [
+        {
+          "type": "Organization",
+          "name": "Fotocasa",
+          "url": "https://www.fotocasa.es/",
+          "description": "Portal inmobiliario líder en España para comprar, vender y alquilar viviendas, obra nueva, habitaciones, garajes y locales.",
+          "address": "Carrer de la Ciutat de Granada, 150"
+        },
+        {
+          "type": "ImageObject",
+          "url": "https://frtassets.fotocasa.es/statics/img/favicon.svg"
+        },
+        {
+          "type": "PostalAddress"
+        },
+        {
+          "type": "ContactPoint",
+          "url": "https://ayuda.fotocasa.es/"
+        },
+        {
+          "type": "WebSite",
+          "name": "Fotocasa",
+          "url": "https://www.fotocasa.es/"
+        },
+        {
+          "type": "BreadcrumbList"
+        },
+        {
+          "type": "ListItem",
+          "name": "Madrid"
+        },
+        {
+          "type": "ListItem",
+          "name": "Madrid, Zona de"
+        },
+        {
+          "type": "ListItem",
+          "name": "Madrid Capital"
+        },
+        {
+          "type": "ListItem",
+          "name": "Ciudad Lineal, Madrid"
+        },
+        {
+          "type": "CreativeWorkSeries",
+          "name": "Ciudad Lineal, Madrid"
+        },
+        {
+          "type": "AggregateRating"
+        }
+      ],
+      "keywordEvidence": [
+        "tocasa.es:user:', experimentalPageDataMiddleware: true } } var SCM = { globalVars: {} } 6 Promociones de obra nueva en Ciudad Lineal, Madrid Buscar Publica Mis búsquedas Publicar anuncio gratis Acceder Búsqueda IA Filtros (0) Ciudad Lineal Tipo de v",
+        "', experimentalPageDataMiddleware: true } } var SCM = { globalVars: {} } 6 Promociones de obra nueva en Ciudad Lineal, Madrid Buscar Publica Mis búsquedas Publicar anuncio gratis Acceder Búsqueda IA Filtros (0) Ciudad Lineal Tipo de vivienda Precio H",
+        "ad Lineal Tipo de vivienda Precio Habitaciones Baños Extras Superficie Guardar búsqueda 6 Promociones de obra nueva en Ciudad Lineal, Madrid Consulta precios y datos de mercado de la zona en Fotocasa Maps Ordenar: Relevancia Relevancia Más recientes",
+        "de vivienda Precio Habitaciones Baños Extras Superficie Guardar búsqueda 6 Promociones de obra nueva en Ciudad Lineal, Madrid Consulta precios y datos de mercado de la zona en Fotocasa Maps Ordenar: Relevancia Relevancia Más recientes Más baratos Más",
+        " Relevancia Más recientes Más baratos Más caros Más grandes Más pequeños Más baratos €/m² Obra Nueva 1 / 37 Gilmar Obra Nueva · Tu partner inmobiliario Promoción ALMA GPC40 Más de 3 meses Desde 499.000 € Obra Nueva · en Calle Germán Pérez Carrasco, 4",
+        " Más baratos Más caros Más grandes Más pequeños Más baratos €/m² Obra Nueva 1 / 37 Gilmar Obra Nueva · Tu partner inmobiliario Promoción ALMA GPC40 Más de 3 meses Desde 499.000 € Obra Nueva · en Calle Germán Pérez Carrasco, 40, Quintana Quintana, Mad",
+        "s pequeños Más baratos €/m² Obra Nueva 1 / 37 Gilmar Obra Nueva · Tu partner inmobiliario Promoción ALMA GPC40 Más de 3 meses Desde 499.000 € Obra Nueva · en Calle Germán Pérez Carrasco, 40, Quintana Quintana, Madrid Capital 2 habs · 1 - 2 baños · 7",
+        " Obra Nueva · Tu partner inmobiliario Promoción ALMA GPC40 Más de 3 meses Desde 499.000 € Obra Nueva · en Calle Germán Pérez Carrasco, 40, Quintana Quintana, Madrid Capital 2 habs · 1 - 2 baños · 72 - 92 m² Más de 3 meses Más detalles ¡¡DOS ÚLTIMAS U",
+        "l; dispondrá en su parte trasera de una zona ajardinada y una piscina exterior. Todas las viviendas tendrán incluida en el precio una plaza de garaje. Entrega: verano 2.027. Contactar Llamar Llamar Contactar Inmuebles de la promoción 499.000 € 2 hab",
+        "plaza de garaje. Entrega: verano 2.027. Contactar Llamar Llamar Contactar Inmuebles de la promoción 499.000 € 2 habs 72 m² 2 baños 559.000 € 2 habs 92 m² 1 baño Obra Nueva 1 / 13 Video del inmueble Design Quality Group · Tu partner inmobiliario Prom",
+        "ar Inmuebles de la promoción 499.000 € 2 habs 72 m² 2 baños 559.000 € 2 habs 92 m² 1 baño Obra Nueva 1 / 13 Video del inmueble Design Quality Group · Tu partner inmobiliario Promoción RESIDENCIAL LAGO CONSTANZA: 10 viviendas. Una manera más exclusiva",
+        " baño Obra Nueva 1 / 13 Video del inmueble Design Quality Group · Tu partner inmobiliario Promoción RESIDENCIAL LAGO CONSTANZA: 10 viviendas. Una manera más exclusiva de vivir. Hace 84 días Desde 425.000 € Obra Nueva · en Calle del Lago Constanza, 1",
+        " Nueva 1 / 13 Video del inmueble Design Quality Group · Tu partner inmobiliario Promoción RESIDENCIAL LAGO CONSTANZA: 10 viviendas. Una manera más exclusiva de vivir. Hace 84 días Desde 425.000 € Obra Nueva · en Calle del Lago Constanza, 12, Ventas Ve",
+        "e Design Quality Group · Tu partner inmobiliario Promoción RESIDENCIAL LAGO CONSTANZA: 10 viviendas. Una manera más exclusiva de vivir. Hace 84 días Desde 425.000 € Obra Nueva · en Calle del Lago Constanza, 12, Ventas Ventas, Madrid Capital 1 - 2 ha",
+        " CONSTANZA: 10 viviendas. Una manera más exclusiva de vivir. Hace 84 días Desde 425.000 € Obra Nueva · en Calle del Lago Constanza, 12, Ventas Ventas, Madrid Capital 1 - 2 habs · 1 - 2 baños · 64 - 89 m² Hace 84 días Más detalles Residencial Lago Con"
+      ]
+    },
+    {
+      "sourceId": "estate-near-me",
+      "name": "EstateNearMe · Ciudad Lineal",
+      "url": "https://spain.estatenearme.com/madrid/madrid/dis-ciudad-lineal/obra-nueva",
+      "checkedAt": "2026-12-16T23:56:19.999608+00:00",
+      "status": "ok",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "finalUrl": "https://spain.estatenearme.com/madrid/madrid/dis-ciudad-lineal/obra-nueva",
+      "pageTitle": "Obra nueva en Ciudad Lineal, Madrid - 20 Promociones en venta",
+      "metaEvidence": [
+        "Enorme listado de 20 ofertas de obra nueva para comprar en Ciudad Lineal. Anuncios de particulares, agencias y bancos. Precio de obra nueva desde 30 000 € euros",
+        "Obra nueva en Ciudad Lineal, Madrid - 20 Promociones en venta",
+        "Enorme listado de 20 ofertas de obra nueva para comprar en Ciudad Lineal. Anuncios de particulares, agencias y bancos. Precio de obra nueva desde 30 000 € euros",
+        "Obra nueva en Ciudad Lineal, Madrid - 20 Promociones en venta"
+      ],
+      "contentSha256": "77a6a3d0b653514c5bb1eb35e2d625fdc16905ef02a355f5e6eef48b923a094d",
+      "candidateLinks": [
+        {
+          "title": "Obra nueva",
+          "url": "https://spain.estatenearme.com/obra-nueva",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Viviendas",
+          "url": "https://spain.estatenearme.com/compra-viviendas",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Obra nueva Murcia",
+          "url": "https://spain.estatenearme.com/murcia/obra-nueva",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Obra nueva Alicante",
+          "url": "https://spain.estatenearme.com/alicante/obra-nueva",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Obra nueva Málaga",
+          "url": "https://spain.estatenearme.com/malaga/obra-nueva",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Obra nueva Madrid",
+          "url": "https://spain.estatenearme.com/madrid/obra-nueva",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Obra nueva Barcelona",
+          "url": "https://spain.estatenearme.com/barcelona/obra-nueva",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Obra nueva Valencia",
+          "url": "https://spain.estatenearme.com/valencia/obra-nueva",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Viviendas en Alicante",
+          "url": "https://spain.estatenearme.com/alicante/compra-viviendas",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Obra nueva Madrid",
+          "url": "https://spain.estatenearme.com/madrid/madrid/obra-nueva",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Promoción en Arturo Soria obra nueva en Madrid",
+          "url": "https://spain.estatenearme.com/madrid/madrid/obra-nueva/en-arturo-soria",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Promoción Arturo Soria 161 obra nueva en Madrid",
+          "url": "https://spain.estatenearme.com/residencial-arturo-soria-161-en-madrid",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Promoción Allendesalazar obra nueva en Madrid",
+          "url": "https://spain.estatenearme.com/madrid/madrid/obra-nueva/allendesalazar",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Promoción Reside Arturo Soria obra nueva en Madrid",
+          "url": "https://spain.estatenearme.com/residencial-reside-arturo-soria-en-madrid",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Promoción Nuevo Mundo Arturo Soria obra nueva en Madrid",
+          "url": "https://spain.estatenearme.com/madrid/madrid/obra-nueva/nuevo-mundo-arturo-soria",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Promoción Arturo Soria Hills obra nueva en Madrid",
+          "url": "https://spain.estatenearme.com/madrid/madrid/obra-nueva/arturo-soria-hills",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Promoción Arturo Soria Hills II obra nueva en Madrid",
+          "url": "https://spain.estatenearme.com/madrid/madrid/obra-nueva/arturo-soria-hills-ii",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Promoción HT10 obra nueva en Madrid",
+          "url": "https://spain.estatenearme.com/madrid/madrid/obra-nueva/ht10",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Promoción Edificio Marques de Portugalete obra nueva en Madrid",
+          "url": "https://spain.estatenearme.com/madrid/madrid/obra-nueva/edificio-marques-de-portugalete",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Promoción MOSAIK obra nueva en Madrid",
+          "url": "https://spain.estatenearme.com/madrid/madrid/obra-nueva/mosaik",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Promoción Abauco López de Hoyos obra nueva en Madrid",
+          "url": "https://spain.estatenearme.com/madrid/madrid/obra-nueva/abauco-lopez-de-hoyos",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Promoción Vae A. Soria obra nueva en Madrid",
+          "url": "https://spain.estatenearme.com/madrid/madrid/obra-nueva/vae-a-soria",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Promoción Gregorio Benítez 16 obra nueva en Madrid",
+          "url": "https://spain.estatenearme.com/madrid/madrid/obra-nueva/gregorio-benitez-16",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Promoción GPC 40 obra nueva en Madrid",
+          "url": "https://spain.estatenearme.com/madrid/madrid/obra-nueva/gpc-40",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Promoción Nexo Parque Ventas obra nueva en Madrid",
+          "url": "https://spain.estatenearme.com/madrid/madrid/obra-nueva/nexo-parque-ventas",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Promoción Lago Constanza 12 obra nueva en Madrid",
+          "url": "https://spain.estatenearme.com/madrid/madrid/obra-nueva/lago-constanza-12",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Promoción Las Rosas Plaza obra nueva en Madrid",
+          "url": "https://spain.estatenearme.com/madrid/madrid/obra-nueva/las-rosas-plaza-1",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Promoción VDM11 obra nueva en Madrid",
+          "url": "https://spain.estatenearme.com/madrid/madrid/obra-nueva/vdm11",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Promoción Residencial Calle Pescara obra nueva en Madrid",
+          "url": "https://spain.estatenearme.com/madrid/madrid/obra-nueva/residencial-calle-pescara",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Promoción Achuri 29 obra nueva en Madrid",
+          "url": "https://spain.estatenearme.com/madrid/madrid/obra-nueva/achuri-29",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Promoción Alcalá 254 obra nueva en Madrid",
+          "url": "https://spain.estatenearme.com/madrid/madrid/obra-nueva/alcala-254-1",
+          "evidenceType": "link"
+        },
+        {
+          "title": "obra nueva en Madrid",
+          "url": "https://spain.estatenearme.com/es/madrid/city/madrid/sale/complexes",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Obra nueva en Ventas",
+          "url": "https://spain.estatenearme.com/madrid/madrid/sub-ventas/obra-nueva",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Obra nueva en Pueblo Nuevo",
+          "url": "https://spain.estatenearme.com/madrid/madrid/sub-pueblo-nuevo/obra-nueva",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Obra nueva en Concepción",
+          "url": "https://spain.estatenearme.com/madrid/madrid/sub-concepcion/obra-nueva",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Obra nueva en San Juan Bautista",
+          "url": "https://spain.estatenearme.com/madrid/madrid/sub-san-juan-bautista/obra-nueva",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Obra nueva en Colina",
+          "url": "https://spain.estatenearme.com/madrid/madrid/sub-colina/obra-nueva",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Obra nueva en Quintana",
+          "url": "https://spain.estatenearme.com/madrid/madrid/sub-quintana/obra-nueva",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Obra nueva en San Pascual",
+          "url": "https://spain.estatenearme.com/madrid/madrid/sub-san-pascual/obra-nueva",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Obra nueva en Costillares",
+          "url": "https://spain.estatenearme.com/madrid/madrid/sub-costillares/obra-nueva",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Obra nueva en Atalaya",
+          "url": "https://spain.estatenearme.com/madrid/madrid/sub-atalaya/obra-nueva",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Obra nueva en Vicálvaro",
+          "url": "https://spain.estatenearme.com/madrid/madrid/dis-vicalvaro/obra-nueva",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Obra nueva en Tetuán",
+          "url": "https://spain.estatenearme.com/madrid/madrid/dis-tetuan/obra-nueva",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Obra nueva en Carabanchel",
+          "url": "https://spain.estatenearme.com/madrid/madrid/dis-carabanchel/obra-nueva",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Obra nueva en Puente de Vallecas",
+          "url": "https://spain.estatenearme.com/madrid/madrid/dis-puente-de-vallecas/obra-nueva",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Obra nueva en Moncloa",
+          "url": "https://spain.estatenearme.com/madrid/madrid/dis-moncloa/obra-nueva",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Obra nueva en Villa de Vallecas",
+          "url": "https://spain.estatenearme.com/madrid/madrid/dis-villa-de-vallecas/obra-nueva",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Obra nueva en Chamberí",
+          "url": "https://spain.estatenearme.com/madrid/madrid/dis-chamberi/obra-nueva",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Obra nueva en Villaverde",
+          "url": "https://spain.estatenearme.com/madrid/madrid/dis-villaverde/obra-nueva",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Obra nueva en Fuencarral",
+          "url": "https://spain.estatenearme.com/madrid/madrid/dis-fuencarral/obra-nueva",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Obra nueva en Barrio de Salamanca",
+          "url": "https://spain.estatenearme.com/madrid/madrid/dis-barrio-de-salamanca/obra-nueva",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Obra nueva en Arganzuela",
+          "url": "https://spain.estatenearme.com/madrid/madrid/dis-arganzuela/obra-nueva",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Obra nueva en Hortaleza",
+          "url": "https://spain.estatenearme.com/madrid/madrid/dis-hortaleza/obra-nueva",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Obra nueva en San Blas",
+          "url": "https://spain.estatenearme.com/madrid/madrid/dis-san-blas/obra-nueva",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Obra nueva en Usera",
+          "url": "https://spain.estatenearme.com/madrid/madrid/dis-usera/obra-nueva",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Obra nueva en Latina",
+          "url": "https://spain.estatenearme.com/madrid/madrid/dis-latina/obra-nueva",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Obra nueva en Retiro",
+          "url": "https://spain.estatenearme.com/madrid/madrid/dis-retiro/obra-nueva",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Obra nueva en Barajas",
+          "url": "https://spain.estatenearme.com/madrid/madrid/dis-barajas/obra-nueva",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Obra nueva en Centro",
+          "url": "https://spain.estatenearme.com/madrid/madrid/dis-centro-63/obra-nueva",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Obra nueva en Chamartín",
+          "url": "https://spain.estatenearme.com/madrid/madrid/dis-chamartin/obra-nueva",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Obra nueva en Moratalaz",
+          "url": "https://spain.estatenearme.com/madrid/madrid/dis-moratalaz/obra-nueva",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Obra nueva Madrid",
+          "url": "https://spain.estatenearme.com/madrid/madrid/dis-ciudad-lineal/obra-nueva",
+          "evidenceType": "json-ld"
+        },
+        {
+          "title": "Obra nueva Ciudad Lineal",
+          "url": "https://spain.estatenearme.com/madrid/madrid/dis-ciudad-lineal/obra-nueva",
+          "evidenceType": "json-ld"
+        },
+        {
+          "title": "20 Promociones de obra nueva en Ciudad Lineal, Madrid",
+          "url": "https://spain.estatenearme.com/madrid/madrid/dis-ciudad-lineal/obra-nueva",
+          "evidenceType": "json-ld"
+        },
+        {
+          "title": "Promoción en Arturo Soria obra nueva en Madrid",
+          "url": "https://spain.estatenearme.com/madrid/madrid/dis-ciudad-lineal/obra-nueva",
+          "evidenceType": "json-ld"
+        },
+        {
+          "title": "Promoción Arturo Soria 161 obra nueva en Madrid",
+          "url": "https://spain.estatenearme.com/madrid/madrid/dis-ciudad-lineal/obra-nueva",
+          "evidenceType": "json-ld"
+        },
+        {
+          "title": "Promoción Allendesalazar obra nueva en Madrid",
+          "url": "https://spain.estatenearme.com/madrid/madrid/dis-ciudad-lineal/obra-nueva",
+          "evidenceType": "json-ld"
+        },
+        {
+          "title": "Promoción Reside Arturo Soria obra nueva en Madrid",
+          "url": "https://spain.estatenearme.com/madrid/madrid/dis-ciudad-lineal/obra-nueva",
+          "evidenceType": "json-ld"
+        },
+        {
+          "title": "Promoción Nuevo Mundo Arturo Soria obra nueva en Madrid",
+          "url": "https://spain.estatenearme.com/madrid/madrid/dis-ciudad-lineal/obra-nueva",
+          "evidenceType": "json-ld"
+        },
+        {
+          "title": "Promoción Arturo Soria Hills obra nueva en Madrid",
+          "url": "https://spain.estatenearme.com/madrid/madrid/dis-ciudad-lineal/obra-nueva",
+          "evidenceType": "json-ld"
+        },
+        {
+          "title": "Promoción Arturo Soria Hills II obra nueva en Madrid",
+          "url": "https://spain.estatenearme.com/madrid/madrid/dis-ciudad-lineal/obra-nueva",
+          "evidenceType": "json-ld"
+        },
+        {
+          "title": "Promoción HT10 obra nueva en Madrid",
+          "url": "https://spain.estatenearme.com/madrid/madrid/dis-ciudad-lineal/obra-nueva",
+          "evidenceType": "json-ld"
+        },
+        {
+          "title": "Promoción Edificio Marques de Portugalete obra nueva en Madrid",
+          "url": "https://spain.estatenearme.com/madrid/madrid/dis-ciudad-lineal/obra-nueva",
+          "evidenceType": "json-ld"
+        },
+        {
+          "title": "Promoción MOSAIK obra nueva en Madrid",
+          "url": "https://spain.estatenearme.com/madrid/madrid/dis-ciudad-lineal/obra-nueva",
+          "evidenceType": "json-ld"
+        },
+        {
+          "title": "Promoción Abauco López de Hoyos obra nueva en Madrid",
+          "url": "https://spain.estatenearme.com/madrid/madrid/dis-ciudad-lineal/obra-nueva",
+          "evidenceType": "json-ld"
+        },
+        {
+          "title": "Promoción Vae A. Soria obra nueva en Madrid",
+          "url": "https://spain.estatenearme.com/madrid/madrid/dis-ciudad-lineal/obra-nueva",
+          "evidenceType": "json-ld"
+        },
+        {
+          "title": "Promoción Gregorio Benítez 16 obra nueva en Madrid",
+          "url": "https://spain.estatenearme.com/madrid/madrid/dis-ciudad-lineal/obra-nueva",
+          "evidenceType": "json-ld"
+        },
+        {
+          "title": "Promoción GPC 40 obra nueva en Madrid",
+          "url": "https://spain.estatenearme.com/madrid/madrid/dis-ciudad-lineal/obra-nueva",
+          "evidenceType": "json-ld"
+        },
+        {
+          "title": "Promoción Nexo Parque Ventas obra nueva en Madrid",
+          "url": "https://spain.estatenearme.com/madrid/madrid/dis-ciudad-lineal/obra-nueva",
+          "evidenceType": "json-ld"
+        },
+        {
+          "title": "Promoción Lago Constanza 12 obra nueva en Madrid",
+          "url": "https://spain.estatenearme.com/madrid/madrid/dis-ciudad-lineal/obra-nueva",
+          "evidenceType": "json-ld"
+        },
+        {
+          "title": "Promoción Las Rosas Plaza obra nueva en Madrid",
+          "url": "https://spain.estatenearme.com/madrid/madrid/dis-ciudad-lineal/obra-nueva",
+          "evidenceType": "json-ld"
+        },
+        {
+          "title": "Promoción VDM11 obra nueva en Madrid",
+          "url": "https://spain.estatenearme.com/madrid/madrid/dis-ciudad-lineal/obra-nueva",
+          "evidenceType": "json-ld"
+        },
+        {
+          "title": "Promoción Residencial Calle Pescara obra nueva en Madrid",
+          "url": "https://spain.estatenearme.com/madrid/madrid/dis-ciudad-lineal/obra-nueva",
+          "evidenceType": "json-ld"
+        },
+        {
+          "title": "Promoción Achuri 29 obra nueva en Madrid",
+          "url": "https://spain.estatenearme.com/madrid/madrid/dis-ciudad-lineal/obra-nueva",
+          "evidenceType": "json-ld"
+        },
+        {
+          "title": "Promoción Alcalá 254 obra nueva en Madrid",
+          "url": "https://spain.estatenearme.com/madrid/madrid/dis-ciudad-lineal/obra-nueva",
+          "evidenceType": "json-ld"
+        }
+      ],
+      "jsonLdEvidence": [
+        {
+          "type": "BreadcrumbList"
+        },
+        {
+          "type": "ListItem",
+          "name": "EstateNearMe"
+        },
+        {
+          "type": "ListItem",
+          "name": "Obra nueva Madrid"
+        },
+        {
+          "type": "ListItem",
+          "name": "Obra nueva Ciudad Lineal"
+        },
+        {
+          "type": "RealEstateAgent",
+          "name": "20 Promociones de obra nueva en Ciudad Lineal, Madrid",
+          "url": "https://spain.estatenearme.com/madrid/madrid/dis-ciudad-lineal/obra-nueva",
+          "description": "Enorme listado de 20 ofertas de obra nueva para comprar en Ciudad Lineal. Anuncios de particulares, agencias y bancos. Precio de obra nueva desde 30 000 € euros"
+        },
+        {
+          "type": "PostalAddress"
+        },
+        {
+          "type": "OfferCatalog",
+          "name": "20 Promociones de obra nueva en Ciudad Lineal, Madrid"
+        },
+        {
+          "type": "ListItem"
+        },
+        {
+          "type": "Offer"
+        },
+        {
+          "type": "Apartment",
+          "name": "Promoción en Arturo Soria obra nueva en Madrid"
+        },
+        {
+          "type": "Apartment",
+          "name": "Promoción Arturo Soria 161 obra nueva en Madrid"
+        },
+        {
+          "type": "Apartment",
+          "name": "Promoción Allendesalazar obra nueva en Madrid"
+        },
+        {
+          "type": "Apartment",
+          "name": "Promoción Reside Arturo Soria obra nueva en Madrid"
+        },
+        {
+          "type": "Apartment",
+          "name": "Promoción Nuevo Mundo Arturo Soria obra nueva en Madrid"
+        },
+        {
+          "type": "Apartment",
+          "name": "Promoción Arturo Soria Hills obra nueva en Madrid"
+        },
+        {
+          "type": "Apartment",
+          "name": "Promoción Arturo Soria Hills II obra nueva en Madrid"
+        },
+        {
+          "type": "Apartment",
+          "name": "Promoción HT10 obra nueva en Madrid"
+        },
+        {
+          "type": "Apartment",
+          "name": "Promoción Edificio Marques de Portugalete obra nueva en Madrid"
+        },
+        {
+          "type": "Apartment",
+          "name": "Promoción MOSAIK obra nueva en Madrid"
+        },
+        {
+          "type": "Apartment",
+          "name": "Promoción Abauco López de Hoyos obra nueva en Madrid"
+        },
+        {
+          "type": "Apartment",
+          "name": "Promoción Vae A. Soria obra nueva en Madrid"
+        },
+        {
+          "type": "Apartment",
+          "name": "Promoción Gregorio Benítez 16 obra nueva en Madrid"
+        },
+        {
+          "type": "Apartment",
+          "name": "Promoción GPC 40 obra nueva en Madrid"
+        },
+        {
+          "type": "Apartment",
+          "name": "Promoción Nexo Parque Ventas obra nueva en Madrid"
+        },
+        {
+          "type": "Apartment",
+          "name": "Promoción Lago Constanza 12 obra nueva en Madrid"
+        },
+        {
+          "type": "Apartment",
+          "name": "Promoción Las Rosas Plaza obra nueva en Madrid"
+        },
+        {
+          "type": "Apartment",
+          "name": "Promoción VDM11 obra nueva en Madrid"
+        },
+        {
+          "type": "Apartment",
+          "name": "Promoción Residencial Calle Pescara obra nueva en Madrid"
+        },
+        {
+          "type": "Apartment",
+          "name": "Promoción Achuri 29 obra nueva en Madrid"
+        },
+        {
+          "type": "Apartment",
+          "name": "Promoción Alcalá 254 obra nueva en Madrid"
+        }
+      ],
+      "keywordEvidence": [
+        "Obra nueva en Ciudad Lineal, Madrid - 20 Promociones en venta (function(a){let b=!1;function c(b){if(\"string\"!=typeof b||-1===b.indexOf(\"/_next/static/\"))return",
+        "Obra nueva en Ciudad Lineal, Madrid - 20 Promociones en venta (function(a){let b=!1;function c(b){if(\"string\"!=typeof b||-1===b.indexOf(\"/_next/static/\"))return!1;try{return new URL(b,a.location.href)",
+        "edia (min-width: 88em) {.mantine-hidden-from-xl {display: none !important;}} EstateNearMe Obra nueva Viviendas Valoración Hipoteca Locales Terrenos Empresas Publicar Obra nueva Obra nueva Murcia Obra nueva Alicante Obra nueva Málaga Obra nueva Madrid",
+        "idth: 88em) {.mantine-hidden-from-xl {display: none !important;}} EstateNearMe Obra nueva Viviendas Valoración Hipoteca Locales Terrenos Empresas Publicar Obra nueva Obra nueva Murcia Obra nueva Alicante Obra nueva Málaga Obra nueva Madrid Obra nuev",
+        " EstateNearMe Obra nueva Viviendas Valoración Hipoteca Locales Terrenos Empresas Publicar Obra nueva Obra nueva Murcia Obra nueva Alicante Obra nueva Málaga Obra nueva Madrid Obra nueva Barcelona Obra nueva Valencia Toda obra nueva Viviendas Casas en",
+        "Me Obra nueva Viviendas Valoración Hipoteca Locales Terrenos Empresas Publicar Obra nueva Obra nueva Murcia Obra nueva Alicante Obra nueva Málaga Obra nueva Madrid Obra nueva Barcelona Obra nueva Valencia Toda obra nueva Viviendas Casas en España Ven",
+        "endas Valoración Hipoteca Locales Terrenos Empresas Publicar Obra nueva Obra nueva Murcia Obra nueva Alicante Obra nueva Málaga Obra nueva Madrid Obra nueva Barcelona Obra nueva Valencia Toda obra nueva Viviendas Casas en España Venta de pisos en Esp",
+        "oteca Locales Terrenos Empresas Publicar Obra nueva Obra nueva Murcia Obra nueva Alicante Obra nueva Málaga Obra nueva Madrid Obra nueva Barcelona Obra nueva Valencia Toda obra nueva Viviendas Casas en España Venta de pisos en España Pisos en venta e",
+        "enos Empresas Publicar Obra nueva Obra nueva Murcia Obra nueva Alicante Obra nueva Málaga Obra nueva Madrid Obra nueva Barcelona Obra nueva Valencia Toda obra nueva Viviendas Casas en España Venta de pisos en España Pisos en venta en Alicante Pisos e",
+        "icar Obra nueva Obra nueva Murcia Obra nueva Alicante Obra nueva Málaga Obra nueva Madrid Obra nueva Barcelona Obra nueva Valencia Toda obra nueva Viviendas Casas en España Venta de pisos en España Pisos en venta en Alicante Pisos en venta en Málaga ",
+        "nueva Murcia Obra nueva Alicante Obra nueva Málaga Obra nueva Madrid Obra nueva Barcelona Obra nueva Valencia Toda obra nueva Viviendas Casas en España Venta de pisos en España Pisos en venta en Alicante Pisos en venta en Málaga Casas en venta en Ali",
+        "licante Obra nueva Málaga Obra nueva Madrid Obra nueva Barcelona Obra nueva Valencia Toda obra nueva Viviendas Casas en España Venta de pisos en España Pisos en venta en Alicante Pisos en venta en Málaga Casas en venta en Alicante Casas en venta en M",
+        "a nueva Málaga Obra nueva Madrid Obra nueva Barcelona Obra nueva Valencia Toda obra nueva Viviendas Casas en España Venta de pisos en España Pisos en venta en Alicante Pisos en venta en Málaga Casas en venta en Alicante Casas en venta en Málaga Vivi",
+        " en Alicante Pisos en venta en Málaga Casas en venta en Alicante Casas en venta en Málaga Viviendas en Alicante Locales Locales comerciales Oficinas Edificios Terrenos Terreno urbano Terreno urbanizable Parcelas no urbanizables Terrenos en Alicante ",
+        "as Inmobiliarias Bancos Promotores CRMs inmobiliarias Valoración Hipoteca Descarga la app Obra nueva Madrid Obra nueva Madrid Obra nueva Ciudad Lineal 20 Promociones de obra nueva en Ciudad Lineal, Madrid Listado de anuncios de obra nueva en el distr"
+      ]
+    },
+    {
+      "sourceId": "brainsre-newbuild",
+      "name": "Brains RE · Obra nueva",
+      "url": "https://brainsre.news/category/obra-nueva/",
+      "checkedAt": "2026-12-16T23:56:19.999608+00:00",
+      "status": "ok",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "finalUrl": "https://brainsre.news/category/obra-nueva/",
+      "pageTitle": "Obra nueva en España 2026: tracker de promociones | Brains RE",
+      "metaEvidence": [
+        "Todas las promociones de obra nueva en España en 2026: promotora, ubicación, viviendas, tipología y estado, con su evolución mes a mes y rankings. Actualizado cada semana.",
+        "Obra nueva en España 2026: tracker de promociones | Brains RE",
+        "Todas las promociones de obra nueva en España en 2026: promotora, ubicación, viviendas, tipología y estado, con su evolución mes a mes y rankings. Actualizado cada semana.",
+        "Obra nueva en España 2026: tracker de promociones | Brains RE"
+      ],
+      "contentSha256": "e9adf685c7a8561fe6a7a19d28bd7022353046caf3988785057b21b8e8f6fe10",
+      "candidateLinks": [
+        {
+          "title": "Residencial",
+          "url": "https://brainsre.news/category/mercado-residencial/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Obra nueva",
+          "url": "https://brainsre.news/category/obra-nueva/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Alquiler",
+          "url": "https://brainsre.news/category/alquiler-de-viviendas/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Mayores promociones",
+          "url": "https://brainsre.news/category/obra-nueva/#mayores",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Ranking anual Ranking de promotoras 2026: quién inicia más viviendas en España El ranking basado en licencias y visados de obra, complementario a este tracker de anuncios. Ver el r",
+          "url": "https://brainsre.news/ranking-promotoras-residenciales-espana-2026/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Así es Ermita del Santo, el proyecto urbanístico en Latina (Madrid) con 530 viviendas 28 may 2026",
+          "url": "https://brainsre.news/ermita-del-santo-proyecto-urbanistico-latina-madrid/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Jarquil inicia las obras de 156 viviendas en Seseña, Toledo 23 sep 2026",
+          "url": "https://brainsre.news/jarquil-inicia-las-obras-de-156-viviendas-en-sesena/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Dazia y BGO compran un activo en Carabanchel para una promoción residencial 23 sep 2026",
+          "url": "https://brainsre.news/dazia-y-bgo-compran-un-activo-en-carabanchel/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Valene",
+          "url": "https://brainsre.news/pryconsa-dos-nuevas-promociones-residenciales-madrid/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "316 VPO alquiler asequible",
+          "url": "https://brainsre.news/ico-financia-316-viviendas-alquiler-asequible-toledo/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "85 VPO Barriada de Andalucía",
+          "url": "https://brainsre.news/osuna-construira-85-viviendas-protegidas/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Viviendas bonificadas Tudela de Duero",
+          "url": "https://www.europapress.es/castilla-y-leon/noticia-junta-entrega-17-viviendas-bonificadas-tudela-duero-valladolid-inversion-28-millones-20260904135714.html",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Viviendas de promoción pública en Lugo",
+          "url": "https://gcdiario.com/economia/601912-consello-la-xunta-licita-la-obra-de-construccion-de-24-nuevas-viviendas-de-promocion-publica-en-lugo/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Viviendas públicas de alquiler en Marratxí",
+          "url": "https://www.europapress.es/illes-balears/noticia-ibavi-proyecta-promocion-60-viviendas-publicas-marratxi-comenzaran-construirse-principios-2027-20260908110617.html",
+          "evidenceType": "link"
+        },
+        {
+          "title": "The Arch (antigua fábrica Cacaolat)",
+          "url": "https://brainsre.news/ibosa-fabrica-cacaolat-barcelona-residencial/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Propea La Sella",
+          "url": "https://brainsre.news/maslow-capital-financia-131-viviendas-denia/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Arroyo de la Vega / Espino del Cuquillo",
+          "url": "https://brainsre.news/avintia-859-viviendas-asequibles-alquiler-madrid/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Miravern",
+          "url": "https://brainsre.news/daga-grifols-250-millones-586-viviendas-barcelona/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Canelia",
+          "url": "https://brainsre.news/pryconsa-kanaloa-residencial-450-viviendas-cartagena/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Nuevo Brunete",
+          "url": "https://brainsre.news/aurora-homes-87-millones-329-viviendas-brunete/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Sunrise Canet by TM",
+          "url": "https://brainsre.news/tm-grupo-inmobiliario-252-viviendas-valencia/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Isla Natura (Sevilla)",
+          "url": "https://brainsre.news/metrovacesa-250-viviendas-isla-natura-sevilla/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Argis Nova Marina",
+          "url": "https://brainsre.news/argis-living-184-viviendas-marina-del-port-barcelona/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Vera",
+          "url": "https://brainsre.news/proyecto-residencial-neinor-valencia-157-viviendas/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Campus",
+          "url": "https://brainsre.news/pryconsa-residencial-campus-valdebernardo-vallecas/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Abora",
+          "url": "https://brainsre.news/metrovacesa-construccion-abora-138-viviendas-adeje/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Puerto de Sagunto (Valencia)",
+          "url": "https://brainsre.news/talvion-135-viviendas-puerto-sagunto-valencia/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Proyecto de 109 viviendas",
+          "url": "https://brainsre.news/viviendea-12-millones-promocion-109-casas-valencia/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Bali",
+          "url": "https://brainsre.news/kronos-homes-costa-sol-102-viviendas-rincon-victoria/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Proyecto de 91 viviendas",
+          "url": "https://brainsre.news/culmia-valencia-promocion-91-viviendas-alquiler/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "AQ Lumiria",
+          "url": "https://brainsre.news/aq-acentor-sevilla-aq-lumiria-79-viviendas/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Sierra Nevada",
+          "url": "https://brainsre.news/metrovacesa-finaliza-70-viviendas-isla-natura/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Proyecto de 65 viviendas",
+          "url": "https://brainsre.news/via-agora-adjudica-parcela-malaga-65-viviendas/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Residencial Juan de Austria",
+          "url": "https://brainsre.news/libra-gestion-proyectos-61-viviendas-libres-leganes/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Valencia 1",
+          "url": "https://brainsre.news/hausera-siete-millones-52-viviendas-alzira-valencia/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "El Ensanche de Vallecas",
+          "url": "https://brainsre.news/via-agora-alquiler-asequible-46-viviendas-vallecas/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Isidora Living Las Mesas",
+          "url": "https://brainsre.news/exxacon-17-millones-promocion-estepona-43-viviendas/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Residencial Tacora",
+          "url": "https://brainsre.news/metrovacesa-dos-promociones-125-viviendas-sevilla/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Residencial INBISA Pineda",
+          "url": "https://brainsre.news/inbisa-obras-residencial-pineda-de-mar-viviendas/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Talaïa Residences",
+          "url": "https://brainsre.news/avantespacia-talaia-residences-residencial-adeje/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Olivara Living",
+          "url": "https://brainsre.news/exxacon-20-5-millones-olivara-residencial-alhaurin/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Los Príncipes",
+          "url": "https://brainsre.news/aedas-homes-sevilla-proyecto-residencial-espana/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "El Prat de Llobregat",
+          "url": "https://brainsre.news/prat-llobregat-cov-101-viviendas-alquiler-asequible/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Santa Cruz de Tenerife",
+          "url": "https://brainsre.news/inversion-115-millones-santa-cruz-263-viviendas/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Illescas (Toledo)",
+          "url": "https://brainsre.news/ico-159-viviendas-alquiler-asequible-illescas-toledo/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Cornisa del Zacatín (84 alquiler) y Avenida Mar Mediterráneo (107 venta)",
+          "url": "https://brainsre.news/alcala-guadaira-desarrollo-191-viviendas-asequibles/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Esplugues de Llobregat",
+          "url": "https://brainsre.news/metropolitan-house-324-viviendas-alquiler-esplugues/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Málaga y Costa del Sol",
+          "url": "https://brainsre.news/overview-malaga-costa-del-sol-1000-nuevas-viviendas/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Cohousing intergeneracional",
+          "url": "https://brainsre.news/valencia-cohousing-intergeneracional-viviendas/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Viviendas Batea",
+          "url": "https://brainsre.news/casa-47-22-viviendas-alquiler-asequible-batea/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Greenity",
+          "url": "https://brainsre.news/aklea-greenity-195-viviendas-mijas-costa-bysales/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Residencial Sagunto",
+          "url": "https://brainsre.news/neobricks-suelo-110-viviendas-proteccion-sagunto/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Las Terrazas del Prado II",
+          "url": "https://brainsre.news/la-promotora-caralca-nueva-fase-residencial-gines/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Residencial Tossal",
+          "url": "https://brainsre.news/metrovacesa-primera-promocion-castellon-64-viviendas/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Residencial L'Hospitalet",
+          "url": "https://brainsre.news/premier-suelo-hospitalet-llobregat-89-viviendas/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Llevant Viladecans",
+          "url": "https://brainsre.news/binarq-70-viviendas-protegidas-llevant-viladecans/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Residencial Terrassa",
+          "url": "https://brainsre.news/servihabitat-vende-suelo-terrassa-residencial-226/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Alemanya 60",
+          "url": "https://brainsre.news/metrovacesa-26-millones-residencial-sabadell/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Viviendas La Milagrosa",
+          "url": "https://brainsre.news/jerez-luz-verde-construccion-de-150-nuevas-viviendas/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Parque Goya Zaragoza",
+          "url": "https://brainsre.news/genivs-543-viviendas-asequibles-en-zaragoza/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Residencial Paterna",
+          "url": "https://brainsre.news/grupo-insur-compra-parcela-paterna-130-viviendas/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Los Cerros",
+          "url": "https://brainsre.news/barings-70-millones-305-viviendas-los-cerros-madrid/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Viviendas alquiler asequible",
+          "url": "https://brainsre.news/tectum-350-millones-viviendas-alquiler-asequible/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Ensanche de Torrealquería (SURO UR-TQ-01)",
+          "url": "https://brainsre.news/alhaurin-torre-compra-suelo-400-viviendas-protegidas/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Les Oliveres",
+          "url": "https://brainsre.news/gobierno-192-viviendas-alquiler-asequible-tarragona/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "El Cañaveral",
+          "url": "https://brainsre.news/emvs-madrid-entrega-86-viviendas-el-canaveral-18-millones/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Residencial Gijón",
+          "url": "https://brainsre.news/urbanitae-proyecto-asturias-132-viviendas-gijon/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Residencial Marbella",
+          "url": "https://brainsre.news/neinor-stoneshield-150-millones-residencial-marbella/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Plan viviendas asequibles Cataluña",
+          "url": "https://brainsre.news/cataluna-construccion-566-viviendas-31-municipios/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Viviendas públicas de Vilalonga (Sanxenxo)",
+          "url": "https://brainsre.news/sanxenxo-350-viviendas-acuerdo-xunta-galicia/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Dornas de Sanxenxo",
+          "url": "https://brainsre.news/avantespacia-dornas-sanxenxo-promocion-43-viviendas/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Cañaveral 13",
+          "url": "https://brainsre.news/emvs-madrid-canaveral-13-164-viviendas-alquiler/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Los Ahijones",
+          "url": "https://brainsre.news/pryconsa-viviendas-protegidas-alquiler-los-ahijones/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Les Naus (Alicante)",
+          "url": "https://brainsre.news/dos-adjudicatarios-viviendas-publicas-alicante/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Ca n'Escandell (Ibiza)",
+          "url": "https://brainsre.news/gobierno-532-viviendas-ca-escandell-listas-2027/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Leblich",
+          "url": "https://brainsre.news/aedas-homes-240-viviendas-tres-promociones-cataluna/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Colonia de Los Olivos",
+          "url": "https://brainsre.news/madrid-207-viviendas-alquiler-colonia-olivos/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Gandía Marina Beach & Garden",
+          "url": "https://brainsre.news/prygesa-152-viviendas-cooperativa-el-grao-gandia/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Costa Galera III",
+          "url": "https://brainsre.news/culmia-costa-galera-iii-54-viviendas/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Visesa Vitoria-Gasteiz",
+          "url": "https://brainsre.news/acr-225-viviendas-protegidas-alquiler-visesa-vitoria/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Morasol",
+          "url": "https://brainsre.news/grupo-jamsa-morasol-manilva-promocion-151-viviendas/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Residencial Colmenar Viejo",
+          "url": "https://brainsre.news/pryconsa-110-viviendas-alquiler-asequible-colmenar-viejo-madrid/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Siena",
+          "url": "https://brainsre.news/taylor-wimpey-espana-murcia-siena-residencial/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Retamar (10 promociones)",
+          "url": "https://brainsre.news/culmia-10-promociones-333-viviendas-retamar/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Almare",
+          "url": "https://brainsre.news/metrovacesa-15-millones-almare-48-viviendas-malaga/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Entorno del Fòrum",
+          "url": "https://brainsre.news/rtv-grupo-inmobiliario-29-millones-dos-residenciales/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Proyectos Cádiz (10 operaciones)",
+          "url": "https://brainsre.news/civislend-350-viviendas-residencia-estudiantes-cadiz/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Los Cerros",
+          "url": "https://brainsre.news/niceurban-compra-parcela-los-cerros-viviendas/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "GS Cala Gració",
+          "url": "https://brainsre.news/grupo-gs-48-millones-suelo-cala-gracio-residencial/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "DUNE",
+          "url": "https://brainsre.news/kronos-homes-30-millones-83-viviendas-barcelona/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Los Ahijones VPPL",
+          "url": "https://brainsre.news/ag-gestilar-288-viviendas-alquiler-ahijones/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Afrodita (Bellavista)",
+          "url": "https://brainsre.news/grupo-insur-f-grupo-mas-192-viviendas-sevilla/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Lunara",
+          "url": "https://brainsre.news/aedas-homes-lunara-promocion-98-viviendas-cadiz/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Estela (San Agustín V)",
+          "url": "https://brainsre.news/aedas-homes-100-viviendas-promocion-san-agustin/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Torre del Mar",
+          "url": "https://brainsre.news/azure-living-49-viviendas-torre-del-mar-20-millones/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Pinto, Aranjuez y Seseña",
+          "url": "https://brainsre.news/grupo-egido-232-viviendas-pinto-aranjuez-sesena/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Las Huesas (Telde)",
+          "url": "https://brainsre.news/wecity-gran-canaria-financiacion-342-viviendas-telde/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Miralbueno y Rosales del Canal",
+          "url": "https://brainsre.news/1136-viviendas-publicas-alquiler-asequible-zaragoza/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Barrio de Jesús BTR",
+          "url": "https://brainsre.news/aviva-investors-propia-compran-valencia-viviendas/",
+          "evidenceType": "link"
+        },
+        {
+          "title": "Residencial Patraix",
+          "url": "https://brainsre.news/metrovacesa-residencial-patraix-viviendas-valencia/",
+          "evidenceType": "link"
+        }
+      ],
+      "jsonLdEvidence": [
+        {
+          "type": "Organization",
+          "name": "Brains Real Estate News",
+          "url": "https://brainsre.news/#organization"
+        },
+        {
+          "type": "WebSite",
+          "name": "Brains Real Estate News",
+          "url": "https://brainsre.news"
+        },
+        {
+          "type": "BreadcrumbList",
+          "url": "https://brainsre.news/category/obra-nueva/#breadcrumb"
+        },
+        {
+          "type": "ListItem"
+        },
+        {
+          "name": "Inicio",
+          "url": "https://brainsre.news"
+        },
+        {
+          "name": "Obra Nueva",
+          "url": "https://brainsre.news/category/obra-nueva/"
+        },
+        {
+          "type": "CollectionPage",
+          "name": "Obra nueva en España 2026: tracker de promociones | Brains RE",
+          "url": "https://brainsre.news/category/obra-nueva/"
+        }
+      ],
+      "keywordEvidence": [
+        "\"post_id\":0,\"path\":\"\\/category\\/obra-nueva\\/\",\"method\":\"fingerprint\",\"use_cookie\":false}; Obra nueva en España 2026: tracker de promociones | Brains RE window.advanced_ads_ready=function(e,a){a=a||\"complete\";var d=function(e){return\"interactive\"===a?",
+        "ueva\\/\",\"method\":\"fingerprint\",\"use_cookie\":false}; Obra nueva en España 2026: tracker de promociones | Brains RE window.advanced_ads_ready=function(e,a){a=a||\"complete\";var d=function(e){return\"interactive\"===a?\"loading\"!==e:\"complete\"===e};d(docum",
+        "break-inside:avoid;-webkit-column-break-inside:avoid;} /* Portada · banner del partner de Residencial al ancho de la rejilla (13/11/2026) */ .elementor-element-89d3f4a a{max-width:none!important;width:100%!important;} /* Noticias · ocultar el banner d",
+        " @media (max-width:600px){#bre-enc .bre-enc-grid td:first-child{color:#007a76!important}} Residencial Mercado residencial Obra nueva Vivienda de lujo Alquiler Alquiler de viviendas Alquiler vacacional Hoteles Terciario Oficinas Industrial y logística ",
+        "00px){#bre-enc .bre-enc-grid td:first-child{color:#007a76!important}} Residencial Mercado residencial Obra nueva Vivienda de lujo Alquiler Alquiler de viviendas Alquiler vacacional Hoteles Terciario Oficinas Industrial y logística Retail Living Flex l",
+        "nc .bre-enc-grid td:first-child{color:#007a76!important}} Residencial Mercado residencial Obra nueva Vivienda de lujo Alquiler Alquiler de viviendas Alquiler vacacional Hoteles Terciario Oficinas Industrial y logística Retail Living Flex living Resid",
+        "ortant}} Residencial Mercado residencial Obra nueva Vivienda de lujo Alquiler Alquiler de viviendas Alquiler vacacional Hoteles Terciario Oficinas Industrial y logística Retail Living Flex living Residencias de estudiantes Residencias de mayores Tra",
+        "ntrevistas Opinión Podcast Encuentros Buscar jueves, 17 diciembre, 2026 Buscar NEWSLETTER Residencial Mercado residencial Obra nueva Vivienda de lujo Alquiler Alquiler de viviendas Alquiler vacacional Hoteles Terciario Oficinas Industrial y logística ",
+        "odcast Encuentros Buscar jueves, 17 diciembre, 2026 Buscar NEWSLETTER Residencial Mercado residencial Obra nueva Vivienda de lujo Alquiler Alquiler de viviendas Alquiler vacacional Hoteles Terciario Oficinas Industrial y logística Retail Living Flex l",
+        "ntros Buscar jueves, 17 diciembre, 2026 Buscar NEWSLETTER Residencial Mercado residencial Obra nueva Vivienda de lujo Alquiler Alquiler de viviendas Alquiler vacacional Hoteles Terciario Oficinas Industrial y logística Retail Living Flex living Resid",
+        "WSLETTER Residencial Mercado residencial Obra nueva Vivienda de lujo Alquiler Alquiler de viviendas Alquiler vacacional Hoteles Terciario Oficinas Industrial y logística Retail Living Flex living Residencias de estudiantes Residencias de mayores Tra",
+        "atos e informes En Brains Exclusivas Entrevistas Opinión Podcast Encuentros Buscar Buscar Residencial Mercado residencial Obra nueva Vivienda de lujo Alquiler Alquiler de viviendas Alquiler vacacional Hoteles Terciario Oficinas Industrial y logística ",
+        "rains Exclusivas Entrevistas Opinión Podcast Encuentros Buscar Buscar Residencial Mercado residencial Obra nueva Vivienda de lujo Alquiler Alquiler de viviendas Alquiler vacacional Hoteles Terciario Oficinas Industrial y logística Retail Living Flex l",
+        "ivas Entrevistas Opinión Podcast Encuentros Buscar Buscar Residencial Mercado residencial Obra nueva Vivienda de lujo Alquiler Alquiler de viviendas Alquiler vacacional Hoteles Terciario Oficinas Industrial y logística Retail Living Flex living Resid",
+        "r Buscar Residencial Mercado residencial Obra nueva Vivienda de lujo Alquiler Alquiler de viviendas Alquiler vacacional Hoteles Terciario Oficinas Industrial y logística Retail Living Flex living Residencias de estudiantes Residencias de mayores Tra"
+      ]
+    }
+  ]
+}
