@@ -133,10 +133,10 @@
       "id": "habitat",
       "name": "Habitat Inmobiliaria",
       "kind": "developer",
-      "url": "https://www.habitalinmobiliaria.com/",
+      "url": "https://www.habitatinmobiliaria.com/promociones/",
       "coverage": "Madrid",
       "priority": 2,
-      "method": "manual-review",
+      "method": "scheduled-scan",
       "notes": "Revisar promociones y fases comerciales."
     },
     {
