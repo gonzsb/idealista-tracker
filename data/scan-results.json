@@ -1,13 +1,13 @@
 {
   "schema": "vivienda-source-scan-v2",
-  "scannedAt": "2026-12-16T23:56:19.999608+00:00",
+  "scannedAt": "2026-12-16T23:57:35.070699+00:00",
   "policy": "Discovery evidence only. Human verification required; no availability, price or stock is inferred.",
   "results": [
     {
       "sourceId": "metrovacesa",
       "name": "Metrovacesa",
       "url": "https://metrovacesa.com/promociones/madrid",
-      "checkedAt": "2026-12-16T23:56:19.999608+00:00",
+      "checkedAt": "2026-12-16T23:57:35.070699+00:00",
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
@@ -19,7 +19,7 @@
         "La mejor selección de promociones de obra nueva en Madrid están en Metrovacesa. Ubicados en las mejores zonas de la ciudad. ¡Encuentra ya tu vivienda!",
         "Metrovacesa - Promociones en Madrid"
       ],
-      "contentSha256": "164080f635b88ba57d9e151c0f1b5ce7cc4982ff8a520471b1e988b2cf7a6cb1",
+      "contentSha256": "7f151a63d11dee740cd7bb10b24273bac873ba5261e7f64af1feae8e20f53ddc",
       "candidateLinks": [
         {
           "title": "Español",
@@ -468,7 +468,7 @@
       "sourceId": "acciona",
       "name": "Acciona Inmobiliaria",
       "url": "https://inmobiliaria.acciona.com/promociones-viviendas/madrid/",
-      "checkedAt": "2026-12-16T23:56:19.999608+00:00",
+      "checkedAt": "2026-12-16T23:57:35.070699+00:00",
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
@@ -480,7 +480,7 @@
         "Promociones de obra nueva en Madrid con eficiencia energ&#xE9;tica, sello de sostenibilidad BREEAM y acabados de alta calidad. Promotora inmobiliaria en Madrid",
         "Promotora inmobiliaria Madrid. Promociones obra nueva"
       ],
-      "contentSha256": "1aa5245f1fdf80fdb2395f4fc7f91dabba0ea2358fbdd824e1ba04c0c6e735f9",
+      "contentSha256": "dbc7b771a479b9720e025d97aceb03b807a3891448a2a3e4a51ddd8a6d0dfb1e",
       "candidateLinks": [
         {
           "title": "Promociones viviendas",
@@ -608,18 +608,62 @@
     },
     {
       "sourceId": "impar",
-      "name": "Impar Properties",
-      "url": "https://imparproperties.com/proyectos",
-      "checkedAt": "2026-12-16T23:56:19.999608+00:00",
-      "status": "http-error",
-      "httpStatus": 404,
-      "error": "HTTP Error 404: Not Found"
+      "name": "Impar Capital · Proyectos",
+      "url": "https://www.imparcapital.com/proyectos",
+      "checkedAt": "2026-12-16T23:57:35.070699+00:00",
+      "status": "ok",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "finalUrl": "https://www.imparcapital.com/proyectos",
+      "pageTitle": "Proyectos | Impar Capital",
+      "metaEvidence": [
+        "Portfolio de proyectos inmobiliarios. Residencial, living y terciario.",
+        "Proyectos | Impar Capital",
+        "Conoce nuestros proyectos de inversión y gestión inmobiliaria.",
+        "Proyectos | Impar Capital"
+      ],
+      "contentSha256": "0118aa2bc0cb4f08f1ac1a66632d203c9df845c9fd74abfc83d93a70b8551c23",
+      "candidateLinks": [
+        {
+          "title": "VER PROYECTO",
+          "url": "https://www.imparcapital.com/proyecto/palacio-residencial-sagasta-madrid",
+          "evidenceType": "link"
+        },
+        {
+          "title": "VER PROYECTO",
+          "url": "https://www.imparcapital.com/proyecto/palacio-residencial-pakea",
+          "evidenceType": "link"
+        },
+        {
+          "title": "VER PROYECTO",
+          "url": "https://www.imparcapital.com/proyecto/cartera-residencial-vbare",
+          "evidenceType": "link"
+        }
+      ],
+      "jsonLdEvidence": [],
+      "keywordEvidence": [
+        "ÍCULOS DE INVERSIÓN PROYECTOS ESG EQUIPO BOARD CONTACTO ACCESO INVERSORES PROYECTOS TODOS RESIDENCIAL LIVING TERCIARIO Palacio Residencial Sagasta Madrid Padre Claret 25 Madrid Palacio Residencial Pakea Donostia San Sebastián Velarde 1 Madrid Glorieta",
+        "IPO BOARD CONTACTO ACCESO INVERSORES PROYECTOS TODOS RESIDENCIAL LIVING TERCIARIO Palacio Residencial Sagasta Madrid Padre Claret 25 Madrid Palacio Residencial Pakea Donostia San Sebastián Velarde 1 Madrid Glorieta de Quevedo 8 Madrid Santa Engracia 8",
+        "ENCIAL LIVING TERCIARIO Palacio Residencial Sagasta Madrid Padre Claret 25 Madrid Palacio Residencial Pakea Donostia San Sebastián Velarde 1 Madrid Glorieta de Quevedo 8 Madrid Santa Engracia 84 Madrid Locales Santa Engracia 84 Madrid Núñez de Balboa ",
+        "ypeof AOS !== \"undefined\") { AOS.refresh(); } }); }); }); MAPA TIPO DE ACTIVO TODOS TODOS RESIDENCIAL LIVING TERCIARIO CIUDAD TODOS TODOS MADRID IBIZA SALAMANCA DONOSTIA SAN SEBASTIÁN Cargando mapa… Palacio Residencial Sagasta Palacio Residencial Saga",
+        "O CIUDAD TODOS TODOS MADRID IBIZA SALAMANCA DONOSTIA SAN SEBASTIÁN Cargando mapa… Palacio Residencial Sagasta Palacio Residencial Sagasta, a Luxury Collection Residence, Madrid, recupera la esencia de las grandes casas palacio de Madrid, preservando s",
+        "IBIZA SALAMANCA DONOSTIA SAN SEBASTIÁN Cargando mapa… Palacio Residencial Sagasta Palacio Residencial Sagasta, a Luxury Collection Residence, Madrid, recupera la esencia de las grandes casas palacio de Madrid, preservando su legado arquitectónico y un",
+        "Claret 25 Ubicado en el Barrio Ciudad Jardín, Padre Claret 25 se desarrolla en un entorno residencial consolidado. Con excelentes conexiones y amplia oferta de servicios. VER PROYECTO Palacio Residencial Pakea Palacio Residencial Pakea, a Luxury Colle",
+        "consolidado. Con excelentes conexiones y amplia oferta de servicios. VER PROYECTO Palacio Residencial Pakea Palacio Residencial Pakea, a Luxury Collection Residence, Donostia-San Sebastián, recupera un legado arquitectónico en el corazón de la ciudad ",
+        "s conexiones y amplia oferta de servicios. VER PROYECTO Palacio Residencial Pakea Palacio Residencial Pakea, a Luxury Collection Residence, Donostia-San Sebastián, recupera un legado arquitectónico en el corazón de la ciudad y lo reinterpreta desde un",
+        "erties SOCIMI S.A. es una sociedad de inversión inmobiliaria española centrada en activos residenciales, adquirida por Impar Capital en 2024. VER PROYECTO Galileo 91 Inspirado en los barrios industriales más icónicos de Nueva York, Galileo 91 es un pr",
+        "rado en los barrios industriales más icónicos de Nueva York, Galileo 91 es un proyecto de obra nueva en pleno centro de Madrid. VER PROYECTO Fundadores 27 Un edificio que conserva su fachada original de ladrillo, ornamentada mediante la riqueza de lo",
+        "ueza de los aparejos utilizados en su construcción, ubicado en Fuente del Berro, una zona residencial y tranquila. VER PROYECTO Galileo 9 Con una fachada madrileña de principios del siglo XX y una ampliación contemporánea de tres plantas. VER PROYECTO",
+        "nteriores de inspiración contemporánea. VER PROYECTO Lorenzo Solano Tendero 5 En una zona residencial consolidada, Lorenzo Solano Tendero 5 se presenta como un proyecto de obra nueva. VER PROYECTO Doctor Cortezo 15 En pleno centro historico de Madrid,",
+        "na zona residencial consolidada, Lorenzo Solano Tendero 5 se presenta como un proyecto de obra nueva. VER PROYECTO Doctor Cortezo 15 En pleno centro historico de Madrid, Doctor Cortezo, 15, se alza como un proyecto del sector \"living\". VER PROYECTO C",
+        "3c/button\\u003e\\n \\n \\u003cbutton type=\\\"button\\\" class=\\\"projects-filter\\\" data-filter=\\\"Residencial\\\"\\u003e\\n RESIDENCIAL\\n \\u003c/button\\u003e\\n \\n \\u003cbutton type=\\\"button\\\" class=\\\"projects-filter\\\" data-filter=\\\"Living\\\"\\u003e\\n LIVING\\n \\u003"
+      ]
     },
     {
       "sourceId": "aedas",
       "name": "AEDAS Homes",
       "url": "https://www.aedashomes.com/viviendas-obra-nueva/madrid",
-      "checkedAt": "2026-12-16T23:56:19.999608+00:00",
+      "checkedAt": "2026-12-16T23:57:35.070699+00:00",
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html;charset=UTF-8",
@@ -628,7 +672,7 @@
       "metaEvidence": [
         "Casas y pisos de obra nueva en Madrid, Las Rozas, Colmenar Viejo, Alcalá de Henares o Majadahonda. AEDAS Homes, casas de calidad en Madrid para vivir."
       ],
-      "contentSha256": "283e4a2349994544ba084511b41c3076770c595e4263e71be0bec72be861ff07",
+      "contentSha256": "d837a6b56a906e426564e96dd136c81b07614143e822d4a4b7d65551f5369d2e",
       "candidateLinks": [
         {
           "title": "Promociones",
@@ -1179,7 +1223,7 @@
       "sourceId": "pryconsa",
       "name": "Pryconsa",
       "url": "https://www.pryconsa.es/",
-      "checkedAt": "2026-12-16T23:56:19.999608+00:00",
+      "checkedAt": "2026-12-16T23:57:35.070699+00:00",
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=UTF-8",
@@ -1553,7 +1597,7 @@
       "sourceId": "darya",
       "name": "Darya Homes",
       "url": "https://www.daryahomes.com/",
-      "checkedAt": "2026-12-16T23:56:19.999608+00:00",
+      "checkedAt": "2026-12-16T23:57:35.070699+00:00",
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=UTF-8",
@@ -1589,7 +1633,7 @@
       "sourceId": "habitat",
       "name": "Habitat Inmobiliaria",
       "url": "https://www.habitatinmobiliaria.com/promociones/",
-      "checkedAt": "2026-12-16T23:56:19.999608+00:00",
+      "checkedAt": "2026-12-16T23:57:35.070699+00:00",
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
@@ -1600,7 +1644,7 @@
         "▷Casas en venta | Promociones de Obra Nueva",
         "En Habitat contamos con las mejores promociones de Obra Nueva. ¡Encuentra tu vivienda de nueva construcción en las mejores zonas! 🏠"
       ],
-      "contentSha256": "4ad913d43558b5f5d146a51ca217a1e816df6551d4fefc67cca11b619792b6aa",
+      "contentSha256": "472acd3ee5a6b98276b2f881f262ac5307bd16340acf4024d149a03566331234",
       "candidateLinks": [
         {
           "title": "Ver todas",
@@ -1852,7 +1896,7 @@
       "sourceId": "lucasfox-newbuild",
       "name": "Lucas Fox · Obra nueva Madrid",
       "url": "https://www.lucasfox.es/obra-nueva-en-madrid.html",
-      "checkedAt": "2026-12-16T23:56:19.999608+00:00",
+      "checkedAt": "2026-12-16T23:57:35.070699+00:00",
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html;charset=utf-8",
@@ -1861,7 +1905,7 @@
       "metaEvidence": [
         "Descubre promociones de obra nueva en Madrid con Dils Lucas Fox. Pisos y casas de lujo en zonas destacadas y asesoramiento durante todo el proceso."
       ],
-      "contentSha256": "1b98538f8d8750c8d1312514449c3e3c0bfceae115fdbec63261dbd08b69f6e6",
+      "contentSha256": "1155b8879cb76e86df7f4515c9cbdd1ff61dd232d17d1c7af850aa065acafcb2",
       "candidateLinks": [
         {
           "title": "Obra Nueva",
@@ -1987,7 +2031,7 @@
       "sourceId": "habitaclia-newbuild",
       "name": "Habitaclia · Obra nueva Ciudad Lineal",
       "url": "https://www.habitaclia.com/promociones-obra-nueva/comprar/pisos/madrid-provincia/madrid-capital/ciudad-lineal/s",
-      "checkedAt": "2026-12-16T23:56:19.999608+00:00",
+      "checkedAt": "2026-12-16T23:57:35.070699+00:00",
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
@@ -2233,19 +2277,10 @@
       ]
     },
     {
-      "sourceId": "yaencontre-newbuild",
-      "name": "Yaencontre · Obra nueva Ciudad Lineal",
-      "url": "https://www.yaencontre.com/promocion/obra-nueva/madrid/distrito-ciudad-lineal",
-      "checkedAt": "2026-12-16T23:56:19.999608+00:00",
-      "status": "http-error",
-      "httpStatus": 403,
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
       "sourceId": "fotocasa-ciudad-lineal",
       "name": "Fotocasa · Obra nueva Ciudad Lineal",
       "url": "https://www.fotocasa.es/es/promociones-obra-nueva/comprar/viviendas/madrid-capital/ciudad-lineal/l",
-      "checkedAt": "2026-12-16T23:56:19.999608+00:00",
+      "checkedAt": "2026-12-16T23:57:35.070699+00:00",
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
@@ -2254,7 +2289,7 @@
       "metaEvidence": [
         "6 anuncios de Promociones de obra nueva en Venta en Ciudad Lineal, Madrid con fotos. Compara GRATIS los precios de particulares y agencias. ¡Encuentra tu casa ideal!"
       ],
-      "contentSha256": "08a1375f9f8737869acf49140205dac78157d68d47db3258d5f128f7e84d647b",
+      "contentSha256": "b99e4be9d7fe27ab36c9e005ddbc422745768ecd07fb82008bebf9feb379a5cb",
       "candidateLinks": [
         {
           "title": "Gilmar Obra Nueva",
@@ -2332,52 +2367,52 @@
           "evidenceType": "link"
         },
         {
-          "title": "Casas y pisos en venta en Ciudad Lineal",
+          "title": "Comprar casas y pisos en Ciudad Lineal",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/ciudad-lineal/l",
           "evidenceType": "link"
         },
         {
-          "title": "Terrenos residenciales en venta en Ciudad Lineal",
+          "title": "Venta de terrenos residenciales en Ciudad Lineal",
           "url": "https://www.fotocasa.es/es/comprar/terrenos-residenciales/madrid-capital/ciudad-lineal/l",
           "evidenceType": "link"
         },
         {
-          "title": "Casas y pisos en venta en Pueblo Nuevo",
+          "title": "Comprar casas y pisos en Pueblo Nuevo",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/pueblo-nuevo/l",
           "evidenceType": "link"
         },
         {
-          "title": "Casas y pisos en venta en Ventas",
+          "title": "Comprar casas y pisos en Ventas",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/ventas/l",
           "evidenceType": "link"
         },
         {
-          "title": "Casas y pisos en venta en Quintana",
+          "title": "Venta de casas y pisos en Quintana",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/quintana/l",
           "evidenceType": "link"
         },
         {
-          "title": "Casas y pisos para comprar en San Pascual",
+          "title": "Venta de casas y pisos en San Pascual",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/san-pascual/l",
           "evidenceType": "link"
         },
         {
-          "title": "Casas y pisos de compra en Concepción",
+          "title": "Comprar casas y pisos en Concepción",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/concepcion/l",
           "evidenceType": "link"
         },
         {
-          "title": "Casas y pisos de compra en San Juan Bautista",
+          "title": "Casas y pisos en venta en San Juan Bautista",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/san-juan-bautista/l",
           "evidenceType": "link"
         },
         {
-          "title": "Comprar casas y pisos en Colina",
+          "title": "Casas y pisos de compra en Colina",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/colina/l",
           "evidenceType": "link"
         },
         {
-          "title": "Venta de casas y pisos en Costillares",
+          "title": "Casas y pisos en venta en Costillares",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/costillares/l",
           "evidenceType": "link"
         },
@@ -2387,7 +2422,7 @@
           "evidenceType": "link"
         },
         {
-          "title": "Casas y pisos de compra en Fuenlabrada",
+          "title": "Casas y pisos en venta en Fuenlabrada",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/fuenlabrada/todas-las-zonas/l",
           "evidenceType": "link"
         },
@@ -2397,22 +2432,22 @@
           "evidenceType": "link"
         },
         {
-          "title": "Comprar casas y pisos en Móstoles",
+          "title": "Casas y pisos en venta en Móstoles",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/mostoles/todas-las-zonas/l",
           "evidenceType": "link"
         },
         {
-          "title": "Casas y pisos en venta en Parla",
+          "title": "Comprar casas y pisos en Parla",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/parla/todas-las-zonas/l",
           "evidenceType": "link"
         },
         {
-          "title": "Comprar casas y pisos en Getafe",
+          "title": "Venta de casas y pisos en Getafe",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/getafe/todas-las-zonas/l",
           "evidenceType": "link"
         },
         {
-          "title": "Casas y pisos para comprar en Torrejón de Ardoz",
+          "title": "Casas y pisos de compra en Torrejón de Ardoz",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/torrejon-de-ardoz/todas-las-zonas/l",
           "evidenceType": "link"
         },
@@ -2427,7 +2462,7 @@
           "evidenceType": "link"
         },
         {
-          "title": "Casas y pisos para comprar en Alcorcón",
+          "title": "Casas y pisos de compra en Alcorcón",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/alcorcon/todas-las-zonas/l",
           "evidenceType": "link"
         },
@@ -2442,22 +2477,22 @@
           "evidenceType": "link"
         },
         {
-          "title": "Casas y pisos en venta en Boadilla del Monte",
+          "title": "Venta de casas y pisos en Boadilla del Monte",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/boadilla-del-monte/todas-las-zonas/l",
           "evidenceType": "link"
         },
         {
-          "title": "Casas y pisos en venta en Valdemoro",
+          "title": "Casas y pisos para comprar en Valdemoro",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/valdemoro/todas-las-zonas/l",
           "evidenceType": "link"
         },
         {
-          "title": "Comprar casas y pisos en San Sebastián de los Reyes",
+          "title": "Casas y pisos de compra en San Sebastián de los Reyes",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/san-sebastian-de-los-reyes/todas-las-zonas/l",
           "evidenceType": "link"
         },
         {
-          "title": "Venta de casas y pisos en Collado Villalba",
+          "title": "Casas y pisos en venta en Collado Villalba",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/collado-villalba/todas-las-zonas/l",
           "evidenceType": "link"
         },
@@ -2467,7 +2502,7 @@
           "evidenceType": "link"
         },
         {
-          "title": "Casas y pisos de compra en Arganda del Rey",
+          "title": "Casas y pisos para comprar en Arganda del Rey",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/arganda-del-rey/todas-las-zonas/l",
           "evidenceType": "link"
         },
@@ -2477,12 +2512,12 @@
           "evidenceType": "link"
         },
         {
-          "title": "Casas y pisos para comprar en Pinto",
+          "title": "Casas y pisos de compra en Pinto",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/pinto/todas-las-zonas/l",
           "evidenceType": "link"
         },
         {
-          "title": "Casas y pisos de alquiler en Ciudad Lineal",
+          "title": "Alquilar casas y pisos en Ciudad Lineal",
           "url": "https://www.fotocasa.es/es/alquiler/viviendas/madrid-capital/ciudad-lineal/l",
           "evidenceType": "link"
         },
@@ -2587,6 +2622,11 @@
           "evidenceType": "link"
         },
         {
+          "title": "Casas y pisos cerca de Parque Arriaga, Madrid",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/poi/parque-arriaga-madrid/l",
+          "evidenceType": "link"
+        },
+        {
           "title": "Casas y pisos cerca de Metro Quintana, Madrid",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/poi/metro-quintana-madrid/l",
           "evidenceType": "link"
@@ -2594,11 +2634,6 @@
         {
           "title": "Casas y pisos cerca de Metro El Carmen, Madrid",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/poi/metro-el-carmen-madrid/l",
-          "evidenceType": "link"
-        },
-        {
-          "title": "Casas y pisos cerca de Metro Ascao, Madrid",
-          "url": "https://www.fotocasa.es/es/comprar/viviendas/poi/metro-ascao-madrid/l",
           "evidenceType": "link"
         },
         {
@@ -2612,13 +2647,13 @@
           "evidenceType": "link"
         },
         {
-          "title": "Casas y pisos cerca de Metro García Noblejas, Madrid",
-          "url": "https://www.fotocasa.es/es/comprar/viviendas/poi/metro-garcia-noblejas-madrid/l",
+          "title": "Casas y pisos cerca de Metro Arturo Soria, Madrid",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/poi/metro-arturo-soria-madrid/l",
           "evidenceType": "link"
         },
         {
-          "title": "Casas y pisos cerca de Metro Barrio de la Concepción, Madrid",
-          "url": "https://www.fotocasa.es/es/comprar/viviendas/poi/metro-barrio-de-la-concepcion-madrid/l",
+          "title": "Casas y pisos cerca de Metro García Noblejas, Madrid",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/poi/metro-garcia-noblejas-madrid/l",
           "evidenceType": "link"
         },
         {
@@ -2720,7 +2755,7 @@
       "sourceId": "estate-near-me",
       "name": "EstateNearMe · Ciudad Lineal",
       "url": "https://spain.estatenearme.com/madrid/madrid/dis-ciudad-lineal/obra-nueva",
-      "checkedAt": "2026-12-16T23:56:19.999608+00:00",
+      "checkedAt": "2026-12-16T23:57:35.070699+00:00",
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
@@ -3302,7 +3337,7 @@
       "sourceId": "brainsre-newbuild",
       "name": "Brains RE · Obra nueva",
       "url": "https://brainsre.news/category/obra-nueva/",
-      "checkedAt": "2026-12-16T23:56:19.999608+00:00",
+      "checkedAt": "2026-12-16T23:57:35.070699+00:00",
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=UTF-8",
