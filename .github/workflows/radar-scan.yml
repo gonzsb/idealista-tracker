@@ -36,12 +36,12 @@ jobs:
         run: python scripts/scan_sources.py
       - name: Commit scan evidence
         run: |
-          if git diff --quiet -- data/scan-results.json; then
+          git add data/scan-results.json
+          if git diff --cached --quiet; then
             echo "No scan changes"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/scan-results.json
           git commit -m "Update curated source scan results"
           git push
