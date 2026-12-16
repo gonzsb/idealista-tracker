@@ -40,7 +40,7 @@ $("cards").addEventListener("click",e=>{const b=e.target.closest("[data-update]"
 $("promotion-form").onsubmit=e=>{
  e.preventDefault();const d=Object.fromEntries(new FormData(e.target)),today=new Date().toISOString().slice(0,10);
  const current=editingId?items.find(x=>x.id===editingId):null;
- const next={...(current||{}),id:current?.id||"manual-"+Date.now(),name:d.name.trim(),developer:d.developer.trim(),commercializer:d.commercializer.trim(),district:d.district.trim(),area:d.area.trim(),address:d.address.trim(),status:d.status,priceFrom:d.priceFrom?Number(d.priceFrom):null,units:d.units?Number(d.units):null,sourceUrl:d.sourceUrl,sourceId:current?.sourceId||"manual",statusConfidence:current?.statusConfidence||"lead",idealistaStatus:current?.idealistaStatus||"por comprobar",lastVerified:today,notes:d.notes};
+ const next={...(current||{}),id:current?.id||"manual-"+Date.now(),name:d.name.trim(),developer:d.developer.trim(),commercializer:d.commercializer.trim(),district:d.district.trim(),area:d.area.trim(),address:d.address.trim(),status:d.status,priceFrom:d.priceFrom?Number(d.priceFrom):null,units:d.units?Number(d.units):null,sourceUrl:d.sourceUrl,sourceId:current?.sourceId||"manual",statusConfidence:d.statusConfidence||current?.statusConfidence||"lead",idealistaStatus:current?.idealistaStatus||"por comprobar",lastVerified:today,notes:d.notes};
  const snapshot={recordedAt:new Date().toISOString(),status:next.status,priceFrom:next.priceFrom,units:next.units,sourceUrl:next.sourceUrl,confidence:next.statusConfidence,notes:"Revisión registrada manualmente"};
  next.history=[...(current?.history||[]),snapshot];
  if(current)items=items.map(x=>x.id===current.id?next:x);else items.unshift(next);
