@@ -9,6 +9,7 @@ import json
 import re
 import urllib.error
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from html.parser import HTMLParser
 from pathlib import Path
@@ -200,7 +201,20 @@ def scan(source):
 
 NOW = datetime.now(timezone.utc).isoformat()
 catalog = json.loads(SOURCES.read_text(encoding="utf-8"))
-results = [scan(s) for s in catalog["sources"] if s.get("method") == "scheduled-scan"]
+scheduled = [s for s in catalog["sources"] if s.get("method") == "scheduled-scan"]
+results_by_id = {}
+with ThreadPoolExecutor(max_workers=8) as pool:
+    futures = {pool.submit(scan, source): source for source in scheduled}
+    for future in as_completed(futures):
+        source = futures[future]
+        try:
+            result = future.result()
+        except Exception as exc:
+            result = {"sourceId": source.get("id"), "name": source.get("name"),
+                      "url": source.get("url"), "checkedAt": NOW,
+                      "status": "error", "error": str(exc)[:240]}
+        results_by_id[source.get("id", source.get("url"))] = result
+results = [results_by_id[s.get("id", s.get("url"))] for s in scheduled]
 payload = {
     "schema": "vivienda-source-scan-v2",
     "scannedAt": NOW,
