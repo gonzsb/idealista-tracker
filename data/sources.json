@@ -1,0 +1,253 @@
+{
+  "schema": "vivienda-source-catalog-v1",
+  "updatedAt": "2026-12-17",
+  "targetAreas": [
+    "Nueva España",
+    "Hispanoamérica",
+    "Ciudad Lineal",
+    "Arturo Soria",
+    "Ciudad Jardín"
+  ],
+  "sources": [
+    {
+      "id": "promovive-madrid",
+      "name": "PromoVive · Madrid",
+      "kind": "aggregator",
+      "url": "https://promovive.es/vivienda/madrid",
+      "coverage": "Madrid capital",
+      "priority": 1,
+      "method": "manual-review",
+      "notes": "Directorio de promociones, cooperativas, estados y gestoras. Fuente secundaria: verificar siempre con promotora o comercializadora."
+    },
+    {
+      "id": "promovive-managers",
+      "name": "PromoVive · Gestoras y promotoras",
+      "kind": "aggregator",
+      "url": "https://promovive.es/gestoras",
+      "coverage": "Madrid y Comunidad",
+      "priority": 1,
+      "method": "manual-review",
+      "notes": "Permite descubrir gestoras pequeñas y promotoras con actividad local."
+    },
+    {
+      "id": "metrovacesa",
+      "name": "Metrovacesa",
+      "kind": "developer",
+      "url": "https://metrovacesa.com/promociones/madrid",
+      "coverage": "Madrid",
+      "priority": 1,
+      "method": "scheduled-scan",
+      "notes": "Catálogo oficial de promociones en Madrid."
+    },
+    {
+      "id": "acciona",
+      "name": "Acciona Inmobiliaria",
+      "kind": "developer",
+      "url": "https://inmobiliaria.acciona.com/promociones-viviendas/madrid/",
+      "coverage": "Madrid",
+      "priority": 1,
+      "method": "scheduled-scan",
+      "notes": "La web clasifica próximo lanzamiento, precomercialización, comercialización y últimas viviendas."
+    },
+    {
+      "id": "impar",
+      "name": "Impar Properties",
+      "kind": "developer",
+      "url": "https://imparproperties.com/proyectos",
+      "coverage": "Madrid",
+      "priority": 1,
+      "method": "scheduled-scan",
+      "notes": "Cartera de proyectos; relevante para Padre Claret 25."
+    },
+    {
+      "id": "ibosa",
+      "name": "Grupo Ibosa",
+      "kind": "developer",
+      "url": "https://www.grupoibosa.com/nuestras-promociones/promociones-encurso.html",
+      "coverage": "Madrid",
+      "priority": 1,
+      "method": "manual-review",
+      "notes": "Promociones y cooperativas; revisar fases y listas de interesados."
+    },
+    {
+      "id": "aedas",
+      "name": "AEDAS Homes",
+      "kind": "developer",
+      "url": "https://www.aedashomes.com/viviendas-obra-nueva/madrid",
+      "coverage": "Madrid",
+      "priority": 1,
+      "method": "scheduled-scan",
+      "notes": "Catálogo filtrado por Madrid con estados comerciales."
+    },
+    {
+      "id": "pryconsa",
+      "name": "Pryconsa",
+      "kind": "developer",
+      "url": "https://www.pryconsa.es/",
+      "coverage": "Madrid",
+      "priority": 1,
+      "method": "scheduled-scan",
+      "notes": "Catálogo oficial de promociones; incluye desarrollos en Chamartín y otros distritos."
+    },
+    {
+      "id": "darya",
+      "name": "Darya Homes",
+      "kind": "developer",
+      "url": "https://www.daryahomes.com/",
+      "coverage": "Madrid",
+      "priority": 1,
+      "method": "scheduled-scan",
+      "notes": "Cartera de proyectos y estados de comercialización."
+    },
+    {
+      "id": "via-celere",
+      "name": "Vía Célere",
+      "kind": "developer",
+      "url": "https://www.viacelere.com/",
+      "coverage": "Madrid",
+      "priority": 2,
+      "method": "manual-review",
+      "notes": "Revisar cartera de obra nueva y próximos lanzamientos."
+    },
+    {
+      "id": "neinor",
+      "name": "Neinor Homes",
+      "kind": "developer",
+      "url": "https://www.neinorhomes.com/",
+      "coverage": "Madrid",
+      "priority": 2,
+      "method": "manual-review",
+      "notes": "Revisar promociones y noticias corporativas."
+    },
+    {
+      "id": "culmia",
+      "name": "Culmia",
+      "kind": "developer",
+      "url": "https://www.culmia.com/",
+      "coverage": "Madrid",
+      "priority": 2,
+      "method": "manual-review",
+      "notes": "Revisar promociones residenciales en Madrid."
+    },
+    {
+      "id": "habitat",
+      "name": "Habitat Inmobiliaria",
+      "kind": "developer",
+      "url": "https://www.habitalinmobiliaria.com/",
+      "coverage": "Madrid",
+      "priority": 2,
+      "method": "manual-review",
+      "notes": "Revisar promociones y fases comerciales."
+    },
+    {
+      "id": "gestilar",
+      "name": "Gestilar",
+      "kind": "developer",
+      "url": "https://www.gestilar.com/",
+      "coverage": "Madrid",
+      "priority": 2,
+      "method": "manual-review",
+      "notes": "Incluye promoción y gestión de cooperativas."
+    },
+    {
+      "id": "grupo-ferrocarril",
+      "name": "Grupo Ferrocarril",
+      "kind": "developer",
+      "url": "https://www.grupoferrocarril.com/",
+      "coverage": "Madrid",
+      "priority": 2,
+      "method": "manual-review",
+      "notes": "Promotora y gestora con presencia en Madrid."
+    },
+    {
+      "id": "grupo-pinilla",
+      "name": "Grupo Pinilla",
+      "kind": "developer",
+      "url": "https://www.grupopinilla.com/",
+      "coverage": "Madrid",
+      "priority": 2,
+      "method": "manual-review",
+      "notes": "Revisar promociones y cooperativas; aparecen proyectos vinculados a Arturo Soria."
+    },
+    {
+      "id": "grupo-abu",
+      "name": "Grupo ABU",
+      "kind": "developer",
+      "url": "https://grupoabu.es/",
+      "coverage": "Madrid",
+      "priority": 2,
+      "method": "manual-review",
+      "notes": "Promociones residenciales; comprobar proyectos de Arturo Soria."
+    },
+    {
+      "id": "asentis",
+      "name": "Asentis",
+      "kind": "developer",
+      "url": "https://www.asentis.es/",
+      "coverage": "Madrid",
+      "priority": 2,
+      "method": "manual-review",
+      "notes": "Promoción y cooperativas; revisar próximos lanzamientos."
+    },
+    {
+      "id": "serprocol",
+      "name": "Serprocol",
+      "kind": "manager",
+      "url": "https://www.serprocol.com/",
+      "coverage": "Madrid",
+      "priority": 2,
+      "method": "manual-review",
+      "notes": "Gestión de cooperativas y listas de interesados."
+    },
+    {
+      "id": "ikasa",
+      "name": "iKasa",
+      "kind": "developer",
+      "url": "https://www.ikasa.es/",
+      "coverage": "Madrid",
+      "priority": 2,
+      "method": "manual-review",
+      "notes": "Cartera de promociones y cooperativas."
+    },
+    {
+      "id": "fotocasa",
+      "name": "Fotocasa · Obra nueva",
+      "kind": "portal",
+      "url": "https://www.fotocasa.es/es/obra-nueva",
+      "coverage": "Madrid",
+      "priority": 2,
+      "method": "manual-review",
+      "notes": "Fuente de contraste para promociones que no aparezcan en Idealista."
+    },
+    {
+      "id": "pisos",
+      "name": "Pisos.com · Obra nueva",
+      "kind": "portal",
+      "url": "https://www.pisos.com/obra_nueva/",
+      "coverage": "Madrid",
+      "priority": 3,
+      "method": "manual-review",
+      "notes": "Fuente complementaria."
+    },
+    {
+      "id": "idealista",
+      "name": "Idealista · Obra nueva",
+      "kind": "portal",
+      "url": "https://www.idealista.com/venta-obranueva/madrid/",
+      "coverage": "Madrid",
+      "priority": 1,
+      "method": "existing-tracker",
+      "notes": "Mantener como canal, nunca como inventario único."
+    },
+    {
+      "id": "madrid-licenses",
+      "name": "Ayuntamiento de Madrid · Licencias urbanísticas",
+      "kind": "public-data",
+      "url": "https://datos.madrid.es/dataset/300193-0-licencias-urbanisticas",
+      "coverage": "Madrid capital",
+      "priority": 2,
+      "method": "data-review",
+      "notes": "Señal temprana de obra nueva; la licencia no implica necesariamente comercialización."
+    }
+  ]
+}
