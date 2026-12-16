@@ -59,13 +59,13 @@
     },
     {
       "id": "impar",
-      "name": "Impar Properties",
+      "name": "Impar Capital · Proyectos",
       "kind": "developer",
-      "url": "https://imparproperties.com/proyectos",
+      "url": "https://www.imparcapital.com/proyectos",
       "coverage": "Madrid",
       "priority": 1,
       "method": "scheduled-scan",
-      "notes": "Cartera de proyectos; relevante para Padre Claret 25."
+      "notes": "Fuente oficial de proyectos; incluye Padre Claret 25. Impar Properties comercializa la promoción."
     },
     {
       "id": "ibosa",
@@ -284,8 +284,8 @@
       "url": "https://www.yaencontre.com/promocion/obra-nueva/madrid/distrito-ciudad-lineal",
       "coverage": "Ciudad Lineal",
       "priority": 1,
-      "method": "scheduled-scan",
-      "notes": "Agrega promociones con descripciones comerciales y enlaces de detalle."
+      "method": "manual-review",
+      "notes": "Acceso automatizado bloqueado con HTTP 403 en el último rastreo. Mantener como fuente de consulta manual y no interpretar el bloqueo como ausencia de promociones."
     },
     {
       "id": "fotocasa-ciudad-lineal",
