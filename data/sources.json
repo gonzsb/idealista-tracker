@@ -248,6 +248,66 @@
       "priority": 2,
       "method": "data-review",
       "notes": "Señal temprana de obra nueva; la licencia no implica necesariamente comercialización."
+    },
+    {
+      "id": "lucasfox-newbuild",
+      "name": "Lucas Fox · Obra nueva Madrid",
+      "kind": "commercializer",
+      "url": "https://www.lucasfox.es/obra-nueva-en-madrid.html",
+      "coverage": "Madrid",
+      "priority": 1,
+      "method": "scheduled-scan",
+      "notes": "Comercializadora con fichas de promoción, unidades disponibles, precios y licencias."
+    },
+    {
+      "id": "habitaclia-newbuild",
+      "name": "Habitaclia · Obra nueva Ciudad Lineal",
+      "kind": "portal",
+      "url": "https://www.habitaclia.com/promociones-obra-nueva/comprar/pisos/madrid-provincia/madrid-capital/ciudad-lineal/s",
+      "coverage": "Ciudad Lineal",
+      "priority": 1,
+      "method": "scheduled-scan",
+      "notes": "Listado de promociones por distrito."
+    },
+    {
+      "id": "yaencontre-newbuild",
+      "name": "Yaencontre · Obra nueva Ciudad Lineal",
+      "kind": "portal",
+      "url": "https://www.yaencontre.com/promocion/obra-nueva/madrid/distrito-ciudad-lineal",
+      "coverage": "Ciudad Lineal",
+      "priority": 1,
+      "method": "scheduled-scan",
+      "notes": "Agrega promociones con descripciones comerciales y enlaces de detalle."
+    },
+    {
+      "id": "fotocasa-ciudad-lineal",
+      "name": "Fotocasa · Obra nueva Ciudad Lineal",
+      "kind": "portal",
+      "url": "https://www.fotocasa.es/es/promociones-obra-nueva/comprar/viviendas/madrid-capital/ciudad-lineal/l",
+      "coverage": "Ciudad Lineal",
+      "priority": 1,
+      "method": "scheduled-scan",
+      "notes": "Inventario de obra nueva por distrito y tipologías."
+    },
+    {
+      "id": "estate-near-me",
+      "name": "EstateNearMe · Ciudad Lineal",
+      "kind": "portal",
+      "url": "https://spain.estatenearme.com/madrid/madrid/dis-ciudad-lineal/obra-nueva",
+      "coverage": "Ciudad Lineal",
+      "priority": 2,
+      "method": "scheduled-scan",
+      "notes": "Agregador adicional; contrastar siempre con comercializadora."
+    },
+    {
+      "id": "brainsre-newbuild",
+      "name": "Brains RE · Obra nueva",
+      "kind": "industry-news",
+      "url": "https://brainsre.news/category/obra-nueva/",
+      "coverage": "España / Madrid",
+      "priority": 2,
+      "method": "scheduled-scan",
+      "notes": "Noticias de lanzamientos y desarrollos; útil para señales tempranas."
     }
   ]
 }
