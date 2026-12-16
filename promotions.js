@@ -20,6 +20,11 @@ function historyMarkup(x){
  const trend=delta==null?"":delta<0?' · <b class="down">▼ '+fmt(Math.abs(delta))+'</b>':delta>0?' · <b class="up">▲ '+fmt(delta)+'</b>':' · Sin variación de precio';
  return '<details class="history"><summary>Histórico · '+h.length+' revisiones</summary>'+h.map((v,i)=>'<div class="history-row"><span>'+date(v.recordedAt)+'</span><span>'+esc(statusNames[v.status]||v.status||"Estado sin dato")+'</span><b>'+(v.priceFrom!=null?fmt(v.priceFrom):"Precio n/d")+'</b><span>'+(v.units!=null?v.units+" viv.":"Stock n/d")+'</span></div>').join("")+'<small>Última revisión'+trend+'</small></details>';
 }
+function duplicateMarkup(x){
+ if(!x.possibleDuplicateOf)return "";
+ const other=items.find(v=>v.id===x.possibleDuplicateOf);
+ return '<div class="duplicate-alert">Posible duplicado de <b>'+esc(other?.name||x.possibleDuplicateOf)+'</b>. Revisar la identidad antes de contabilizar ambas promociones.</div>';
+}
 function render(){
  const q=$("q").value.toLocaleLowerCase("es"),area=$("area").value,status=$("status").value,conf=$("confidence").value;
  const rows=items.filter(x=>(!q||[x.name,x.developer,x.commercializer,x.district,x.address,x.notes].join(" ").toLocaleLowerCase("es").includes(q))&&(!area||x.district===area||x.area===area)&&(!status||x.status===status)&&(!conf||x.statusConfidence===conf)).sort((a,b)=>(b.lastVerified||"").localeCompare(a.lastVerified||""));
