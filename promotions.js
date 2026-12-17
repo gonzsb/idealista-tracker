@@ -151,5 +151,6 @@ $("bookmark").href="javascript:(()=>{const u=location.href,t=document.querySelec
 const params=new URLSearchParams(location.search);if(params.has("capture")){try{const c=JSON.parse(params.get("capture"));openForm({name:c.title,sourceUrl:c.url,notes:(c.description||"")+"\\nCapturada desde marcador. Verificar datos."});history.replaceState(null,"",location.pathname)}catch{}}
 $("export").onclick=()=>{const blob=new Blob([JSON.stringify({schema:"vivienda-promotion-register-v1",items},null,2)],{type:"application/json"}),a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="vivienda-promotions-backup.json";a.click();URL.revokeObjectURL(a.href)};
 $("import").onclick=()=>$("file").click();$("file").onchange=async e=>{try{const data=JSON.parse(await e.target.files[0].text());if(!Array.isArray(data.items))throw Error("Formato no válido");const map=new Map(items.map(x=>[x.id,x]));data.items.forEach(x=>map.set(x.id,x));items=[...map.values()];items.forEach(x=>{if(!Array.isArray(x.history))x.history=[]});persist()}catch(err){alert("No se pudo importar: "+err.message)}e.target.value=""};
+window.addEventListener("storage",e=>{if(e.key==="idealista-tracker/favoritos/v1")renderUnifiedInventory()});
 render();
 })();
