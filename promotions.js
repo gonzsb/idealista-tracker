@@ -26,11 +26,11 @@ function duplicateMarkup(x){
  return '<div class="duplicate-alert">Posible duplicado de <b>'+esc(other?.name||x.possibleDuplicateOf)+'</b>. Revisar la identidad antes de contabilizar ambas promociones.</div>';
 }
 
-function norm(v){return String(v||"").normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLowerCase().replace(/\\b(calle|c\\.|avenida|avda|paseo|pza|plaza)\\b/g," ").replace(/[^a-z0-9]+/g," ").trim().replace(/\\s+/g," ")}
+function norm(v){return String(v||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/\b(calle|c\\.|avenida|avda|paseo|pza|plaza)\b/g," ").replace(/[^a-z0-9]+/g," ").trim().replace(/\s+/g," ")}
 function duplicateScore(a,b){
  const an=norm(a.name),bn=norm(b.name),aa=norm(a.address),ba=norm(b.address),ad=norm(a.developer),bd=norm(b.developer);
  let score=0,reasons=[];
- const aNum=(aa.match(/\\b\\d+[a-z]?\\b/)||[])[0],bNum=(ba.match(/\\b\\d+[a-z]?\\b/)||[])[0];
+ const aNum=(aa.match(/\b\d+[a-z]?\b/)||[])[0],bNum=(ba.match(/\b\d+[a-z]?\b/)||[])[0];
  if(aa&&ba&&aa===ba){score+=35;reasons.push("misma dirección declarada")}
  else if(aNum&&bNum&&aNum===bNum&&aa.split(" ").some(t=>t.length>3&&ba.includes(t))){score+=28;reasons.push("número y vía coincidentes")}
  const at=an.split(" ").filter(t=>t.length>2),bt=bn.split(" ").filter(t=>t.length>2);
@@ -64,11 +64,26 @@ $("duplicate-review")?.addEventListener("click",e=>{
  persist();
 });
 
+
+let promotionMap=null,promotionMarkers=null;
+function renderMap(){
+ const mapEl=$("promotion-map");if(!mapEl)return;
+ const verified=items.filter(x=>x.locationConfidence==="verified"&&Number.isFinite(Number(x.lat))&&Number.isFinite(Number(x.lon))&&x.locationSource);
+ $("geo-count").textContent=verified.length+" ubicaciones verificadas";
+ if(!window.L){mapEl.innerHTML='<div class="empty">No se ha podido cargar el motor cartográfico. Comprueba la conexión e inténtalo de nuevo.</div>';return}
+ if(!promotionMap){promotionMap=L.map(mapEl).setView([40.445,-3.66],12);L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:"&copy; OpenStreetMap"}).addTo(promotionMap);promotionMarkers=L.featureGroup().addTo(promotionMap)}
+ promotionMarkers.clearLayers();
+ verified.forEach(x=>{const marker=L.marker([Number(x.lat),Number(x.lon)]).bindPopup('<b>'+esc(x.name)+'</b><br>'+esc(x.address||x.district||"Madrid")+'<br>'+esc(x.developer||"Promotora sin verificar")+'<br><a href="'+esc(x.sourceUrl)+'" target="_blank" rel="noopener">Ficha de promoción ↗</a><br><small>Coordenadas: '+Number(x.lat).toFixed(5)+', '+Number(x.lon).toFixed(5)+'</small>');promotionMarkers.addLayer(marker)});
+ if(verified.length){promotionMap.fitBounds(promotionMarkers.getBounds().pad(.18),{maxZoom:15})}else promotionMap.setView([40.445,-3.66],12);
+ setTimeout(()=>promotionMap.invalidateSize(),100);
+}
+
 function render(){
  const q=$("q").value.toLocaleLowerCase("es"),area=$("area").value,status=$("status").value,conf=$("confidence").value;
  const rows=items.filter(x=>(!q||[x.name,x.developer,x.commercializer,x.district,x.address,x.notes].join(" ").toLocaleLowerCase("es").includes(q))&&(!area||x.district===area||x.area===area)&&(!status||x.status===status)&&(!conf||x.statusConfidence===conf)).sort((a,b)=>(b.lastVerified||"").localeCompare(a.lastVerified||""));
  $("count").textContent=rows.length+" resultados";
  renderDuplicates();
+ renderMap();
  $("cards").innerHTML=rows.length?rows.map(x=>'<article class="card"><div class="card-top"><span class="badge '+(x.statusConfidence==="lead"?"lead":"")+'">'+esc(statusNames[x.status]||x.status)+'</span><span class="priority">'+(x.statusConfidence==="confirmed"?"● Fuente oficial":"◌ Por validar")+'</span></div><h3>'+esc(x.name)+'</h3><div class="developer">'+esc(x.developer||"Promotora por identificar")+(x.commercializer?" · "+esc(x.commercializer):"")+'</div><div class="meta">'+[x.district,x.area,x.units?x.units+" viviendas":null,x.idealistaStatus==="publicada"?"En Idealista":"Presencia en Idealista por comprobar"].filter(Boolean).map(v=>"<span>"+esc(v)+"</span>").join("")+'</div><div class="price">'+(x.priceFrom!=null?fmt(x.priceFrom)+" desde":"Consultar precio")+'</div><div class="card-foot"><small>Revisado: '+date(x.lastVerified)+'</small><a href="'+esc(x.sourceUrl)+'" target="_blank" rel="noopener">FUENTE ↗</a></div>'+historyMarkup(x)+'<button class="secondary update-card" data-update="'+esc(x.id)+'">Registrar revisión / actualizar</button></article>').join(""):'<div class="empty">No hay promociones con estos filtros.</div>';
  const n=items.length,leads=items.filter(x=>x.statusConfidence==="lead").length,active=items.filter(x=>x.status!=="agotada").length,external=items.filter(x=>x.idealistaStatus!=="publicada").length;
  $("stats").innerHTML=[["Promociones registradas",n],["En seguimiento",active],["Indicios por verificar",leads],["Presencia en Idealista por validar",external]].map(([a,b])=>'<div class="stat"><span>'+a+'</span><strong>'+b+'</strong></div>').join("");
@@ -85,7 +100,7 @@ $("cards").addEventListener("click",e=>{const b=e.target.closest("[data-update]"
 $("promotion-form").onsubmit=e=>{
  e.preventDefault();const d=Object.fromEntries(new FormData(e.target)),today=new Date().toISOString().slice(0,10);
  const current=editingId?items.find(x=>x.id===editingId):null;
- const next={...(current||{}),id:current?.id||"manual-"+Date.now(),name:d.name.trim(),developer:d.developer.trim(),commercializer:d.commercializer.trim(),district:d.district.trim(),area:d.area.trim(),address:d.address.trim(),status:d.status,priceFrom:d.priceFrom?Number(d.priceFrom):null,units:d.units?Number(d.units):null,sourceUrl:d.sourceUrl,sourceId:current?.sourceId||"manual",statusConfidence:d.statusConfidence||current?.statusConfidence||"lead",idealistaStatus:current?.idealistaStatus||"por comprobar",lastVerified:today,notes:d.notes};
+ const next={...(current||{}),id:current?.id||"manual-"+Date.now(),name:d.name.trim(),developer:d.developer.trim(),commercializer:d.commercializer.trim(),district:d.district.trim(),area:d.area.trim(),address:d.address.trim(),lat:d.lat!==""?Number(d.lat):null,lon:d.lon!==""?Number(d.lon):null,locationConfidence:d.locationConfidence||"",locationSource:d.locationSource.trim(),status:d.status,priceFrom:d.priceFrom?Number(d.priceFrom):null,units:d.units?Number(d.units):null,sourceUrl:d.sourceUrl,sourceId:current?.sourceId||"manual",statusConfidence:d.statusConfidence||current?.statusConfidence||"lead",idealistaStatus:current?.idealistaStatus||"por comprobar",lastVerified:today,notes:d.notes};
  const snapshot={recordedAt:new Date().toISOString(),status:next.status,priceFrom:next.priceFrom,units:next.units,sourceUrl:next.sourceUrl,confidence:next.statusConfidence,notes:"Revisión registrada manualmente"};
  next.history=[...(current?.history||[]),snapshot];
  if(current)items=items.map(x=>x.id===current.id?next:x);else items.unshift(next);
