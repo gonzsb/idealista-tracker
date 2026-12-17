@@ -68,7 +68,7 @@ $("duplicate-review")?.addEventListener("click",e=>{
 let promotionMap=null,promotionMarkers=null;
 function renderMap(){
  const mapEl=$("promotion-map");if(!mapEl)return;
- const verified=items.filter(x=>x.locationConfidence==="verified"&&Number.isFinite(Number(x.lat))&&Number.isFinite(Number(x.lon))&&x.locationSource);
+ const verified=items.filter(x=>x.locationConfidence==="verified"&&x.lat!==null&&x.lat!==undefined&&x.lat!==""&&x.lon!==null&&x.lon!==undefined&&x.lon!==""&&Number.isFinite(Number(x.lat))&&Number.isFinite(Number(x.lon))&&Math.abs(Number(x.lat))<=90&&Math.abs(Number(x.lon))<=180&&x.locationSource);
  $("geo-count").textContent=verified.length+" ubicaciones verificadas";
  if(!window.L){mapEl.innerHTML='<div class="empty">No se ha podido cargar el motor cartográfico. Comprueba la conexión e inténtalo de nuevo.</div>';return}
  if(!promotionMap){promotionMap=L.map(mapEl).setView([40.445,-3.66],12);L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:"&copy; OpenStreetMap"}).addTo(promotionMap);promotionMarkers=L.featureGroup().addTo(promotionMap)}
@@ -99,7 +99,7 @@ $("add").onclick=()=>openForm();$("cancel").onclick=()=>$("form").close();
 $("cards").addEventListener("click",e=>{const b=e.target.closest("[data-update]");if(!b)return;const x=items.find(v=>v.id===b.dataset.update);if(x)openForm(x,x.id)});
 $("promotion-form").onsubmit=e=>{
  e.preventDefault();const d=Object.fromEntries(new FormData(e.target)),today=new Date().toISOString().slice(0,10);
- const current=editingId?items.find(x=>x.id===editingId):null;
+ const current=editingId?items.find(x=>x.id===editingId):null;\n if(d.lat!==""&&(!Number.isFinite(Number(d.lat))||Math.abs(Number(d.lat))>90)){alert("La latitud debe estar entre -90 y 90.");return}\n if(d.lon!==""&&(!Number.isFinite(Number(d.lon))||Math.abs(Number(d.lon))>180)){alert("La longitud debe estar entre -180 y 180.");return}\n if(d.locationConfidence==="verified"&&(!d.lat||!d.lon||!d.locationSource)){alert("Para marcar una ubicación como verificada debes introducir latitud, longitud y fuente.");return}
  const next={...(current||{}),id:current?.id||"manual-"+Date.now(),name:d.name.trim(),developer:d.developer.trim(),commercializer:d.commercializer.trim(),district:d.district.trim(),area:d.area.trim(),address:d.address.trim(),lat:d.lat!==""?Number(d.lat):null,lon:d.lon!==""?Number(d.lon):null,locationConfidence:d.locationConfidence||"",locationSource:d.locationSource.trim(),status:d.status,priceFrom:d.priceFrom?Number(d.priceFrom):null,units:d.units?Number(d.units):null,sourceUrl:d.sourceUrl,sourceId:current?.sourceId||"manual",statusConfidence:d.statusConfidence||current?.statusConfidence||"lead",idealistaStatus:current?.idealistaStatus||"por comprobar",lastVerified:today,notes:d.notes};
  const snapshot={recordedAt:new Date().toISOString(),status:next.status,priceFrom:next.priceFrom,units:next.units,sourceUrl:next.sourceUrl,confidence:next.statusConfidence,notes:"Revisión registrada manualmente"};
  next.history=[...(current?.history||[]),snapshot];
