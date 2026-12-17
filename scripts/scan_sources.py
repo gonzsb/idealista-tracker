@@ -41,7 +41,7 @@ TARGET_AREAS = [
 def candidate_evidence(label, url, page_title, source):
     text = " ".join([label or "", url or "", page_title or ""])
     signals = [name for name, pattern in EARLY_SIGNALS.items() if pattern.search(text)]
-    areas = [area for area in TARGET_AREAS if re.search(r"\\b" + re.escape(area) + r"\\b", text, re.I)]
+    areas = [area for area in TARGET_AREAS if re.search(r"\b" + re.escape(area) + r"\b", text, re.I)]
     score = min(95, 15 + len(signals) * 12 + len(areas) * 20 + (10 if source.get("kind") == "developer" else 0))
     return {
         "relevanceScore": score, "signals": signals, "matchedAreas": areas,
