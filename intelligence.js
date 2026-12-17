@@ -90,6 +90,9 @@ if(current==="Oportunidades"){
  const assumptions={down:20,fees:1.5,ren:0,rate:3,years:25};
  const controls=add(comparison,"div",null,"intel-grid");
  const selected=new Set(candidates.slice(0,Math.min(4,candidates.length)).map(x=>x.key));
+ const excludedPromos=promotionInventory.filter(p=>p.status!=="agotada"&&!(p.priceFrom>0&&p.sizeFrom>0)).length;
+ add(comparison,"p",excludedPromos+" promociones no entran aún en esta comparación porque no tienen simultáneamente precio y superficie verificables. No se estima una superficie ni un €/m² por defecto.","caption");
+
  const output=add(comparison,"div");
  const renderComparison=()=>{
   output.replaceChildren();
