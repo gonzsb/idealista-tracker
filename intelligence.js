@@ -100,7 +100,7 @@ if(current==="Oportunidades"){
    const v=purchaseScenario(x.row,{...x.extra,scenario});
    return {...x,v,costM2:v.total&&x.size?v.total/x.size:null};
   }).sort((a,b)=>(a.v.total??Infinity)-(b.v.total??Infinity));
-  table(["Activo","Precio base","Impuestos","Reforma","Coste total","Efectivo inicial","Cuota/mes","Coste total/m²"],results.map(x=>[x.name+(x.from?" · desde":""),money(x.price),money(x.v.taxes),money(x.v.renovation),money(x.v.total),money(x.v.cash),money(x.v.monthly),money(x.costM2)]));
+  const wrap=add(output,"div",null,"scroll"),t=add(wrap,"table"),head=add(t,"tr");["Activo","Precio base","Impuestos","Reforma","Coste total","Efectivo inicial","Cuota/mes","Coste total/m²"].forEach(h=>add(head,"th",h));results.forEach(x=>{const tr=add(t,"tr");[x.name+(x.from?" · desde":""),money(x.price),money(x.v.taxes),money(x.v.renovation),money(x.v.total),money(x.v.cash),money(x.v.monthly),money(x.costM2)].forEach(v=>add(tr,"td",v))});
   add(output,"p","Las promociones se calculan sobre precio y superficie mínimos publicados: el resultado es un escenario orientativo desde, no el coste de una unidad concreta. La cuota excluye comunidad, IBI, seguros y suministros. AJD/ITP, gastos y financiación deben confirmarse para cada operación.","caption");
  };
  for(const [key,label,min,max] of [["down","Entrada (%)",0,100],["fees","Otros gastos (%)",0,15],["ren","Reforma (€/m²)",0,5000],["rate","TIN anual (%)",0,20],["years","Plazo hipotecario (años)",1,40]]){
