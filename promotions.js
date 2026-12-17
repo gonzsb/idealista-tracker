@@ -78,11 +78,29 @@ function renderMap(){
  setTimeout(()=>promotionMap.invalidateSize(),100);
 }
 
+function renderMarketInsights(){
+ const el=$("market-insights");if(!el)return;
+ const observations=items.map(x=>{
+  const h=(x.history||[]).filter(v=>v.priceFrom!=null&&Number.isFinite(Number(v.priceFrom))).slice().sort((a,b)=>(a.recordedAt||"").localeCompare(b.recordedAt||""));
+  if(h.length<2)return null;
+  const first=h[h.length-2],last=h[h.length-1],delta=Number(last.priceFrom)-Number(first.priceFrom);
+  return {x,first,last,delta,pct:first.priceFrom?delta/Number(first.priceFrom):null};
+ }).filter(Boolean);
+ const drops=observations.filter(o=>o.delta<0),rises=observations.filter(o=>o.delta>0);
+ const recent=items.filter(x=>x.lastVerified&&Date.now()-Date.parse(x.lastVerified)<30*86400000).length;
+ const medianPct=(()=>{const a=observations.map(o=>o.pct).filter(Number.isFinite).sort((a,b)=>a-b);return a.length?(a.length%2?a[(a.length-1)/2]:(a[a.length/2-1]+a[a.length/2])/2):null})();
+ const pct=v=>v==null?"—":(v>0?"+":"")+new Intl.NumberFormat("es-ES",{style:"percent",maximumFractionDigits:1}).format(v);
+ const metric=(label,value)=>'<div class="market-metric"><small>'+label+'</small><strong>'+value+'</strong></div>';
+ const ranked=[...observations].sort((a,b)=>a.pct-b.pct).slice(0,6);
+ el.innerHTML='<div class="market-metrics">'+metric("Promociones con ≥2 precios",observations.length)+metric("Bajadas observadas",drops.length)+metric("Subidas observadas",rises.length)+metric("Mediana del cambio",pct(medianPct))+metric("Revisadas últimos 30 días",recent)+'</div>'+
+ (ranked.length?'<div class="market-table"><div class="market-row market-head"><span>Promoción</span><span>Precio anterior</span><span>Último precio</span><span>Variación</span></div>'+ranked.map(o=>'<div class="market-row"><span><b>'+esc(o.x.name)+'</b><small>'+esc(o.x.district||"Zona sin confirmar")+'</small></span><span>'+fmt(Number(o.first.priceFrom))+'</span><span>'+fmt(Number(o.last.priceFrom))+'</span><strong class="'+(o.delta<0?"down":o.delta>0?"up":"")+'">'+(o.delta>0?"+":"")+fmt(o.delta)+' · '+pct(o.pct)+'</strong></div>').join("")+'</div>':'<p class="muted">Aún no hay dos observaciones de precio fechadas para una misma promoción. Registra revisiones sucesivas para activar el análisis.</p>');
+}
 function render(){
  const q=$("q").value.toLocaleLowerCase("es"),area=$("area").value,status=$("status").value,conf=$("confidence").value;
  const rows=items.filter(x=>(!q||[x.name,x.developer,x.commercializer,x.district,x.address,x.notes].join(" ").toLocaleLowerCase("es").includes(q))&&(!area||x.district===area||x.area===area)&&(!status||x.status===status)&&(!conf||x.statusConfidence===conf)).sort((a,b)=>(b.lastVerified||"").localeCompare(a.lastVerified||""));
  $("count").textContent=rows.length+" resultados";
  renderDuplicates();
+ renderMarketInsights();
  renderMap();
  $("cards").innerHTML=rows.length?rows.map(x=>'<article class="card"><div class="card-top"><span class="badge '+(x.statusConfidence==="lead"?"lead":"")+'">'+esc(statusNames[x.status]||x.status)+'</span><span class="priority">'+(x.statusConfidence==="confirmed"?"● Fuente oficial":"◌ Por validar")+'</span></div><h3>'+esc(x.name)+'</h3><div class="developer">'+esc(x.developer||"Promotora por identificar")+(x.commercializer?" · "+esc(x.commercializer):"")+'</div><div class="meta">'+[x.district,x.area,x.units?x.units+" viviendas":null,x.idealistaStatus==="publicada"?"En Idealista":"Presencia en Idealista por comprobar"].filter(Boolean).map(v=>"<span>"+esc(v)+"</span>").join("")+'</div><div class="price">'+(x.priceFrom!=null?fmt(x.priceFrom)+" desde":"Consultar precio")+'</div><div class="card-foot"><small>Revisado: '+date(x.lastVerified)+'</small><a href="'+esc(x.sourceUrl)+'" target="_blank" rel="noopener">FUENTE ↗</a></div>'+historyMarkup(x)+'<button class="secondary update-card" data-update="'+esc(x.id)+'">Registrar revisión / actualizar</button></article>').join(""):'<div class="empty">No hay promociones con estos filtros.</div>';
  const n=items.length,leads=items.filter(x=>x.statusConfidence==="lead").length,active=items.filter(x=>x.status!=="agotada").length,external=items.filter(x=>x.idealistaStatus!=="publicada").length;
