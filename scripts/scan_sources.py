@@ -21,9 +21,34 @@ OUT = ROOT / "data" / "scan-results.json"
 MAX_BYTES = 2_500_000
 KEYWORDS = re.compile(
     r"obra nueva|promoci[oó]n|comercializaci[oó]n|pre.?comercializaci[oó]n|"
-    r"pr[oó]ximo lanzamiento|[uú]ltimas viviendas|residencial|viviendas",
+    r"pr[oó]ximo lanzamiento|[uú]ltimas viviendas|residencial|viviendas|"
+    r"cooperativa|licencia|urban[ií]stic|edificaci[oó]n|desarrollo",
     re.I,
 )
+EARLY_SIGNALS = {
+    "early_launch": re.compile(r"pr[oó]ximo lanzamiento|lista de espera|lista de interesados|pre.?comercializaci[oó]n|reserva", re.I),
+    "planning_or_permit": re.compile(r"licencia|urban[ií]stic|planeamiento|edificaci[oó]n|desarrollo", re.I),
+    "new_build": re.compile(r"obra nueva|promoci[oó]n|residencial|viviendas", re.I),
+    "commercial_status": re.compile(r"comercializaci[oó]n|[uú]ltimas viviendas|disponibilidad", re.I),
+}
+TARGET_AREAS = [
+    "Nueva España", "Hispanoamérica", "Ciudad Lineal", "Arturo Soria",
+    "Ciudad Jardín", "Chamartín", "Concepción", "San Pascual",
+    "San Juan Bautista", "Prosperidad", "El Viso", "Colina", "Quintana",
+]
+
+
+def candidate_evidence(label, url, page_title, source):
+    text = " ".join([label or "", url or "", page_title or ""])
+    signals = [name for name, pattern in EARLY_SIGNALS.items() if pattern.search(text)]
+    areas = [area for area in TARGET_AREAS if re.search(r"\\b" + re.escape(area) + r"\\b", text, re.I)]
+    score = min(95, 15 + len(signals) * 12 + len(areas) * 20 + (10 if source.get("kind") == "developer" else 0))
+    return {
+        "relevanceScore": score, "signals": signals, "matchedAreas": areas,
+        "confidence": "lead", "reviewRequired": True,
+    }
+
+
 TITLE_RE = re.compile(r"<title[^>]*>(.*?)</title>", re.I | re.S)
 META_RE = re.compile(
     r'<meta[^>]+(?:property|name)=["\'](?:og:title|twitter:title|description|og:description)["\'][^>]+content=["\'](.*?)["\']',
@@ -163,7 +188,7 @@ def scan(source):
                 continue
             seen.add(full)
             if KEYWORDS.search(label) or KEYWORDS.search(full):
-                candidates.append({"title": label[:180] or full, "url": full, "evidenceType": "link"})
+                candidates.append({"title": label[:180] or full, "url": full, "evidenceType": "link", **candidate_evidence(label, full, page_title, source)})
         for item in structured:
             name = item.get("name") or item.get("type") or "Elemento JSON-LD"
             link = urljoin(final_url, item.get("url") or final_url)
@@ -171,7 +196,7 @@ def scan(source):
                 key = (name, link)
                 if key not in seen:
                     seen.add(key)
-                    candidates.append({"title": name[:180], "url": link, "evidenceType": "json-ld"})
+                    candidates.append({"title": name[:180], "url": link, "evidenceType": "json-ld", **candidate_evidence(name + " " + item.get("description", ""), link, page_title, source)})
 
         text = " ".join(parser.text)
         matches, excerpts_seen = [], set()
