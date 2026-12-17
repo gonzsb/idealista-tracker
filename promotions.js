@@ -26,7 +26,7 @@ function duplicateMarkup(x){
  return '<div class="duplicate-alert">Posible duplicado de <b>'+esc(other?.name||x.possibleDuplicateOf)+'</b>. Revisar la identidad antes de contabilizar ambas promociones.</div>';
 }
 
-function norm(v){return String(v||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/\b(calle|c\\.|avenida|avda|paseo|pza|plaza)\b/g," ").replace(/[^a-z0-9]+/g," ").trim().replace(/\s+/g," ")}
+function norm(v){return String(v||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/\b(calle|c\.|avenida|avda|paseo|pza|plaza)\b/g," ").replace(/[^a-z0-9]+/g," ").trim().replace(/\s+/g," ")}
 function duplicateScore(a,b){
  const an=norm(a.name),bn=norm(b.name),aa=norm(a.address),ba=norm(b.address),ad=norm(a.developer),bd=norm(b.developer);
  let score=0,reasons=[];
