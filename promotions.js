@@ -78,6 +78,18 @@ function renderMap(){
  setTimeout(()=>promotionMap.invalidateSize(),100);
 }
 
+function renderUnifiedInventory(){
+ const root=$("unified-inventory");if(!root)return;
+ const money=n=>n==null?"—":fmt(n), number=v=>v!==null&&v!==""&&Number.isFinite(Number(v))&&Number(v)>0?Number(v):null;
+ let saved=[];try{const raw=JSON.parse(localStorage.getItem("idealista-tracker/favoritos/v1")||"null");if(raw?.format==="idealista-tracker-copia-v1"&&Array.isArray(raw.items))saved=raw.items.filter(x=>x.active===true)}catch{}
+ const homes=saved.map(x=>({kind:"Vivienda",name:x.title,zone:"—",status:x.type==="obra-nueva"?"Obra nueva":"Segunda mano",price:number(x.price),size:number(x.size),from:x.from===true,history:Array.isArray(x.history)?x.history.length:0,source:"Idealista · favoritos",url:"https://www.idealista.com/"+x.type+"/"+x.id+"/",id:x.id}));
+ const promos=items.filter(x=>x.status!=="agotada").map(x=>({kind:"Promoción",name:x.name,zone:x.district||x.area||"—",status:statusNames[x.status]||x.status,price:number(x.priceFrom),size:number(x.sizeFrom),from:true,history:Array.isArray(x.history)?x.history.length:0,source:x.statusConfidence==="confirmed"?"Fuente oficial · confirmar stock":"Indicio · validar",url:x.sourceUrl,id:x.id}));
+ const rows=[...homes,...promos].map(x=>({...x,unit:x.price&&x.size&&!x.from?x.price/x.size:null,completeness:[x.price!=null,x.size!=null,x.zone!=="—",x.status!=="—",x.history>0,Boolean(x.url)].filter(Boolean).length/6*100}));
+ const sorted=rows.slice().sort((a,b)=>b.completeness-a.completeness);
+ const unitFmt=n=>n==null?"—":new Intl.NumberFormat("es-ES",{style:"currency",currency:"EUR",maximumFractionDigits:0}).format(n)+"/m²";
+ const line=x=>'<tr><td><b>'+esc(x.name)+'</b><small>'+esc(x.kind)+' · '+esc(x.zone)+'</small></td><td>'+esc(x.status)+'</td><td>'+money(x.price)+(x.from&&x.price!=null?' <small>desde</small>':'')+'</td><td>'+(x.size?x.size+' m²':'—')+'</td><td>'+unitFmt(x.unit)+'</td><td><span class="data-quality"><i style="width:'+x.completeness+'%"></i></span><small>'+Math.round(x.completeness)+'% datos</small></td><td><a href="'+esc(x.url)+'" target="_blank" rel="noopener noreferrer">Abrir ↗</a></td></tr>';
+ root.innerHTML='<div class="unified-summary"><div><small>Viviendas favoritas activas</small><strong>'+homes.length+'</strong></div><div><small>Promociones no agotadas</small><strong>'+promos.length+'</strong></div><div><small>Registros con precio + superficie</small><strong>'+rows.filter(x=>x.price&&x.size).length+'</strong></div><div><small>Con histórico</small><strong>'+rows.filter(x=>x.history>0).length+'</strong></div></div>'+(rows.length?'<div class="unified-table-wrap"><table class="unified-table"><thead><tr><th>Activo</th><th>Estado</th><th>Precio</th><th>Superficie</th><th>€/m² comparable</th><th>Completitud</th><th>Fuente</th></tr></thead><tbody>'+sorted.map(line).join("")+'</tbody></table></div>':'<p class="muted">Aún no hay registros locales disponibles. Actualiza favoritos desde el Tracker o añade promociones al Radar.</p>');
+}
 function renderMarketInsights(){
  const el=$("market-insights");if(!el)return;
  const observations=items.map(x=>{
@@ -101,6 +113,7 @@ function render(){
  $("count").textContent=rows.length+" resultados";
  renderDuplicates();
  renderMarketInsights();
+ renderUnifiedInventory();
  renderMap();
  $("cards").innerHTML=rows.length?rows.map(x=>'<article class="card"><div class="card-top"><span class="badge '+(x.statusConfidence==="lead"?"lead":"")+'">'+esc(statusNames[x.status]||x.status)+'</span><span class="priority">'+(x.statusConfidence==="confirmed"?"● Fuente oficial":"◌ Por validar")+'</span></div><h3>'+esc(x.name)+'</h3><div class="developer">'+esc(x.developer||"Promotora por identificar")+(x.commercializer?" · "+esc(x.commercializer):"")+'</div><div class="meta">'+[x.district,x.area,x.units?x.units+" viviendas":null,x.idealistaStatus==="publicada"?"En Idealista":"Presencia en Idealista por comprobar"].filter(Boolean).map(v=>"<span>"+esc(v)+"</span>").join("")+'</div><div class="price">'+(x.priceFrom!=null?fmt(x.priceFrom)+" desde":"Consultar precio")+'</div><div class="card-foot"><small>Revisado: '+date(x.lastVerified)+'</small><a href="'+esc(x.sourceUrl)+'" target="_blank" rel="noopener">FUENTE ↗</a></div>'+historyMarkup(x)+'<button class="secondary update-card" data-update="'+esc(x.id)+'">Registrar revisión / actualizar</button></article>').join(""):'<div class="empty">No hay promociones con estos filtros.</div>';
  const n=items.length,leads=items.filter(x=>x.statusConfidence==="lead").length,active=items.filter(x=>x.status!=="agotada").length,external=items.filter(x=>x.idealistaStatus!=="publicada").length;
@@ -127,7 +140,7 @@ $("promotion-form").onsubmit=e=>{
  if(d.lat!==""&&(!Number.isFinite(Number(d.lat))||Math.abs(Number(d.lat))>90)){alert("La latitud debe estar entre -90 y 90.");return}
  if(d.lon!==""&&(!Number.isFinite(Number(d.lon))||Math.abs(Number(d.lon))>180)){alert("La longitud debe estar entre -180 y 180.");return}
  if(d.locationConfidence==="verified"&&(!d.lat||!d.lon||!d.locationSource)){alert("Para marcar una ubicación como verificada debes introducir latitud, longitud y fuente.");return}
- const next={...(current||{}),id:current?.id||"manual-"+Date.now(),name:d.name.trim(),developer:d.developer.trim(),commercializer:d.commercializer.trim(),district:d.district.trim(),area:d.area.trim(),address:d.address.trim(),lat:d.lat!==""?Number(d.lat):null,lon:d.lon!==""?Number(d.lon):null,locationConfidence:d.locationConfidence||"",locationSource:d.locationSource.trim(),status:d.status,priceFrom:d.priceFrom?Number(d.priceFrom):null,units:d.units?Number(d.units):null,sourceUrl:d.sourceUrl,sourceId:current?.sourceId||"manual",statusConfidence:d.statusConfidence||current?.statusConfidence||"lead",idealistaStatus:current?.idealistaStatus||"por comprobar",lastVerified:today,notes:d.notes};
+ const next={...(current||{}),id:current?.id||"manual-"+Date.now(),name:d.name.trim(),developer:d.developer.trim(),commercializer:d.commercializer.trim(),district:d.district.trim(),area:d.area.trim(),address:d.address.trim(),lat:d.lat!==""?Number(d.lat):null,lon:d.lon!==""?Number(d.lon):null,locationConfidence:d.locationConfidence||"",locationSource:d.locationSource.trim(),status:d.status,priceFrom:d.priceFrom?Number(d.priceFrom):null,sizeFrom:d.sizeFrom?Number(d.sizeFrom):null,units:d.units?Number(d.units):null,sourceUrl:d.sourceUrl,sourceId:current?.sourceId||"manual",statusConfidence:d.statusConfidence||current?.statusConfidence||"lead",idealistaStatus:current?.idealistaStatus||"por comprobar",lastVerified:today,notes:d.notes};
  const snapshot={recordedAt:new Date().toISOString(),status:next.status,priceFrom:next.priceFrom,units:next.units,sourceUrl:next.sourceUrl,confidence:next.statusConfidence,notes:"Revisión registrada manualmente"};
  next.history=[...(current?.history||[]),snapshot];
  if(current)items=items.map(x=>x.id===current.id?next:x);else items.unshift(next);
