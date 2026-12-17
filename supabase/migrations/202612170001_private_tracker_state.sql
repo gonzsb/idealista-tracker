@@ -58,6 +58,11 @@ begin
   if p_payload is null or jsonb_typeof(p_payload) <> 'object' then
     raise exception 'invalid_payload' using errcode = '22023';
   end if;
+  -- Serialize first-time saves too, when no state row exists yet.
+  perform 1 from auth.users u where u.id = v_user_id for update;
+  if not found then
+    raise exception 'user_not_found' using errcode = '28000';
+  end if;
   if octet_length(p_payload::text) > 2000000 then
     raise exception 'payload_too_large' using errcode = '22023';
   end if;
