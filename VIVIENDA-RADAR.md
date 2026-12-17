@@ -37,3 +37,9 @@ Use “Capturar esta web” to enter a source URL and promotion name manually. A
 
 ## Target neighbourhoods
 Nueva España, Hispanoamérica, Ciudad Lineal, Arturo Soria, Ciudad Jardín, Chamartín, Concepción, San Pascual, San Juan Bautista, Prosperidad, El Viso, Colina and Quintana.
+
+## Lead relevance and early-stage signals
+Each scheduled scan enriches candidate links with a transparent heuristic relevance score (0–95), matched target-area names, and signal labels: `early_launch`, `planning_or_permit`, `new_build`, `commercial_status`. These scores prioritize human review only; they are not probabilities, confirmation, or evidence that units are available. Every candidate remains `confidence: lead` and `reviewRequired: true`. The dashboard orders candidate links by this score and exposes the underlying signals. The heuristic only inspects the visible anchor label, candidate URL and source page title; it does not claim to understand hidden JavaScript content or infer an exact address from a district name.
+
+## Observed market signals
+The Radar's market panel compares the two latest manually registered price observations per promotion, counts observed reductions/increases and calculates the median percentage movement where a valid comparison exists. It deliberately shows no trend when there are fewer than two dated price observations. This is asking-price history, not transaction-price evidence or a valuation.
