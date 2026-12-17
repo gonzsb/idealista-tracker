@@ -8,6 +8,7 @@ https://gonzsb.github.io/idealista-tracker/promotions.html
 - `data/promotions.json`: central seed register. Unverified aggregator records remain `statusConfidence: lead`.
 - `data/scan-results.json`: generated scan evidence, including HTTP status, page title, metadata, content fingerprint, keyword excerpts, candidate links and JSON-LD entities.
 - Browser-created records are stored in localStorage under `vivienda-radar/promotions/v1`.
+- Optional `lat`, `lon`, `locationConfidence` and `locationSource` fields support verified map placement. Only records marked `verified` with both coordinates and a source URL are mapped.
 
 The browser merges seed records with local records by stable `id`, so new centrally published records appear without deleting locally captured entries. Local records and history remain browser-local; export JSON regularly to back them up or move them to another browser.
 
@@ -15,6 +16,9 @@ The browser merges seed records with local records by stable `id`, so new centra
 Each promotion card has a “Registrar revisión / actualizar” action. It lets the user update the known price, number of units, status, source and verification confidence. Each saved review appends a dated snapshot to that promotion's `history` array instead of overwriting previous observations. The card exposes the review timeline and the price difference between the two latest recorded snapshots when both prices are known.
 
 Snapshots are created only when a person explicitly records a review. The initial seed values are not backfilled as dated historical observations because their exact observation timestamps are not known. This avoids inventing price or stock history.
+
+## Geolocation and map
+The promotions map uses Leaflet and OpenStreetMap tiles. A marker is rendered only when a record contains latitude, longitude, `locationConfidence: verified` and a traceable `locationSource`. Approximate neighbourhood-level points are intentionally excluded. Coordinates can be added or corrected through the promotion review form; validate them against an official project address or reliable cartographic source before marking them verified.
 
 ## Source scanning
 The daily workflow at `.github/workflows/radar-scan.yml` runs `scripts/scan_sources.py`. It fetches only catalogue entries marked `scheduled-scan`, with a small bounded worker pool. It records HTTP status, final URL, page title, metadata, content hash, matching links, JSON-LD evidence and keyword excerpts. The scan is discovery evidence only: it does not infer inventory, prices or availability.
