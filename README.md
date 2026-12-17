@@ -11,3 +11,7 @@ En **Actualizar favoritos** encontrarás cómo traer tu selección de Idealista.
 ## Referencia
 
 Las vistas de seguimiento, los filtros y la exportación CSV se inspiran en [idealista-tracker-ai, de sergi039](https://github.com/sergi039/idealista-tracker-ai).
+
+## Sincronización privada entre dispositivos
+
+La arquitectura de sincronización autenticada está documentada en [SUPABASE-SYNC.md](SUPABASE-SYNC.md). El esquema SQL inicial está en `supabase/migrations/`. La sincronización todavía no está activada: el dashboard continúa utilizando almacenamiento local hasta provisionar y configurar el backend privado.
