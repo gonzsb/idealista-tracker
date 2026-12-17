@@ -7,3 +7,18 @@
 .geo-panel{margin-top:24px}#promotion-map{height:430px;border-radius:10px;border:1px solid var(--line);z-index:1}.leaflet-popup-content{font:12px/1.5 Inter,system-ui,sans-serif}.geo-panel .muted{margin:10px 0 0}@media(max-width:600px){#promotion-map{height:340px}}
 
 .market-metrics{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:12px 0 18px}.market-metric{background:#f2f6f2;border:1px solid var(--line);border-radius:9px;padding:12px}.market-metric small{display:block;color:var(--muted);font-size:10px}.market-metric strong{display:block;font-size:21px;letter-spacing:-.04em;margin-top:3px}.market-table{border:1px solid var(--line);border-radius:9px;overflow:hidden}.market-row{display:grid;grid-template-columns:2fr 1fr 1fr 1.2fr;gap:12px;align-items:center;padding:11px 13px;border-bottom:1px solid var(--line);font-size:11px}.market-row:last-child{border-bottom:0}.market-row small{display:block;color:var(--muted);font-size:10px}.market-head{background:#f5f7f4;color:var(--muted);font-size:10px;font-weight:800}.market-row .down{color:#23734c}.market-row .up{color:#a45b28}@media(max-width:700px){.market-metrics{grid-template-columns:repeat(2,1fr)}.market-row{grid-template-columns:1.5fr 1fr 1fr;gap:7px}.market-row>*:nth-child(2){display:none}.market-head>*:nth-child(2){display:none}}
+
+/* Unified buy-side inventory */
+.unified-summary{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0}
+.unified-summary>div{background:#f4f7f6;border:1px solid #e1e9e6;border-radius:12px;padding:14px}
+.unified-summary small,.unified-table td small{display:block;color:#71817d;font-size:11px;margin-top:4px}
+.unified-summary strong{display:block;font-size:24px;color:#173f3b;margin-top:5px}
+.unified-table-wrap{overflow:auto;border:1px solid #e5ebe8;border-radius:12px}
+.unified-table{width:100%;border-collapse:collapse;min-width:780px;font-size:13px}
+.unified-table th,.unified-table td{padding:12px 13px;text-align:left;border-bottom:1px solid #edf1ef;vertical-align:middle}
+.unified-table th{background:#f6f8f7;color:#62736e;font-size:10px;text-transform:uppercase;letter-spacing:.06em}
+.unified-table td:first-child{min-width:190px}
+.unified-table td a{color:#17665b;font-weight:700;text-decoration:none}
+.data-quality{display:block;width:75px;height:5px;background:#e6ece9;border-radius:5px;overflow:hidden}
+.data-quality i{display:block;height:100%;background:#4b9b81}
+@media(max-width:700px){.unified-summary{grid-template-columns:repeat(2,minmax(0,1fr))}}
