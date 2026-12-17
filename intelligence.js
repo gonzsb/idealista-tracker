@@ -80,6 +80,41 @@ if(current==="Oportunidades"){
  add(body,"h3","Obra nueva · prioridad de validación");
  table(["Promoción","Zona","Estado","Precio desde","Prioridad","Confianza / antigüedad","Siguiente paso"],promos.slice(0,15).map(({p,age,priority,official,action})=>[external(p.name,p.sourceUrl||"#"),p.district||p.area||"—",({proximo:"Próximo lanzamiento",precomercializacion:"Precomercialización",comercializacion:"Comercialización",construccion:"En construcción",ultimas:"Últimas viviendas"}[p.status]||p.status||"Sin confirmar"),p.priceFrom?fmt(p.priceFrom):"Consultar",priority+"/100",(official?"Oficial":"Indicio")+" · "+(age==null?"fecha n/d":Math.floor(age)+" días"),action]));
  add(body,"p","Regla de prioridad de promociones: zona objetivo (25), confirmación oficial (20), revisión reciente (15), precio y superficie (10 cada uno), fase comercial (10), fuente y dirección (5 cada uno). Se penalizan fichas incompletas y revisiones antiguas. Los puntos sirven para ordenar trabajo de verificación, no para afirmar que una promoción sea mejor inversión.","caption");
+ const comparison=add(body,"section",null,"surface");
+ add(comparison,"h3","Comparador de coste de adquisición");
+ add(comparison,"p","Selecciona viviendas y promociones con precio y superficie disponibles. Se aplican hipótesis homogéneas de financiación y gastos para comparar el desembolso; no se estima el valor de mercado.","caption");
+ const candidates=[
+  ...active().filter(r=>r.price>0&&r.size>0).map(r=>({key:"fav:"+Tracker.key(r),name:r.title,kind:r.type==="obra-nueva"?"Obra nueva favorita":"Segunda mano",price:r.price,size:r.size,from:r.from===true,newer:r.type==="obra-nueva"||data(r).newBuild===true,row:r,extra:data(r)})),
+  ...promotionInventory.filter(p=>p.status!=="agotada"&&p.priceFrom>0&&p.sizeFrom>0).map(p=>({key:"promo:"+p.id,name:p.name,kind:"Promoción · precio desde",price:p.priceFrom,size:p.sizeFrom,from:true,newer:true,row:{id:p.id,type:"obra-nueva",title:p.name,price:p.priceFrom,size:p.sizeFrom},extra:{newBuild:true}}))
+ ];
+ const assumptions={down:20,fees:1.5,ren:0,rate:3,years:25};
+ const controls=add(comparison,"div",null,"intel-grid");
+ const selected=new Set(candidates.slice(0,Math.min(4,candidates.length)).map(x=>x.key));
+ const output=add(comparison,"div");
+ const renderComparison=()=>{
+  output.replaceChildren();
+  const chosenItems=candidates.filter(x=>selected.has(x.key));
+  if(!chosenItems.length){add(output,"p","Selecciona al menos una opción para comparar.","sub");return}
+  const results=chosenItems.map(x=>{
+   const scenario={down:assumptions.down,fees:assumptions.fees,ren:assumptions.ren,rate:assumptions.rate,years:assumptions.years,newer:x.newer,size:x.size,purchase:x.price};
+   const v=purchaseScenario(x.row,{...x.extra,scenario});
+   return {...x,v,costM2:v.total&&x.size?v.total/x.size:null};
+  }).sort((a,b)=>(a.v.total??Infinity)-(b.v.total??Infinity));
+  table(["Activo","Precio base","Impuestos","Reforma","Coste total","Efectivo inicial","Cuota/mes","Coste total/m²"],results.map(x=>[x.name+(x.from?" · desde":""),money(x.price),money(x.v.taxes),money(x.v.renovation),money(x.v.total),money(x.v.cash),money(x.v.monthly),money(x.costM2)]));
+  add(output,"p","Las promociones se calculan sobre precio y superficie mínimos publicados: el resultado es un escenario orientativo desde, no el coste de una unidad concreta. La cuota excluye comunidad, IBI, seguros y suministros. AJD/ITP, gastos y financiación deben confirmarse para cada operación.","caption");
+ };
+ for(const [key,label,min,max] of [["down","Entrada (%)",0,100],["fees","Otros gastos (%)",0,15],["ren","Reforma (€/m²)",0,5000],["rate","TIN anual (%)",0,20],["years","Plazo hipotecario (años)",1,40]]){
+  field(controls,label,assumptions[key],v=>{if(v!=null&&v>=min&&v<=max){assumptions[key]=v;renderComparison()}}, "number");
+ }
+ const picker=add(comparison,"div",null,"intel-grid");
+ for(const x of candidates){
+  const label=add(picker,"label",x.name+" · "+x.kind);
+  const input=document.createElement("input");input.type="checkbox";input.checked=selected.has(x.key);
+  input.onchange=()=>{if(input.checked){if(selected.size>=8){input.checked=false;return}selected.add(x.key)}else selected.delete(x.key);renderComparison()};
+  label.prepend(input);
+ }
+ renderComparison();
+
 }
 if(current==="Ranking"){add(body,"p","Puntuación conservadora: los criterios desconocidos no aportan puntos. Cobertura separada. No equivale a tasación.","sub");table(["Vivienda","Precio","€/m²","Distancia","Conservador","Observado","Intervalo posible","Cobertura"],active().filter(r=>r.type==='inmueble'&&!r.from).map(r=>({r,s:score(r)})).sort((a,b)=>(b.s.score??-1)-(a.s.score??-1)).map(({r,s})=>[button(r.title,()=>{chosen=Tracker.key(r);current="Analista";draw()},"quiet"),price(r),fmt(unit(r)),s.km==null?"—":s.km.toFixed(2)+" km",s.score==null?"—":s.score.toFixed(1),s.coverage?(s.score*100/s.coverage).toFixed(1):"—",[(s.score||0).toFixed(0),((s.score||0)+100-s.coverage).toFixed(0)].join("–"),s.coverage.toFixed(0)+"%"]));}
 if(current==="Scoring"){const models={"Equilibrado":[25,15,15,15,10,10,10],"Calidad de vida":[15,20,15,20,10,15,5],"Valor económico":[40,5,10,5,15,5,20],"Máxima proximidad":[15,40,10,15,10,5,5],"Obra nueva":[20,15,10,15,15,20,5],"Reforma y creación de valor":[30,10,15,10,15,5,15]};
