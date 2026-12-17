@@ -25,10 +25,50 @@ function duplicateMarkup(x){
  const other=items.find(v=>v.id===x.possibleDuplicateOf);
  return '<div class="duplicate-alert">Posible duplicado de <b>'+esc(other?.name||x.possibleDuplicateOf)+'</b>. Revisar la identidad antes de contabilizar ambas promociones.</div>';
 }
+
+function norm(v){return String(v||"").normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLowerCase().replace(/\\b(calle|c\\.|avenida|avda|paseo|pza|plaza)\\b/g," ").replace(/[^a-z0-9]+/g," ").trim().replace(/\\s+/g," ")}
+function duplicateScore(a,b){
+ const an=norm(a.name),bn=norm(b.name),aa=norm(a.address),ba=norm(b.address),ad=norm(a.developer),bd=norm(b.developer);
+ let score=0,reasons=[];
+ const aNum=(aa.match(/\\b\\d+[a-z]?\\b/)||[])[0],bNum=(ba.match(/\\b\\d+[a-z]?\\b/)||[])[0];
+ if(aa&&ba&&aa===ba){score+=35;reasons.push("misma dirección declarada")}
+ else if(aNum&&bNum&&aNum===bNum&&aa.split(" ").some(t=>t.length>3&&ba.includes(t))){score+=28;reasons.push("número y vía coincidentes")}
+ const at=an.split(" ").filter(t=>t.length>2),bt=bn.split(" ").filter(t=>t.length>2);
+ const overlap=at.length&&bt.length?at.filter(t=>bt.includes(t)).length/Math.max(at.length,bt.length):0;
+ if(overlap>=.8){score+=40;reasons.push("nombres muy similares")}
+ else if(overlap>=.5){score+=25;reasons.push("coincidencia parcial del nombre")}
+ if(ad&&bd&&ad!=="no verificado"&&ad===bd){score+=20;reasons.push("misma promotora")}
+ if(a.district&&b.district&&norm(a.district)===norm(b.district)){score+=10;reasons.push("misma zona")}
+ return {score:Math.min(score,100),reasons};
+}
+function duplicateCandidates(){
+ const out=[];
+ for(let i=0;i<items.length;i++)for(let k=i+1;k<items.length;k++){
+  const a=items[i],b=items[k],rel=duplicateScore(a,b);
+  if(rel.score>=65||a.possibleDuplicateOf===b.id||b.possibleDuplicateOf===a.id)out.push({a,b,...rel,marked:a.possibleDuplicateOf===b.id||b.possibleDuplicateOf===a.id});
+ }
+ return out.sort((a,b)=>b.score-a.score);
+}
+function renderDuplicates(){
+ const el=$("duplicate-review");if(!el)return;
+ const pairs=duplicateCandidates();
+ el.innerHTML=pairs.length?pairs.map(p=>'<article class="dupe-row"><div class="dupe-score">'+p.score+'<small>/100</small></div><div class="dupe-info"><b>'+esc(p.a.name)+' ↔ '+esc(p.b.name)+'</b><small>'+esc([p.a.address||p.a.district,p.b.address||p.b.district].filter(Boolean).join(" · "))+'</small><small>'+esc(p.reasons.join(" · ")||"Relación ya señalada manualmente")+'</small><em>'+(p.marked?"Relación marcada · pendiente de decisión final":"Candidato automático · no fusionado")+'</em></div><div class="dupe-actions">'+(p.marked?'<button class="secondary" data-clear-dupe="'+esc(p.a.id)+'" data-other="'+esc(p.b.id)+'">Deshacer marca</button>':'<button class="secondary" data-mark-dupe="'+esc(p.a.id)+'" data-other="'+esc(p.b.id)+'">Marcar relación</button>')+'</div></article>').join(""):'<p class="muted">No hay candidatos de duplicidad con el umbral actual. El análisis no fusiona registros automáticamente.</p>';
+}
+$("duplicate-review")?.addEventListener("click",e=>{
+ const mark=e.target.closest("[data-mark-dupe]"),clear=e.target.closest("[data-clear-dupe]");if(!mark&&!clear)return;
+ const first=(mark||clear).dataset.markDupe||(mark||clear).dataset.clearDupe,second=(mark||clear).dataset.other;
+ const a=items.find(x=>x.id===first),b=items.find(x=>x.id===second);if(!a||!b)return;
+ if(mark){a.possibleDuplicateOf=b.id;a.duplicateReviewStatus="manual-review"}
+ else if(a.possibleDuplicateOf===b.id){delete a.possibleDuplicateOf;delete a.duplicateReviewStatus}
+ else if(b.possibleDuplicateOf===a.id){delete b.possibleDuplicateOf;delete b.duplicateReviewStatus}
+ persist();
+});
+
 function render(){
  const q=$("q").value.toLocaleLowerCase("es"),area=$("area").value,status=$("status").value,conf=$("confidence").value;
  const rows=items.filter(x=>(!q||[x.name,x.developer,x.commercializer,x.district,x.address,x.notes].join(" ").toLocaleLowerCase("es").includes(q))&&(!area||x.district===area||x.area===area)&&(!status||x.status===status)&&(!conf||x.statusConfidence===conf)).sort((a,b)=>(b.lastVerified||"").localeCompare(a.lastVerified||""));
  $("count").textContent=rows.length+" resultados";
+ renderDuplicates();
  $("cards").innerHTML=rows.length?rows.map(x=>'<article class="card"><div class="card-top"><span class="badge '+(x.statusConfidence==="lead"?"lead":"")+'">'+esc(statusNames[x.status]||x.status)+'</span><span class="priority">'+(x.statusConfidence==="confirmed"?"● Fuente oficial":"◌ Por validar")+'</span></div><h3>'+esc(x.name)+'</h3><div class="developer">'+esc(x.developer||"Promotora por identificar")+(x.commercializer?" · "+esc(x.commercializer):"")+'</div><div class="meta">'+[x.district,x.area,x.units?x.units+" viviendas":null,x.idealistaStatus==="publicada"?"En Idealista":"Presencia en Idealista por comprobar"].filter(Boolean).map(v=>"<span>"+esc(v)+"</span>").join("")+'</div><div class="price">'+(x.priceFrom!=null?fmt(x.priceFrom)+" desde":"Consultar precio")+'</div><div class="card-foot"><small>Revisado: '+date(x.lastVerified)+'</small><a href="'+esc(x.sourceUrl)+'" target="_blank" rel="noopener">FUENTE ↗</a></div>'+historyMarkup(x)+'<button class="secondary update-card" data-update="'+esc(x.id)+'">Registrar revisión / actualizar</button></article>').join(""):'<div class="empty">No hay promociones con estos filtros.</div>';
  const n=items.length,leads=items.filter(x=>x.statusConfidence==="lead").length,active=items.filter(x=>x.status!=="agotada").length,external=items.filter(x=>x.idealistaStatus!=="publicada").length;
  $("stats").innerHTML=[["Promociones registradas",n],["En seguimiento",active],["Indicios por verificar",leads],["Presencia en Idealista por validar",external]].map(([a,b])=>'<div class="stat"><span>'+a+'</span><strong>'+b+'</strong></div>').join("");
