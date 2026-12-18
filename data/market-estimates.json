@@ -6,7 +6,7 @@
   "sourceUrl": "https://iestadis.edatos.io/statistical-visualizer/visualizer/data.html?agencyId=IECM&resourceId=307_000013&resourceType=dataset&version=~latest",
   "apiUrl": "https://iestadis.edatos.io/statistical-resources/v1.0/datasets/IECM/307_000013/1.0.csv",
   "license": "Consultar aviso legal del IECM",
-  "fetchedAt": "2026-12-18T16:29:56.000046+00:00",
+  "fetchedAt": "2026-12-18T16:31:06.305890+00:00",
   "sourceRecordCount": 988,
   "recordCount": 399,
   "districtCount": 21,
@@ -12246,13 +12246,7 @@
       "value": 4266.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Madrid (Comunidad de)",
-      "TERRITORIO_CODE": "ES30",
-      "TIME_PERIOD#es": "2026 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES30"
     },
     {
       "period": "2026-Q2",
@@ -12261,13 +12255,7 @@
       "value": 4204.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Madrid (Comunidad de)",
-      "TERRITORIO_CODE": "ES30",
-      "TIME_PERIOD#es": "2026 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES30"
     },
     {
       "period": "2026-Q1",
@@ -12276,13 +12264,7 @@
       "value": 4095.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Madrid (Comunidad de)",
-      "TERRITORIO_CODE": "ES30",
-      "TIME_PERIOD#es": "2026 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES30"
     },
     {
       "period": "2025-Q4",
@@ -12291,13 +12273,7 @@
       "value": 3995.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Madrid (Comunidad de)",
-      "TERRITORIO_CODE": "ES30",
-      "TIME_PERIOD#es": "2025 Cuarto trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES30"
     },
     {
       "period": "2025-Q3",
@@ -12306,13 +12282,7 @@
       "value": 3897.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Madrid (Comunidad de)",
-      "TERRITORIO_CODE": "ES30",
-      "TIME_PERIOD#es": "2025 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES30"
     },
     {
       "period": "2025-Q2",
@@ -12321,13 +12291,7 @@
       "value": 3757.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Madrid (Comunidad de)",
-      "TERRITORIO_CODE": "ES30",
-      "TIME_PERIOD#es": "2025 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES30"
     },
     {
       "period": "2025-Q1",
@@ -12336,13 +12300,7 @@
       "value": 3568.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Madrid (Comunidad de)",
-      "TERRITORIO_CODE": "ES30",
-      "TIME_PERIOD#es": "2025 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES30"
     },
     {
       "period": "2024-Q4",
@@ -12351,13 +12309,7 @@
       "value": 3415.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Madrid (Comunidad de)",
-      "TERRITORIO_CODE": "ES30",
-      "TIME_PERIOD#es": "2024 Cuarto trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES30"
     },
     {
       "period": "2024-Q3",
@@ -12366,13 +12318,7 @@
       "value": 3322.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Madrid (Comunidad de)",
-      "TERRITORIO_CODE": "ES30",
-      "TIME_PERIOD#es": "2024 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES30"
     },
     {
       "period": "2024-Q2",
@@ -12381,13 +12327,7 @@
       "value": 3225.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Madrid (Comunidad de)",
-      "TERRITORIO_CODE": "ES30",
-      "TIME_PERIOD#es": "2024 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES30"
     },
     {
       "period": "2024-Q1",
@@ -12396,13 +12336,7 @@
       "value": 3092.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Madrid (Comunidad de)",
-      "TERRITORIO_CODE": "ES30",
-      "TIME_PERIOD#es": "2024 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES30"
     },
     {
       "period": "2023-Q4",
@@ -12411,13 +12345,7 @@
       "value": 3057.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Madrid (Comunidad de)",
-      "TERRITORIO_CODE": "ES30",
-      "TIME_PERIOD#es": "2023 Cuarto trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES30"
     },
     {
       "period": "2023-Q3",
@@ -12426,13 +12354,7 @@
       "value": 3045.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Madrid (Comunidad de)",
-      "TERRITORIO_CODE": "ES30",
-      "TIME_PERIOD#es": "2023 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES30"
     },
     {
       "period": "2023-Q2",
@@ -12441,13 +12363,7 @@
       "value": 2987.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Madrid (Comunidad de)",
-      "TERRITORIO_CODE": "ES30",
-      "TIME_PERIOD#es": "2023 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES30"
     },
     {
       "period": "2023-Q1",
@@ -12456,13 +12372,7 @@
       "value": 2943.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Madrid (Comunidad de)",
-      "TERRITORIO_CODE": "ES30",
-      "TIME_PERIOD#es": "2023 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES30"
     },
     {
       "period": "2022-Q4",
@@ -12471,13 +12381,7 @@
       "value": 2939.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Madrid (Comunidad de)",
-      "TERRITORIO_CODE": "ES30",
-      "TIME_PERIOD#es": "2022 Cuarto trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES30"
     },
     {
       "period": "2022-Q3",
@@ -12486,13 +12390,7 @@
       "value": 2938.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Madrid (Comunidad de)",
-      "TERRITORIO_CODE": "ES30",
-      "TIME_PERIOD#es": "2022 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES30"
     },
     {
       "period": "2022-Q2",
@@ -12501,13 +12399,7 @@
       "value": 2859.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Madrid (Comunidad de)",
-      "TERRITORIO_CODE": "ES30",
-      "TIME_PERIOD#es": "2022 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES30"
     },
     {
       "period": "2022-Q1",
@@ -12516,13 +12408,7 @@
       "value": 2794.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Madrid (Comunidad de)",
-      "TERRITORIO_CODE": "ES30",
-      "TIME_PERIOD#es": "2022 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES30"
     },
     {
       "period": "2026-Q3",
@@ -12531,13 +12417,7 @@
       "value": 5668.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Madrid (municipio)",
-      "TERRITORIO_CODE": "ES300_L01",
-      "TIME_PERIOD#es": "2026 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L01"
     },
     {
       "period": "2026-Q2",
@@ -12546,13 +12426,7 @@
       "value": 5584.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Madrid (municipio)",
-      "TERRITORIO_CODE": "ES300_L01",
-      "TIME_PERIOD#es": "2026 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L01"
     },
     {
       "period": "2026-Q1",
@@ -12561,13 +12435,7 @@
       "value": 5456.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Madrid (municipio)",
-      "TERRITORIO_CODE": "ES300_L01",
-      "TIME_PERIOD#es": "2026 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L01"
     },
     {
       "period": "2025-Q4",
@@ -12576,13 +12444,7 @@
       "value": 5305.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Madrid (municipio)",
-      "TERRITORIO_CODE": "ES300_L01",
-      "TIME_PERIOD#es": "2025 Cuarto trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L01"
     },
     {
       "period": "2025-Q3",
@@ -12591,13 +12453,7 @@
       "value": 5190.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Madrid (municipio)",
-      "TERRITORIO_CODE": "ES300_L01",
-      "TIME_PERIOD#es": "2025 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L01"
     },
     {
       "period": "2025-Q2",
@@ -12606,13 +12462,7 @@
       "value": 4999.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Madrid (municipio)",
-      "TERRITORIO_CODE": "ES300_L01",
-      "TIME_PERIOD#es": "2025 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L01"
     },
     {
       "period": "2025-Q1",
@@ -12621,13 +12471,7 @@
       "value": 4752.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Madrid (municipio)",
-      "TERRITORIO_CODE": "ES300_L01",
-      "TIME_PERIOD#es": "2025 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L01"
     },
     {
       "period": "2024-Q4",
@@ -12636,13 +12480,7 @@
       "value": 4510.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Madrid (municipio)",
-      "TERRITORIO_CODE": "ES300_L01",
-      "TIME_PERIOD#es": "2024 Cuarto trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L01"
     },
     {
       "period": "2024-Q3",
@@ -12651,13 +12489,7 @@
       "value": 4378.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Madrid (municipio)",
-      "TERRITORIO_CODE": "ES300_L01",
-      "TIME_PERIOD#es": "2024 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L01"
     },
     {
       "period": "2024-Q2",
@@ -12666,13 +12498,7 @@
       "value": 4233.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Madrid (municipio)",
-      "TERRITORIO_CODE": "ES300_L01",
-      "TIME_PERIOD#es": "2024 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L01"
     },
     {
       "period": "2024-Q1",
@@ -12681,13 +12507,7 @@
       "value": 4056.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Madrid (municipio)",
-      "TERRITORIO_CODE": "ES300_L01",
-      "TIME_PERIOD#es": "2024 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L01"
     },
     {
       "period": "2023-Q4",
@@ -12696,13 +12516,7 @@
       "value": 4007.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Madrid (municipio)",
-      "TERRITORIO_CODE": "ES300_L01",
-      "TIME_PERIOD#es": "2023 Cuarto trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L01"
     },
     {
       "period": "2023-Q3",
@@ -12711,13 +12525,7 @@
       "value": 3988.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Madrid (municipio)",
-      "TERRITORIO_CODE": "ES300_L01",
-      "TIME_PERIOD#es": "2023 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L01"
     },
     {
       "period": "2023-Q2",
@@ -12726,13 +12534,7 @@
       "value": 3886.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Madrid (municipio)",
-      "TERRITORIO_CODE": "ES300_L01",
-      "TIME_PERIOD#es": "2023 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L01"
     },
     {
       "period": "2023-Q1",
@@ -12741,13 +12543,7 @@
       "value": 3815.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Madrid (municipio)",
-      "TERRITORIO_CODE": "ES300_L01",
-      "TIME_PERIOD#es": "2023 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L01"
     },
     {
       "period": "2022-Q4",
@@ -12756,13 +12552,7 @@
       "value": 3810.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Madrid (municipio)",
-      "TERRITORIO_CODE": "ES300_L01",
-      "TIME_PERIOD#es": "2022 Cuarto trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L01"
     },
     {
       "period": "2022-Q3",
@@ -12771,13 +12561,7 @@
       "value": 3792.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Madrid (municipio)",
-      "TERRITORIO_CODE": "ES300_L01",
-      "TIME_PERIOD#es": "2022 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L01"
     },
     {
       "period": "2022-Q2",
@@ -12786,13 +12570,7 @@
       "value": 3682.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Madrid (municipio)",
-      "TERRITORIO_CODE": "ES300_L01",
-      "TIME_PERIOD#es": "2022 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L01"
     },
     {
       "period": "2022-Q1",
@@ -12801,13 +12579,7 @@
       "value": 3595.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Madrid (municipio)",
-      "TERRITORIO_CODE": "ES300_L01",
-      "TIME_PERIOD#es": "2022 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L01"
     },
     {
       "period": "2026-Q3",
@@ -12816,13 +12588,7 @@
       "value": 4036.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Norte Metropolitano",
-      "TERRITORIO_CODE": "ES300_L02",
-      "TIME_PERIOD#es": "2026 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L02"
     },
     {
       "period": "2026-Q2",
@@ -12831,13 +12597,7 @@
       "value": 4044.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Norte Metropolitano",
-      "TERRITORIO_CODE": "ES300_L02",
-      "TIME_PERIOD#es": "2026 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L02"
     },
     {
       "period": "2026-Q1",
@@ -12846,13 +12606,7 @@
       "value": 3952.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Norte Metropolitano",
-      "TERRITORIO_CODE": "ES300_L02",
-      "TIME_PERIOD#es": "2026 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L02"
     },
     {
       "period": "2025-Q4",
@@ -12861,13 +12615,7 @@
       "value": 3783.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Norte Metropolitano",
-      "TERRITORIO_CODE": "ES300_L02",
-      "TIME_PERIOD#es": "2025 Cuarto trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L02"
     },
     {
       "period": "2025-Q3",
@@ -12876,13 +12624,7 @@
       "value": 3690.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Norte Metropolitano",
-      "TERRITORIO_CODE": "ES300_L02",
-      "TIME_PERIOD#es": "2025 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L02"
     },
     {
       "period": "2025-Q2",
@@ -12891,13 +12633,7 @@
       "value": 3594.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Norte Metropolitano",
-      "TERRITORIO_CODE": "ES300_L02",
-      "TIME_PERIOD#es": "2025 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L02"
     },
     {
       "period": "2025-Q1",
@@ -12906,13 +12642,7 @@
       "value": 3358.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Norte Metropolitano",
-      "TERRITORIO_CODE": "ES300_L02",
-      "TIME_PERIOD#es": "2025 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L02"
     },
     {
       "period": "2024-Q4",
@@ -12921,13 +12651,7 @@
       "value": 3289.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Norte Metropolitano",
-      "TERRITORIO_CODE": "ES300_L02",
-      "TIME_PERIOD#es": "2024 Cuarto trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L02"
     },
     {
       "period": "2024-Q3",
@@ -12936,13 +12660,7 @@
       "value": 3184.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Norte Metropolitano",
-      "TERRITORIO_CODE": "ES300_L02",
-      "TIME_PERIOD#es": "2024 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L02"
     },
     {
       "period": "2024-Q2",
@@ -12951,13 +12669,7 @@
       "value": 3127.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Norte Metropolitano",
-      "TERRITORIO_CODE": "ES300_L02",
-      "TIME_PERIOD#es": "2024 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L02"
     },
     {
       "period": "2024-Q1",
@@ -12966,13 +12678,7 @@
       "value": 2988.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Norte Metropolitano",
-      "TERRITORIO_CODE": "ES300_L02",
-      "TIME_PERIOD#es": "2024 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L02"
     },
     {
       "period": "2023-Q4",
@@ -12981,13 +12687,7 @@
       "value": 2974.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Norte Metropolitano",
-      "TERRITORIO_CODE": "ES300_L02",
-      "TIME_PERIOD#es": "2023 Cuarto trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L02"
     },
     {
       "period": "2023-Q3",
@@ -12996,13 +12696,7 @@
       "value": 2992.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Norte Metropolitano",
-      "TERRITORIO_CODE": "ES300_L02",
-      "TIME_PERIOD#es": "2023 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L02"
     },
     {
       "period": "2023-Q2",
@@ -13011,13 +12705,7 @@
       "value": 2970.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Norte Metropolitano",
-      "TERRITORIO_CODE": "ES300_L02",
-      "TIME_PERIOD#es": "2023 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L02"
     },
     {
       "period": "2023-Q1",
@@ -13026,13 +12714,7 @@
       "value": 2971.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Norte Metropolitano",
-      "TERRITORIO_CODE": "ES300_L02",
-      "TIME_PERIOD#es": "2023 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L02"
     },
     {
       "period": "2022-Q4",
@@ -13041,13 +12723,7 @@
       "value": 2954.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Norte Metropolitano",
-      "TERRITORIO_CODE": "ES300_L02",
-      "TIME_PERIOD#es": "2022 Cuarto trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L02"
     },
     {
       "period": "2022-Q3",
@@ -13056,13 +12732,7 @@
       "value": 2969.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Norte Metropolitano",
-      "TERRITORIO_CODE": "ES300_L02",
-      "TIME_PERIOD#es": "2022 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L02"
     },
     {
       "period": "2022-Q2",
@@ -13071,13 +12741,7 @@
       "value": 2878.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Norte Metropolitano",
-      "TERRITORIO_CODE": "ES300_L02",
-      "TIME_PERIOD#es": "2022 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L02"
     },
     {
       "period": "2022-Q1",
@@ -13086,13 +12750,7 @@
       "value": 2811.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Norte Metropolitano",
-      "TERRITORIO_CODE": "ES300_L02",
-      "TIME_PERIOD#es": "2022 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L02"
     },
     {
       "period": "2026-Q3",
@@ -13101,13 +12759,7 @@
       "value": 2945.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Este Metropolitano",
-      "TERRITORIO_CODE": "ES300_L03",
-      "TIME_PERIOD#es": "2026 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L03"
     },
     {
       "period": "2026-Q2",
@@ -13116,13 +12768,7 @@
       "value": 2883.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Este Metropolitano",
-      "TERRITORIO_CODE": "ES300_L03",
-      "TIME_PERIOD#es": "2026 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L03"
     },
     {
       "period": "2026-Q1",
@@ -13131,13 +12777,7 @@
       "value": 2779.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Este Metropolitano",
-      "TERRITORIO_CODE": "ES300_L03",
-      "TIME_PERIOD#es": "2026 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L03"
     },
     {
       "period": "2025-Q4",
@@ -13146,13 +12786,7 @@
       "value": 2695.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Este Metropolitano",
-      "TERRITORIO_CODE": "ES300_L03",
-      "TIME_PERIOD#es": "2025 Cuarto trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L03"
     },
     {
       "period": "2025-Q3",
@@ -13161,13 +12795,7 @@
       "value": 2607.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Este Metropolitano",
-      "TERRITORIO_CODE": "ES300_L03",
-      "TIME_PERIOD#es": "2025 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L03"
     },
     {
       "period": "2025-Q2",
@@ -13176,13 +12804,7 @@
       "value": 2493.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Este Metropolitano",
-      "TERRITORIO_CODE": "ES300_L03",
-      "TIME_PERIOD#es": "2025 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L03"
     },
     {
       "period": "2025-Q1",
@@ -13191,13 +12813,7 @@
       "value": 2368.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Este Metropolitano",
-      "TERRITORIO_CODE": "ES300_L03",
-      "TIME_PERIOD#es": "2025 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L03"
     },
     {
       "period": "2024-Q4",
@@ -13206,13 +12822,7 @@
       "value": 2263.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Este Metropolitano",
-      "TERRITORIO_CODE": "ES300_L03",
-      "TIME_PERIOD#es": "2024 Cuarto trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L03"
     },
     {
       "period": "2024-Q3",
@@ -13221,13 +12831,7 @@
       "value": 2202.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Este Metropolitano",
-      "TERRITORIO_CODE": "ES300_L03",
-      "TIME_PERIOD#es": "2024 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L03"
     },
     {
       "period": "2024-Q2",
@@ -13236,13 +12840,7 @@
       "value": 2157.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Este Metropolitano",
-      "TERRITORIO_CODE": "ES300_L03",
-      "TIME_PERIOD#es": "2024 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L03"
     },
     {
       "period": "2024-Q1",
@@ -13251,13 +12849,7 @@
       "value": 2067.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Este Metropolitano",
-      "TERRITORIO_CODE": "ES300_L03",
-      "TIME_PERIOD#es": "2024 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L03"
     },
     {
       "period": "2023-Q4",
@@ -13266,13 +12858,7 @@
       "value": 2055.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Este Metropolitano",
-      "TERRITORIO_CODE": "ES300_L03",
-      "TIME_PERIOD#es": "2023 Cuarto trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L03"
     },
     {
       "period": "2023-Q3",
@@ -13281,13 +12867,7 @@
       "value": 2040.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Este Metropolitano",
-      "TERRITORIO_CODE": "ES300_L03",
-      "TIME_PERIOD#es": "2023 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L03"
     },
     {
       "period": "2023-Q2",
@@ -13296,13 +12876,7 @@
       "value": 2023.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Este Metropolitano",
-      "TERRITORIO_CODE": "ES300_L03",
-      "TIME_PERIOD#es": "2023 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L03"
     },
     {
       "period": "2023-Q1",
@@ -13311,13 +12885,7 @@
       "value": 2003.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Este Metropolitano",
-      "TERRITORIO_CODE": "ES300_L03",
-      "TIME_PERIOD#es": "2023 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L03"
     },
     {
       "period": "2022-Q4",
@@ -13326,13 +12894,7 @@
       "value": 2001.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Este Metropolitano",
-      "TERRITORIO_CODE": "ES300_L03",
-      "TIME_PERIOD#es": "2022 Cuarto trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L03"
     },
     {
       "period": "2022-Q3",
@@ -13341,13 +12903,7 @@
       "value": 2019.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Este Metropolitano",
-      "TERRITORIO_CODE": "ES300_L03",
-      "TIME_PERIOD#es": "2022 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L03"
     },
     {
       "period": "2022-Q2",
@@ -13356,13 +12912,7 @@
       "value": 1973.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Este Metropolitano",
-      "TERRITORIO_CODE": "ES300_L03",
-      "TIME_PERIOD#es": "2022 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L03"
     },
     {
       "period": "2022-Q1",
@@ -13371,13 +12921,7 @@
       "value": 1929.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Este Metropolitano",
-      "TERRITORIO_CODE": "ES300_L03",
-      "TIME_PERIOD#es": "2022 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L03"
     },
     {
       "period": "2026-Q3",
@@ -13386,13 +12930,7 @@
       "value": 2747.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sur Metropolitano",
-      "TERRITORIO_CODE": "ES300_L04",
-      "TIME_PERIOD#es": "2026 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L04"
     },
     {
       "period": "2026-Q2",
@@ -13401,13 +12939,7 @@
       "value": 2693.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sur Metropolitano",
-      "TERRITORIO_CODE": "ES300_L04",
-      "TIME_PERIOD#es": "2026 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L04"
     },
     {
       "period": "2026-Q1",
@@ -13416,13 +12948,7 @@
       "value": 2594.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sur Metropolitano",
-      "TERRITORIO_CODE": "ES300_L04",
-      "TIME_PERIOD#es": "2026 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L04"
     },
     {
       "period": "2025-Q4",
@@ -13431,13 +12957,7 @@
       "value": 2527.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sur Metropolitano",
-      "TERRITORIO_CODE": "ES300_L04",
-      "TIME_PERIOD#es": "2025 Cuarto trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L04"
     },
     {
       "period": "2025-Q3",
@@ -13446,13 +12966,7 @@
       "value": 2450.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sur Metropolitano",
-      "TERRITORIO_CODE": "ES300_L04",
-      "TIME_PERIOD#es": "2025 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L04"
     },
     {
       "period": "2025-Q2",
@@ -13461,13 +12975,7 @@
       "value": 2341.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sur Metropolitano",
-      "TERRITORIO_CODE": "ES300_L04",
-      "TIME_PERIOD#es": "2025 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L04"
     },
     {
       "period": "2025-Q1",
@@ -13476,13 +12984,7 @@
       "value": 2197.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sur Metropolitano",
-      "TERRITORIO_CODE": "ES300_L04",
-      "TIME_PERIOD#es": "2025 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L04"
     },
     {
       "period": "2024-Q4",
@@ -13491,13 +12993,7 @@
       "value": 2103.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sur Metropolitano",
-      "TERRITORIO_CODE": "ES300_L04",
-      "TIME_PERIOD#es": "2024 Cuarto trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L04"
     },
     {
       "period": "2024-Q3",
@@ -13506,13 +13002,7 @@
       "value": 2040.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sur Metropolitano",
-      "TERRITORIO_CODE": "ES300_L04",
-      "TIME_PERIOD#es": "2024 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L04"
     },
     {
       "period": "2024-Q2",
@@ -13521,13 +13011,7 @@
       "value": 1986.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sur Metropolitano",
-      "TERRITORIO_CODE": "ES300_L04",
-      "TIME_PERIOD#es": "2024 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L04"
     },
     {
       "period": "2024-Q1",
@@ -13536,13 +13020,7 @@
       "value": 1901.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sur Metropolitano",
-      "TERRITORIO_CODE": "ES300_L04",
-      "TIME_PERIOD#es": "2024 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L04"
     },
     {
       "period": "2023-Q4",
@@ -13551,13 +13029,7 @@
       "value": 1870.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sur Metropolitano",
-      "TERRITORIO_CODE": "ES300_L04",
-      "TIME_PERIOD#es": "2023 Cuarto trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L04"
     },
     {
       "period": "2023-Q3",
@@ -13566,13 +13038,7 @@
       "value": 1872.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sur Metropolitano",
-      "TERRITORIO_CODE": "ES300_L04",
-      "TIME_PERIOD#es": "2023 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L04"
     },
     {
       "period": "2023-Q2",
@@ -13581,13 +13047,7 @@
       "value": 1860.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sur Metropolitano",
-      "TERRITORIO_CODE": "ES300_L04",
-      "TIME_PERIOD#es": "2023 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L04"
     },
     {
       "period": "2023-Q1",
@@ -13596,13 +13056,7 @@
       "value": 1840.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sur Metropolitano",
-      "TERRITORIO_CODE": "ES300_L04",
-      "TIME_PERIOD#es": "2023 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L04"
     },
     {
       "period": "2022-Q4",
@@ -13611,13 +13065,7 @@
       "value": 1838.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sur Metropolitano",
-      "TERRITORIO_CODE": "ES300_L04",
-      "TIME_PERIOD#es": "2022 Cuarto trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L04"
     },
     {
       "period": "2022-Q3",
@@ -13626,13 +13074,7 @@
       "value": 1850.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sur Metropolitano",
-      "TERRITORIO_CODE": "ES300_L04",
-      "TIME_PERIOD#es": "2022 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L04"
     },
     {
       "period": "2022-Q2",
@@ -13641,13 +13083,7 @@
       "value": 1812.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sur Metropolitano",
-      "TERRITORIO_CODE": "ES300_L04",
-      "TIME_PERIOD#es": "2022 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L04"
     },
     {
       "period": "2022-Q1",
@@ -13656,13 +13092,7 @@
       "value": 1773.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sur Metropolitano",
-      "TERRITORIO_CODE": "ES300_L04",
-      "TIME_PERIOD#es": "2022 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L04"
     },
     {
       "period": "2026-Q3",
@@ -13671,13 +13101,7 @@
       "value": 4015.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Oeste Metropolitano",
-      "TERRITORIO_CODE": "ES300_L05",
-      "TIME_PERIOD#es": "2026 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L05"
     },
     {
       "period": "2026-Q2",
@@ -13686,13 +13110,7 @@
       "value": 3972.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Oeste Metropolitano",
-      "TERRITORIO_CODE": "ES300_L05",
-      "TIME_PERIOD#es": "2026 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L05"
     },
     {
       "period": "2026-Q1",
@@ -13701,13 +13119,7 @@
       "value": 3880.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Oeste Metropolitano",
-      "TERRITORIO_CODE": "ES300_L05",
-      "TIME_PERIOD#es": "2026 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L05"
     },
     {
       "period": "2025-Q4",
@@ -13716,13 +13128,7 @@
       "value": 3755.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Oeste Metropolitano",
-      "TERRITORIO_CODE": "ES300_L05",
-      "TIME_PERIOD#es": "2025 Cuarto trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L05"
     },
     {
       "period": "2025-Q3",
@@ -13731,13 +13137,7 @@
       "value": 3625.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Oeste Metropolitano",
-      "TERRITORIO_CODE": "ES300_L05",
-      "TIME_PERIOD#es": "2025 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L05"
     },
     {
       "period": "2025-Q2",
@@ -13746,13 +13146,7 @@
       "value": 3544.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Oeste Metropolitano",
-      "TERRITORIO_CODE": "ES300_L05",
-      "TIME_PERIOD#es": "2025 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L05"
     },
     {
       "period": "2025-Q1",
@@ -13761,13 +13155,7 @@
       "value": 3397.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Oeste Metropolitano",
-      "TERRITORIO_CODE": "ES300_L05",
-      "TIME_PERIOD#es": "2025 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L05"
     },
     {
       "period": "2024-Q4",
@@ -13776,13 +13164,7 @@
       "value": 3231.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Oeste Metropolitano",
-      "TERRITORIO_CODE": "ES300_L05",
-      "TIME_PERIOD#es": "2024 Cuarto trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L05"
     },
     {
       "period": "2024-Q3",
@@ -13791,13 +13173,7 @@
       "value": 3175.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Oeste Metropolitano",
-      "TERRITORIO_CODE": "ES300_L05",
-      "TIME_PERIOD#es": "2024 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L05"
     },
     {
       "period": "2024-Q2",
@@ -13806,13 +13182,7 @@
       "value": 3105.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Oeste Metropolitano",
-      "TERRITORIO_CODE": "ES300_L05",
-      "TIME_PERIOD#es": "2024 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L05"
     },
     {
       "period": "2024-Q1",
@@ -13821,13 +13191,7 @@
       "value": 2986.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Oeste Metropolitano",
-      "TERRITORIO_CODE": "ES300_L05",
-      "TIME_PERIOD#es": "2024 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L05"
     },
     {
       "period": "2023-Q4",
@@ -13836,13 +13200,7 @@
       "value": 2982.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Oeste Metropolitano",
-      "TERRITORIO_CODE": "ES300_L05",
-      "TIME_PERIOD#es": "2023 Cuarto trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L05"
     },
     {
       "period": "2023-Q3",
@@ -13851,13 +13209,7 @@
       "value": 2959.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Oeste Metropolitano",
-      "TERRITORIO_CODE": "ES300_L05",
-      "TIME_PERIOD#es": "2023 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L05"
     },
     {
       "period": "2023-Q2",
@@ -13866,13 +13218,7 @@
       "value": 2925.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Oeste Metropolitano",
-      "TERRITORIO_CODE": "ES300_L05",
-      "TIME_PERIOD#es": "2023 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L05"
     },
     {
       "period": "2023-Q1",
@@ -13881,13 +13227,7 @@
       "value": 2912.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Oeste Metropolitano",
-      "TERRITORIO_CODE": "ES300_L05",
-      "TIME_PERIOD#es": "2023 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L05"
     },
     {
       "period": "2022-Q4",
@@ -13896,13 +13236,7 @@
       "value": 2908.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Oeste Metropolitano",
-      "TERRITORIO_CODE": "ES300_L05",
-      "TIME_PERIOD#es": "2022 Cuarto trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L05"
     },
     {
       "period": "2022-Q3",
@@ -13911,13 +13245,7 @@
       "value": 2920.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Oeste Metropolitano",
-      "TERRITORIO_CODE": "ES300_L05",
-      "TIME_PERIOD#es": "2022 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L05"
     },
     {
       "period": "2022-Q2",
@@ -13926,13 +13254,7 @@
       "value": 2845.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Oeste Metropolitano",
-      "TERRITORIO_CODE": "ES300_L05",
-      "TIME_PERIOD#es": "2022 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L05"
     },
     {
       "period": "2022-Q1",
@@ -13941,13 +13263,7 @@
       "value": 2788.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Oeste Metropolitano",
-      "TERRITORIO_CODE": "ES300_L05",
-      "TIME_PERIOD#es": "2022 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L05"
     },
     {
       "period": "2026-Q3",
@@ -13956,13 +13272,7 @@
       "value": 2071.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Norte",
-      "TERRITORIO_CODE": "ES300_L06",
-      "TIME_PERIOD#es": "2026 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L06"
     },
     {
       "period": "2026-Q2",
@@ -13971,13 +13281,7 @@
       "value": 2017.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Norte",
-      "TERRITORIO_CODE": "ES300_L06",
-      "TIME_PERIOD#es": "2026 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L06"
     },
     {
       "period": "2026-Q1",
@@ -13986,13 +13290,7 @@
       "value": 1927.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Norte",
-      "TERRITORIO_CODE": "ES300_L06",
-      "TIME_PERIOD#es": "2026 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L06"
     },
     {
       "period": "2025-Q4",
@@ -14001,13 +13299,7 @@
       "value": 1847.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Norte",
-      "TERRITORIO_CODE": "ES300_L06",
-      "TIME_PERIOD#es": "2025 Cuarto trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L06"
     },
     {
       "period": "2025-Q3",
@@ -14016,13 +13308,7 @@
       "value": 1820.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Norte",
-      "TERRITORIO_CODE": "ES300_L06",
-      "TIME_PERIOD#es": "2025 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L06"
     },
     {
       "period": "2025-Q2",
@@ -14031,13 +13317,7 @@
       "value": 1766.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Norte",
-      "TERRITORIO_CODE": "ES300_L06",
-      "TIME_PERIOD#es": "2025 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L06"
     },
     {
       "period": "2025-Q1",
@@ -14046,13 +13326,7 @@
       "value": 1681.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Norte",
-      "TERRITORIO_CODE": "ES300_L06",
-      "TIME_PERIOD#es": "2025 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L06"
     },
     {
       "period": "2024-Q4",
@@ -14061,13 +13335,7 @@
       "value": 1640.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Norte",
-      "TERRITORIO_CODE": "ES300_L06",
-      "TIME_PERIOD#es": "2024 Cuarto trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L06"
     },
     {
       "period": "2024-Q3",
@@ -14076,13 +13344,7 @@
       "value": 1619.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Norte",
-      "TERRITORIO_CODE": "ES300_L06",
-      "TIME_PERIOD#es": "2024 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L06"
     },
     {
       "period": "2024-Q2",
@@ -14091,13 +13353,7 @@
       "value": 1583.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Norte",
-      "TERRITORIO_CODE": "ES300_L06",
-      "TIME_PERIOD#es": "2024 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L06"
     },
     {
       "period": "2024-Q1",
@@ -14106,13 +13362,7 @@
       "value": 1527.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Norte",
-      "TERRITORIO_CODE": "ES300_L06",
-      "TIME_PERIOD#es": "2024 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L06"
     },
     {
       "period": "2023-Q4",
@@ -14121,13 +13371,7 @@
       "value": 1497.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Norte",
-      "TERRITORIO_CODE": "ES300_L06",
-      "TIME_PERIOD#es": "2023 Cuarto trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L06"
     },
     {
       "period": "2023-Q3",
@@ -14136,13 +13380,7 @@
       "value": 1510.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Norte",
-      "TERRITORIO_CODE": "ES300_L06",
-      "TIME_PERIOD#es": "2023 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L06"
     },
     {
       "period": "2023-Q2",
@@ -14151,13 +13389,7 @@
       "value": 1516.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Norte",
-      "TERRITORIO_CODE": "ES300_L06",
-      "TIME_PERIOD#es": "2023 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L06"
     },
     {
       "period": "2023-Q1",
@@ -14166,13 +13398,7 @@
       "value": 1483.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Norte",
-      "TERRITORIO_CODE": "ES300_L06",
-      "TIME_PERIOD#es": "2023 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L06"
     },
     {
       "period": "2022-Q4",
@@ -14181,13 +13407,7 @@
       "value": 1490.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Norte",
-      "TERRITORIO_CODE": "ES300_L06",
-      "TIME_PERIOD#es": "2022 Cuarto trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L06"
     },
     {
       "period": "2022-Q3",
@@ -14196,13 +13416,7 @@
       "value": 1504.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Norte",
-      "TERRITORIO_CODE": "ES300_L06",
-      "TIME_PERIOD#es": "2022 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L06"
     },
     {
       "period": "2022-Q2",
@@ -14211,13 +13425,7 @@
       "value": 1481.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Norte",
-      "TERRITORIO_CODE": "ES300_L06",
-      "TIME_PERIOD#es": "2022 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L06"
     },
     {
       "period": "2022-Q1",
@@ -14226,13 +13434,7 @@
       "value": 1452.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Norte",
-      "TERRITORIO_CODE": "ES300_L06",
-      "TIME_PERIOD#es": "2022 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L06"
     },
     {
       "period": "2026-Q3",
@@ -14241,13 +13443,7 @@
       "value": 2301.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Nordeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L07",
-      "TIME_PERIOD#es": "2026 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L07"
     },
     {
       "period": "2026-Q2",
@@ -14256,13 +13452,7 @@
       "value": 2236.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Nordeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L07",
-      "TIME_PERIOD#es": "2026 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L07"
     },
     {
       "period": "2026-Q1",
@@ -14271,13 +13461,7 @@
       "value": 2181.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Nordeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L07",
-      "TIME_PERIOD#es": "2026 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L07"
     },
     {
       "period": "2025-Q4",
@@ -14286,13 +13470,7 @@
       "value": 2111.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Nordeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L07",
-      "TIME_PERIOD#es": "2025 Cuarto trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L07"
     },
     {
       "period": "2025-Q3",
@@ -14301,13 +13479,7 @@
       "value": 2080.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Nordeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L07",
-      "TIME_PERIOD#es": "2025 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L07"
     },
     {
       "period": "2025-Q2",
@@ -14316,13 +13488,7 @@
       "value": 2000.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Nordeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L07",
-      "TIME_PERIOD#es": "2025 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L07"
     },
     {
       "period": "2025-Q1",
@@ -14331,13 +13497,7 @@
       "value": 1925.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Nordeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L07",
-      "TIME_PERIOD#es": "2025 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L07"
     },
     {
       "period": "2024-Q4",
@@ -14346,13 +13506,7 @@
       "value": 1847.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Nordeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L07",
-      "TIME_PERIOD#es": "2024 Cuarto trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L07"
     },
     {
       "period": "2024-Q3",
@@ -14361,13 +13515,7 @@
       "value": 1796.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Nordeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L07",
-      "TIME_PERIOD#es": "2024 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L07"
     },
     {
       "period": "2024-Q2",
@@ -14376,13 +13524,7 @@
       "value": 1749.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Nordeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L07",
-      "TIME_PERIOD#es": "2024 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L07"
     },
     {
       "period": "2024-Q1",
@@ -14391,13 +13533,7 @@
       "value": 1687.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Nordeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L07",
-      "TIME_PERIOD#es": "2024 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L07"
     },
     {
       "period": "2023-Q4",
@@ -14406,13 +13542,7 @@
       "value": 1650.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Nordeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L07",
-      "TIME_PERIOD#es": "2023 Cuarto trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L07"
     },
     {
       "period": "2023-Q3",
@@ -14421,13 +13551,7 @@
       "value": 1652.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Nordeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L07",
-      "TIME_PERIOD#es": "2023 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L07"
     },
     {
       "period": "2023-Q2",
@@ -14436,13 +13560,7 @@
       "value": 1647.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Nordeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L07",
-      "TIME_PERIOD#es": "2023 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L07"
     },
     {
       "period": "2023-Q1",
@@ -14451,13 +13569,7 @@
       "value": 1611.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Nordeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L07",
-      "TIME_PERIOD#es": "2023 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L07"
     },
     {
       "period": "2022-Q4",
@@ -14466,13 +13578,7 @@
       "value": 1619.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Nordeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L07",
-      "TIME_PERIOD#es": "2022 Cuarto trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L07"
     },
     {
       "period": "2022-Q3",
@@ -14481,13 +13587,7 @@
       "value": 1633.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Nordeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L07",
-      "TIME_PERIOD#es": "2022 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L07"
     },
     {
       "period": "2022-Q2",
@@ -14496,13 +13596,7 @@
       "value": 1605.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Nordeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L07",
-      "TIME_PERIOD#es": "2022 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L07"
     },
     {
       "period": "2022-Q1",
@@ -14511,13 +13605,7 @@
       "value": 1567.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Nordeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L07",
-      "TIME_PERIOD#es": "2022 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L07"
     },
     {
       "period": "2026-Q3",
@@ -14526,13 +13614,7 @@
       "value": 1703.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sudeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L08",
-      "TIME_PERIOD#es": "2026 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L08"
     },
     {
       "period": "2026-Q2",
@@ -14541,13 +13623,7 @@
       "value": 1676.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sudeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L08",
-      "TIME_PERIOD#es": "2026 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L08"
     },
     {
       "period": "2026-Q1",
@@ -14556,13 +13632,7 @@
       "value": 1616.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sudeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L08",
-      "TIME_PERIOD#es": "2026 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L08"
     },
     {
       "period": "2025-Q4",
@@ -14571,13 +13641,7 @@
       "value": 1569.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sudeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L08",
-      "TIME_PERIOD#es": "2025 Cuarto trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L08"
     },
     {
       "period": "2025-Q3",
@@ -14586,13 +13650,7 @@
       "value": 1544.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sudeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L08",
-      "TIME_PERIOD#es": "2025 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L08"
     },
     {
       "period": "2025-Q2",
@@ -14601,13 +13659,7 @@
       "value": 1487.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sudeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L08",
-      "TIME_PERIOD#es": "2025 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L08"
     },
     {
       "period": "2025-Q1",
@@ -14616,13 +13668,7 @@
       "value": 1427.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sudeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L08",
-      "TIME_PERIOD#es": "2025 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L08"
     },
     {
       "period": "2024-Q4",
@@ -14631,13 +13677,7 @@
       "value": 1439.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sudeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L08",
-      "TIME_PERIOD#es": "2024 Cuarto trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L08"
     },
     {
       "period": "2024-Q3",
@@ -14646,13 +13686,7 @@
       "value": 1416.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sudeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L08",
-      "TIME_PERIOD#es": "2024 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L08"
     },
     {
       "period": "2024-Q2",
@@ -14661,13 +13695,7 @@
       "value": 1381.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sudeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L08",
-      "TIME_PERIOD#es": "2024 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L08"
     },
     {
       "period": "2024-Q1",
@@ -14676,13 +13704,7 @@
       "value": 1330.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sudeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L08",
-      "TIME_PERIOD#es": "2024 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L08"
     },
     {
       "period": "2023-Q4",
@@ -14691,13 +13713,7 @@
       "value": 1297.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sudeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L08",
-      "TIME_PERIOD#es": "2023 Cuarto trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L08"
     },
     {
       "period": "2023-Q3",
@@ -14706,13 +13722,7 @@
       "value": 1292.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sudeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L08",
-      "TIME_PERIOD#es": "2023 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L08"
     },
     {
       "period": "2023-Q2",
@@ -14721,13 +13731,7 @@
       "value": 1283.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sudeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L08",
-      "TIME_PERIOD#es": "2023 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L08"
     },
     {
       "period": "2023-Q1",
@@ -14736,13 +13740,7 @@
       "value": 1229.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sudeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L08",
-      "TIME_PERIOD#es": "2023 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L08"
     },
     {
       "period": "2022-Q4",
@@ -14751,13 +13749,7 @@
       "value": 1263.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sudeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L08",
-      "TIME_PERIOD#es": "2022 Cuarto trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L08"
     },
     {
       "period": "2022-Q3",
@@ -14766,13 +13758,7 @@
       "value": 1279.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sudeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L08",
-      "TIME_PERIOD#es": "2022 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L08"
     },
     {
       "period": "2022-Q2",
@@ -14781,13 +13767,7 @@
       "value": 1261.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sudeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L08",
-      "TIME_PERIOD#es": "2022 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L08"
     },
     {
       "period": "2022-Q1",
@@ -14796,13 +13776,7 @@
       "value": 1238.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sudeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L08",
-      "TIME_PERIOD#es": "2022 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L08"
     },
     {
       "period": "2026-Q3",
@@ -14811,13 +13785,7 @@
       "value": 2393.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sudoeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L09",
-      "TIME_PERIOD#es": "2026 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L09"
     },
     {
       "period": "2026-Q2",
@@ -14826,13 +13794,7 @@
       "value": 2351.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sudoeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L09",
-      "TIME_PERIOD#es": "2026 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L09"
     },
     {
       "period": "2026-Q1",
@@ -14841,13 +13803,7 @@
       "value": 2260.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sudoeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L09",
-      "TIME_PERIOD#es": "2026 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L09"
     },
     {
       "period": "2025-Q4",
@@ -14856,13 +13812,7 @@
       "value": 2175.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sudoeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L09",
-      "TIME_PERIOD#es": "2025 Cuarto trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L09"
     },
     {
       "period": "2025-Q3",
@@ -14871,13 +13821,7 @@
       "value": 2143.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sudoeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L09",
-      "TIME_PERIOD#es": "2025 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L09"
     },
     {
       "period": "2025-Q2",
@@ -14886,13 +13830,7 @@
       "value": 2065.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sudoeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L09",
-      "TIME_PERIOD#es": "2025 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L09"
     },
     {
       "period": "2025-Q1",
@@ -14901,13 +13839,7 @@
       "value": 1970.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sudoeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L09",
-      "TIME_PERIOD#es": "2025 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L09"
     },
     {
       "period": "2024-Q4",
@@ -14916,13 +13848,7 @@
       "value": 1883.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sudoeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L09",
-      "TIME_PERIOD#es": "2024 Cuarto trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L09"
     },
     {
       "period": "2024-Q3",
@@ -14931,13 +13857,7 @@
       "value": 1841.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sudoeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L09",
-      "TIME_PERIOD#es": "2024 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L09"
     },
     {
       "period": "2024-Q2",
@@ -14946,13 +13866,7 @@
       "value": 1794.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sudoeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L09",
-      "TIME_PERIOD#es": "2024 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L09"
     },
     {
       "period": "2024-Q1",
@@ -14961,13 +13875,7 @@
       "value": 1715.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sudoeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L09",
-      "TIME_PERIOD#es": "2024 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L09"
     },
     {
       "period": "2023-Q4",
@@ -14976,13 +13884,7 @@
       "value": 1689.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sudoeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L09",
-      "TIME_PERIOD#es": "2023 Cuarto trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L09"
     },
     {
       "period": "2023-Q3",
@@ -14991,13 +13893,7 @@
       "value": 1682.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sudoeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L09",
-      "TIME_PERIOD#es": "2023 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L09"
     },
     {
       "period": "2023-Q2",
@@ -15006,13 +13902,7 @@
       "value": 1683.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sudoeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L09",
-      "TIME_PERIOD#es": "2023 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L09"
     },
     {
       "period": "2023-Q1",
@@ -15021,13 +13911,7 @@
       "value": 1660.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sudoeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L09",
-      "TIME_PERIOD#es": "2023 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L09"
     },
     {
       "period": "2022-Q4",
@@ -15036,13 +13920,7 @@
       "value": 1664.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sudoeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L09",
-      "TIME_PERIOD#es": "2022 Cuarto trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L09"
     },
     {
       "period": "2022-Q3",
@@ -15051,13 +13929,7 @@
       "value": 1677.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sudoeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L09",
-      "TIME_PERIOD#es": "2022 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L09"
     },
     {
       "period": "2022-Q2",
@@ -15066,13 +13938,7 @@
       "value": 1645.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sudoeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L09",
-      "TIME_PERIOD#es": "2022 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L09"
     },
     {
       "period": "2022-Q1",
@@ -15081,13 +13947,7 @@
       "value": 1610.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sudoeste Comunidad",
-      "TERRITORIO_CODE": "ES300_L09",
-      "TIME_PERIOD#es": "2022 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L09"
     },
     {
       "period": "2026-Q3",
@@ -15096,13 +13956,7 @@
       "value": 1642.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Sur",
-      "TERRITORIO_CODE": "ES300_L10",
-      "TIME_PERIOD#es": "2026 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L10"
     },
     {
       "period": "2026-Q2",
@@ -15111,13 +13965,7 @@
       "value": 1608.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Sur",
-      "TERRITORIO_CODE": "ES300_L10",
-      "TIME_PERIOD#es": "2026 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L10"
     },
     {
       "period": "2026-Q1",
@@ -15126,13 +13974,7 @@
       "value": 1518.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Sur",
-      "TERRITORIO_CODE": "ES300_L10",
-      "TIME_PERIOD#es": "2026 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L10"
     },
     {
       "period": "2025-Q4",
@@ -15141,13 +13983,7 @@
       "value": 1494.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Sur",
-      "TERRITORIO_CODE": "ES300_L10",
-      "TIME_PERIOD#es": "2025 Cuarto trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L10"
     },
     {
       "period": "2025-Q3",
@@ -15156,13 +13992,7 @@
       "value": 1469.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Sur",
-      "TERRITORIO_CODE": "ES300_L10",
-      "TIME_PERIOD#es": "2025 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L10"
     },
     {
       "period": "2025-Q2",
@@ -15171,13 +14001,7 @@
       "value": 1409.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Sur",
-      "TERRITORIO_CODE": "ES300_L10",
-      "TIME_PERIOD#es": "2025 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L10"
     },
     {
       "period": "2025-Q1",
@@ -15186,13 +14010,7 @@
       "value": 1317.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Sur",
-      "TERRITORIO_CODE": "ES300_L10",
-      "TIME_PERIOD#es": "2025 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L10"
     },
     {
       "period": "2024-Q4",
@@ -15201,13 +14019,7 @@
       "value": 1287.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Sur",
-      "TERRITORIO_CODE": "ES300_L10",
-      "TIME_PERIOD#es": "2024 Cuarto trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L10"
     },
     {
       "period": "2024-Q3",
@@ -15216,13 +14028,7 @@
       "value": 1267.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Sur",
-      "TERRITORIO_CODE": "ES300_L10",
-      "TIME_PERIOD#es": "2024 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L10"
     },
     {
       "period": "2024-Q2",
@@ -15231,13 +14037,7 @@
       "value": 1211.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Sur",
-      "TERRITORIO_CODE": "ES300_L10",
-      "TIME_PERIOD#es": "2024 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L10"
     },
     {
       "period": "2024-Q1",
@@ -15246,13 +14046,7 @@
       "value": 1187.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Sur",
-      "TERRITORIO_CODE": "ES300_L10",
-      "TIME_PERIOD#es": "2024 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L10"
     },
     {
       "period": "2023-Q4",
@@ -15261,13 +14055,7 @@
       "value": 1190.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Sur",
-      "TERRITORIO_CODE": "ES300_L10",
-      "TIME_PERIOD#es": "2023 Cuarto trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L10"
     },
     {
       "period": "2023-Q3",
@@ -15276,13 +14064,7 @@
       "value": 1180.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Sur",
-      "TERRITORIO_CODE": "ES300_L10",
-      "TIME_PERIOD#es": "2023 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L10"
     },
     {
       "period": "2023-Q2",
@@ -15291,13 +14073,7 @@
       "value": 1159.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Sur",
-      "TERRITORIO_CODE": "ES300_L10",
-      "TIME_PERIOD#es": "2023 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L10"
     },
     {
       "period": "2023-Q1",
@@ -15306,13 +14082,7 @@
       "value": 1135.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Sur",
-      "TERRITORIO_CODE": "ES300_L10",
-      "TIME_PERIOD#es": "2023 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L10"
     },
     {
       "period": "2022-Q4",
@@ -15321,13 +14091,7 @@
       "value": 1143.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Sur",
-      "TERRITORIO_CODE": "ES300_L10",
-      "TIME_PERIOD#es": "2022 Cuarto trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L10"
     },
     {
       "period": "2022-Q3",
@@ -15336,13 +14100,7 @@
       "value": 1162.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Sur",
-      "TERRITORIO_CODE": "ES300_L10",
-      "TIME_PERIOD#es": "2022 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L10"
     },
     {
       "period": "2022-Q2",
@@ -15351,13 +14109,7 @@
       "value": 1150.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Sur",
-      "TERRITORIO_CODE": "ES300_L10",
-      "TIME_PERIOD#es": "2022 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L10"
     },
     {
       "period": "2022-Q1",
@@ -15366,13 +14118,7 @@
       "value": 1128.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Sur",
-      "TERRITORIO_CODE": "ES300_L10",
-      "TIME_PERIOD#es": "2022 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L10"
     },
     {
       "period": "2026-Q3",
@@ -15381,13 +14127,7 @@
       "value": 2779.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Central",
-      "TERRITORIO_CODE": "ES300_L11",
-      "TIME_PERIOD#es": "2026 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L11"
     },
     {
       "period": "2026-Q2",
@@ -15396,13 +14136,7 @@
       "value": 2750.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Central",
-      "TERRITORIO_CODE": "ES300_L11",
-      "TIME_PERIOD#es": "2026 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L11"
     },
     {
       "period": "2026-Q1",
@@ -15411,13 +14145,7 @@
       "value": 2681.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Central",
-      "TERRITORIO_CODE": "ES300_L11",
-      "TIME_PERIOD#es": "2026 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L11"
     },
     {
       "period": "2025-Q4",
@@ -15426,13 +14154,7 @@
       "value": 2587.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Central",
-      "TERRITORIO_CODE": "ES300_L11",
-      "TIME_PERIOD#es": "2025 Cuarto trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L11"
     },
     {
       "period": "2025-Q3",
@@ -15441,13 +14163,7 @@
       "value": 2532.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Central",
-      "TERRITORIO_CODE": "ES300_L11",
-      "TIME_PERIOD#es": "2025 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L11"
     },
     {
       "period": "2025-Q2",
@@ -15456,13 +14172,7 @@
       "value": 2441.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Central",
-      "TERRITORIO_CODE": "ES300_L11",
-      "TIME_PERIOD#es": "2025 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L11"
     },
     {
       "period": "2025-Q1",
@@ -15471,13 +14181,7 @@
       "value": 2323.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Central",
-      "TERRITORIO_CODE": "ES300_L11",
-      "TIME_PERIOD#es": "2025 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L11"
     },
     {
       "period": "2024-Q4",
@@ -15486,13 +14190,7 @@
       "value": 2219.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Central",
-      "TERRITORIO_CODE": "ES300_L11",
-      "TIME_PERIOD#es": "2024 Cuarto trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L11"
     },
     {
       "period": "2024-Q3",
@@ -15501,13 +14199,7 @@
       "value": 2180.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Central",
-      "TERRITORIO_CODE": "ES300_L11",
-      "TIME_PERIOD#es": "2024 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L11"
     },
     {
       "period": "2024-Q2",
@@ -15516,13 +14208,7 @@
       "value": 2142.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Central",
-      "TERRITORIO_CODE": "ES300_L11",
-      "TIME_PERIOD#es": "2024 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L11"
     },
     {
       "period": "2024-Q1",
@@ -15531,13 +14217,7 @@
       "value": 2066.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Central",
-      "TERRITORIO_CODE": "ES300_L11",
-      "TIME_PERIOD#es": "2024 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L11"
     },
     {
       "period": "2023-Q4",
@@ -15546,13 +14226,7 @@
       "value": 2036.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Central",
-      "TERRITORIO_CODE": "ES300_L11",
-      "TIME_PERIOD#es": "2023 Cuarto trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L11"
     },
     {
       "period": "2023-Q3",
@@ -15561,13 +14235,7 @@
       "value": 2025.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Central",
-      "TERRITORIO_CODE": "ES300_L11",
-      "TIME_PERIOD#es": "2023 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L11"
     },
     {
       "period": "2023-Q2",
@@ -15576,13 +14244,7 @@
       "value": 2010.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Central",
-      "TERRITORIO_CODE": "ES300_L11",
-      "TIME_PERIOD#es": "2023 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L11"
     },
     {
       "period": "2023-Q1",
@@ -15591,13 +14253,7 @@
       "value": 1980.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Central",
-      "TERRITORIO_CODE": "ES300_L11",
-      "TIME_PERIOD#es": "2023 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L11"
     },
     {
       "period": "2022-Q4",
@@ -15606,13 +14262,7 @@
       "value": 1964.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Central",
-      "TERRITORIO_CODE": "ES300_L11",
-      "TIME_PERIOD#es": "2022 Cuarto trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L11"
     },
     {
       "period": "2022-Q3",
@@ -15621,13 +14271,7 @@
       "value": 1976.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Central",
-      "TERRITORIO_CODE": "ES300_L11",
-      "TIME_PERIOD#es": "2022 Tercer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L11"
     },
     {
       "period": "2022-Q2",
@@ -15636,13 +14280,7 @@
       "value": 1930.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Central",
-      "TERRITORIO_CODE": "ES300_L11",
-      "TIME_PERIOD#es": "2022 Segundo trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L11"
     },
     {
       "period": "2022-Q1",
@@ -15651,24 +14289,12 @@
       "value": 1884.0,
       "unit": "€/m²",
       "TERRITORIO#es": "Sierra Central",
-      "TERRITORIO_CODE": "ES300_L11",
-      "TIME_PERIOD#es": "2022 Primer trimestre",
-      "MEDIDA#es": "Precio estimado promedio",
-      "MEDIDA_CODE": "PRECIO_ESTIMADO_MEDIA",
-      "ESTADO_OBSERVACION#es": "",
-      "CONFIDENCIALIDAD_OBSERVACION#es": "",
-      "NOTAS_OBSERVACION#es": ""
+      "TERRITORIO_CODE": "ES300_L11"
     }
   ],
   "regionalZoneDimensionKeys": [
     "TERRITORIO#es",
-    "TERRITORIO_CODE",
-    "TIME_PERIOD#es",
-    "MEDIDA#es",
-    "MEDIDA_CODE",
-    "ESTADO_OBSERVACION#es",
-    "CONFIDENCIALIDAD_OBSERVACION#es",
-    "NOTAS_OBSERVACION#es"
+    "TERRITORIO_CODE"
   ],
   "regionalLatestPeriod": "2026-Q3",
   "regionalTypologySourceUrl": "https://iestadis.edatos.io/statistical-visualizer/visualizer/data.html?agencyId=IECM&resourceId=307_000015&resourceType=dataset&version=~latest",
