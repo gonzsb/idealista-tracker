@@ -264,6 +264,26 @@ if(current==="Mercado"){
      if(!index&&!yoy&&!qoq)add(card,"p","No hay observación reconocible para este distrito y periodo en el recurso descargado.","caption")
     }
     add(districtBox,"p",market.methodologyNote,"caption");
+    fetch("data/market-estimates.json?v=20261218-ipvcm-estimates1").then(response=>{if(!response.ok)throw new Error("HTTP "+response.status);return response.json()}).then(estimates=>{
+     add(districtBox,"h4","Precio estimado oficial · vivienda de segunda mano");
+     add(districtBox,"p","Estimación modelizada en €/m² · "+estimates.latestPeriod+" · "+estimates.districtCount+" distritos · "+estimates.recordCount+" observaciones históricas","caption");
+     for(const area of ctx.territorial.priorityAreas){
+      const key=normalizeText(area.district);
+      const current=estimates.records.filter(row=>normalizeText(row.district)===key&&row.period===estimates.latestPeriod);
+      if(!current.length)continue;
+      const row=current[0];
+      const previous=estimates.records.find(item=>normalizeText(item.district)===key&&item.period===String(row.year-1)+"-Q"+row.quarter);
+      const priorQuarter=row.quarter>1?estimates.records.find(item=>normalizeText(item.district)===key&&item.period===String(row.year)+"-Q"+(row.quarter-1)):null;
+      const card=add(districtBox,"div",null,"surface");
+      add(card,"strong",area.district);
+      add(card,"p",Number(row.value).toLocaleString("es-ES")+" €/m²","metric");
+      if(previous)add(card,"p","Variación interanual: "+(row.value>=previous.value?"+":"")+((row.value/previous.value-1)*100).toFixed(1)+"%");
+      if(priorQuarter)add(card,"p","Variación trimestral: "+(row.value>=priorQuarter.value?"+":"")+((row.value/priorQuarter.value-1)*100).toFixed(1)+"%");
+      add(card,"p","Referencia de vivienda usada; no es precio de oferta ni media directa de escrituras.","caption");
+     }
+     const estimateSource=add(districtBox,"p");estimateSource.append(external("Dataset y API oficial IPVCM · precio estimado promedio",estimates.sourceUrl));
+     add(districtBox,"p",estimates.methodologyNote,"caption");
+    }).catch(error=>{add(districtBox,"p","No se pudieron cargar las estimaciones oficiales €/m²: "+error.message,"caption")});
     const source=add(districtBox,"p");source.append(external("Dataset oficial y licencia CC BY",market.sourceUrl));
    }).catch(error=>{districtBox.replaceChildren();add(districtBox,"h4","Series distritales pendientes");add(districtBox,"p","No se pudo cargar data/market-districts.json: "+error.message,"caption")});
    add(official,"p",ctx.territorial.estimateCaveat,"caption");
