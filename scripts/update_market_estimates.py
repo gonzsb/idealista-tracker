@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Download official IPVCM modelled average second-hand price estimates by Madrid district."""
+"""Download official IPVCM modelled average second-hand price estimates by Madrid district.\n\nValidated against the public statistical-resource API.\n"""
 import csv
 import io
 import json
