@@ -1,0 +1,4030 @@
+{
+  "schemaVersion": 1,
+  "source": "Instituto de Estadística de la Comunidad de Madrid · IPVCM base 2025",
+  "datasetId": "IECM:307_000013",
+  "datasetVersion": "1.0",
+  "sourceUrl": "https://iestadis.edatos.io/statistical-visualizer/visualizer/data.html?agencyId=IECM&resourceId=307_000013&resourceType=dataset&version=~latest",
+  "apiUrl": "https://iestadis.edatos.io/statistical-resources/v1.0/datasets/IECM/307_000013/1.0.csv",
+  "license": "Consultar aviso legal del IECM",
+  "fetchedAt": "2026-12-18T15:56:11.626483+00:00",
+  "sourceRecordCount": 988,
+  "recordCount": 399,
+  "districtCount": 21,
+  "latestPeriod": "2026-Q3",
+  "districts": [
+    "Arganzuela",
+    "Barajas",
+    "Carabanchel",
+    "Centro",
+    "Chamartín",
+    "Chamberí",
+    "Ciudad Lineal",
+    "Fuencarral-El Pardo",
+    "Hortaleza",
+    "Latina",
+    "Moncloa-Aravaca",
+    "Moratalaz",
+    "Puente de Vallecas",
+    "Retiro",
+    "Salamanca",
+    "San Blas-Canillejas",
+    "Tetuán",
+    "Usera",
+    "Vicálvaro",
+    "Villa de Vallecas",
+    "Villaverde"
+  ],
+  "records": [
+    {
+      "district": "Arganzuela",
+      "districtCode": "28079_D02",
+      "period": "2022-Q1",
+      "year": 2022,
+      "quarter": 1,
+      "value": 3944.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Arganzuela",
+      "districtCode": "28079_D02",
+      "period": "2022-Q2",
+      "year": 2022,
+      "quarter": 2,
+      "value": 4057.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Arganzuela",
+      "districtCode": "28079_D02",
+      "period": "2022-Q3",
+      "year": 2022,
+      "quarter": 3,
+      "value": 4110.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Arganzuela",
+      "districtCode": "28079_D02",
+      "period": "2022-Q4",
+      "year": 2022,
+      "quarter": 4,
+      "value": 4138.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Arganzuela",
+      "districtCode": "28079_D02",
+      "period": "2023-Q1",
+      "year": 2023,
+      "quarter": 1,
+      "value": 4130.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Arganzuela",
+      "districtCode": "28079_D02",
+      "period": "2023-Q2",
+      "year": 2023,
+      "quarter": 2,
+      "value": 4170.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Arganzuela",
+      "districtCode": "28079_D02",
+      "period": "2023-Q3",
+      "year": 2023,
+      "quarter": 3,
+      "value": 4270.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Arganzuela",
+      "districtCode": "28079_D02",
+      "period": "2023-Q4",
+      "year": 2023,
+      "quarter": 4,
+      "value": 4300.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Arganzuela",
+      "districtCode": "28079_D02",
+      "period": "2024-Q1",
+      "year": 2024,
+      "quarter": 1,
+      "value": 4395.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Arganzuela",
+      "districtCode": "28079_D02",
+      "period": "2024-Q2",
+      "year": 2024,
+      "quarter": 2,
+      "value": 4502.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Arganzuela",
+      "districtCode": "28079_D02",
+      "period": "2024-Q3",
+      "year": 2024,
+      "quarter": 3,
+      "value": 4705.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Arganzuela",
+      "districtCode": "28079_D02",
+      "period": "2024-Q4",
+      "year": 2024,
+      "quarter": 4,
+      "value": 4790.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Arganzuela",
+      "districtCode": "28079_D02",
+      "period": "2025-Q1",
+      "year": 2025,
+      "quarter": 1,
+      "value": 5018.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Arganzuela",
+      "districtCode": "28079_D02",
+      "period": "2025-Q2",
+      "year": 2025,
+      "quarter": 2,
+      "value": 5365.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Arganzuela",
+      "districtCode": "28079_D02",
+      "period": "2025-Q3",
+      "year": 2025,
+      "quarter": 3,
+      "value": 5542.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Arganzuela",
+      "districtCode": "28079_D02",
+      "period": "2025-Q4",
+      "year": 2025,
+      "quarter": 4,
+      "value": 5673.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Arganzuela",
+      "districtCode": "28079_D02",
+      "period": "2026-Q1",
+      "year": 2026,
+      "quarter": 1,
+      "value": 5856.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Arganzuela",
+      "districtCode": "28079_D02",
+      "period": "2026-Q2",
+      "year": 2026,
+      "quarter": 2,
+      "value": 5931.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Arganzuela",
+      "districtCode": "28079_D02",
+      "period": "2026-Q3",
+      "year": 2026,
+      "quarter": 3,
+      "value": 5984.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Barajas",
+      "districtCode": "28079_D21",
+      "period": "2022-Q1",
+      "year": 2022,
+      "quarter": 1,
+      "value": 3195.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Barajas",
+      "districtCode": "28079_D21",
+      "period": "2022-Q2",
+      "year": 2022,
+      "quarter": 2,
+      "value": 3265.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Barajas",
+      "districtCode": "28079_D21",
+      "period": "2022-Q3",
+      "year": 2022,
+      "quarter": 3,
+      "value": 3353.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Barajas",
+      "districtCode": "28079_D21",
+      "period": "2022-Q4",
+      "year": 2022,
+      "quarter": 4,
+      "value": 3340.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Barajas",
+      "districtCode": "28079_D21",
+      "period": "2023-Q1",
+      "year": 2023,
+      "quarter": 1,
+      "value": 3361.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Barajas",
+      "districtCode": "28079_D21",
+      "period": "2023-Q2",
+      "year": 2023,
+      "quarter": 2,
+      "value": 3299.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Barajas",
+      "districtCode": "28079_D21",
+      "period": "2023-Q3",
+      "year": 2023,
+      "quarter": 3,
+      "value": 3402.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Barajas",
+      "districtCode": "28079_D21",
+      "period": "2023-Q4",
+      "year": 2023,
+      "quarter": 4,
+      "value": 3450.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Barajas",
+      "districtCode": "28079_D21",
+      "period": "2024-Q1",
+      "year": 2024,
+      "quarter": 1,
+      "value": 3404.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Barajas",
+      "districtCode": "28079_D21",
+      "period": "2024-Q2",
+      "year": 2024,
+      "quarter": 2,
+      "value": 3586.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Barajas",
+      "districtCode": "28079_D21",
+      "period": "2024-Q3",
+      "year": 2024,
+      "quarter": 3,
+      "value": 3572.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Barajas",
+      "districtCode": "28079_D21",
+      "period": "2024-Q4",
+      "year": 2024,
+      "quarter": 4,
+      "value": 3757.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Barajas",
+      "districtCode": "28079_D21",
+      "period": "2025-Q1",
+      "year": 2025,
+      "quarter": 1,
+      "value": 3909.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Barajas",
+      "districtCode": "28079_D21",
+      "period": "2025-Q2",
+      "year": 2025,
+      "quarter": 2,
+      "value": 4076.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Barajas",
+      "districtCode": "28079_D21",
+      "period": "2025-Q3",
+      "year": 2025,
+      "quarter": 3,
+      "value": 4230.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Barajas",
+      "districtCode": "28079_D21",
+      "period": "2025-Q4",
+      "year": 2025,
+      "quarter": 4,
+      "value": 4380.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Barajas",
+      "districtCode": "28079_D21",
+      "period": "2026-Q1",
+      "year": 2026,
+      "quarter": 1,
+      "value": 4638.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Barajas",
+      "districtCode": "28079_D21",
+      "period": "2026-Q2",
+      "year": 2026,
+      "quarter": 2,
+      "value": 4737.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Barajas",
+      "districtCode": "28079_D21",
+      "period": "2026-Q3",
+      "year": 2026,
+      "quarter": 3,
+      "value": 4764.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Carabanchel",
+      "districtCode": "28079_D11",
+      "period": "2022-Q1",
+      "year": 2022,
+      "quarter": 1,
+      "value": 2158.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Carabanchel",
+      "districtCode": "28079_D11",
+      "period": "2022-Q2",
+      "year": 2022,
+      "quarter": 2,
+      "value": 2221.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Carabanchel",
+      "districtCode": "28079_D11",
+      "period": "2022-Q3",
+      "year": 2022,
+      "quarter": 3,
+      "value": 2283.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Carabanchel",
+      "districtCode": "28079_D11",
+      "period": "2022-Q4",
+      "year": 2022,
+      "quarter": 4,
+      "value": 2256.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Carabanchel",
+      "districtCode": "28079_D11",
+      "period": "2023-Q1",
+      "year": 2023,
+      "quarter": 1,
+      "value": 2266.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Carabanchel",
+      "districtCode": "28079_D11",
+      "period": "2023-Q2",
+      "year": 2023,
+      "quarter": 2,
+      "value": 2281.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Carabanchel",
+      "districtCode": "28079_D11",
+      "period": "2023-Q3",
+      "year": 2023,
+      "quarter": 3,
+      "value": 2294.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Carabanchel",
+      "districtCode": "28079_D11",
+      "period": "2023-Q4",
+      "year": 2023,
+      "quarter": 4,
+      "value": 2369.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Carabanchel",
+      "districtCode": "28079_D11",
+      "period": "2024-Q1",
+      "year": 2024,
+      "quarter": 1,
+      "value": 2414.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Carabanchel",
+      "districtCode": "28079_D11",
+      "period": "2024-Q2",
+      "year": 2024,
+      "quarter": 2,
+      "value": 2544.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Carabanchel",
+      "districtCode": "28079_D11",
+      "period": "2024-Q3",
+      "year": 2024,
+      "quarter": 3,
+      "value": 2634.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Carabanchel",
+      "districtCode": "28079_D11",
+      "period": "2024-Q4",
+      "year": 2024,
+      "quarter": 4,
+      "value": 2721.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Carabanchel",
+      "districtCode": "28079_D11",
+      "period": "2025-Q1",
+      "year": 2025,
+      "quarter": 1,
+      "value": 2848.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Carabanchel",
+      "districtCode": "28079_D11",
+      "period": "2025-Q2",
+      "year": 2025,
+      "quarter": 2,
+      "value": 3031.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Carabanchel",
+      "districtCode": "28079_D11",
+      "period": "2025-Q3",
+      "year": 2025,
+      "quarter": 3,
+      "value": 3202.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Carabanchel",
+      "districtCode": "28079_D11",
+      "period": "2025-Q4",
+      "year": 2025,
+      "quarter": 4,
+      "value": 3271.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Carabanchel",
+      "districtCode": "28079_D11",
+      "period": "2026-Q1",
+      "year": 2026,
+      "quarter": 1,
+      "value": 3396.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Carabanchel",
+      "districtCode": "28079_D11",
+      "period": "2026-Q2",
+      "year": 2026,
+      "quarter": 2,
+      "value": 3497.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Carabanchel",
+      "districtCode": "28079_D11",
+      "period": "2026-Q3",
+      "year": 2026,
+      "quarter": 3,
+      "value": 3515.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Centro",
+      "districtCode": "28079_D01",
+      "period": "2022-Q1",
+      "year": 2022,
+      "quarter": 1,
+      "value": 4929.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Centro",
+      "districtCode": "28079_D01",
+      "period": "2022-Q2",
+      "year": 2022,
+      "quarter": 2,
+      "value": 5054.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Centro",
+      "districtCode": "28079_D01",
+      "period": "2022-Q3",
+      "year": 2022,
+      "quarter": 3,
+      "value": 5167.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Centro",
+      "districtCode": "28079_D01",
+      "period": "2022-Q4",
+      "year": 2022,
+      "quarter": 4,
+      "value": 5234.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Centro",
+      "districtCode": "28079_D01",
+      "period": "2023-Q1",
+      "year": 2023,
+      "quarter": 1,
+      "value": 5120.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Centro",
+      "districtCode": "28079_D01",
+      "period": "2023-Q2",
+      "year": 2023,
+      "quarter": 2,
+      "value": 5244.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Centro",
+      "districtCode": "28079_D01",
+      "period": "2023-Q3",
+      "year": 2023,
+      "quarter": 3,
+      "value": 5448.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Centro",
+      "districtCode": "28079_D01",
+      "period": "2023-Q4",
+      "year": 2023,
+      "quarter": 4,
+      "value": 5425.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Centro",
+      "districtCode": "28079_D01",
+      "period": "2024-Q1",
+      "year": 2024,
+      "quarter": 1,
+      "value": 5603.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Centro",
+      "districtCode": "28079_D01",
+      "period": "2024-Q2",
+      "year": 2024,
+      "quarter": 2,
+      "value": 5751.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Centro",
+      "districtCode": "28079_D01",
+      "period": "2024-Q3",
+      "year": 2024,
+      "quarter": 3,
+      "value": 5868.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Centro",
+      "districtCode": "28079_D01",
+      "period": "2024-Q4",
+      "year": 2024,
+      "quarter": 4,
+      "value": 6013.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Centro",
+      "districtCode": "28079_D01",
+      "period": "2025-Q1",
+      "year": 2025,
+      "quarter": 1,
+      "value": 6185.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Centro",
+      "districtCode": "28079_D01",
+      "period": "2025-Q2",
+      "year": 2025,
+      "quarter": 2,
+      "value": 6392.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Centro",
+      "districtCode": "28079_D01",
+      "period": "2025-Q3",
+      "year": 2025,
+      "quarter": 3,
+      "value": 6608.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Centro",
+      "districtCode": "28079_D01",
+      "period": "2025-Q4",
+      "year": 2025,
+      "quarter": 4,
+      "value": 6622.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Centro",
+      "districtCode": "28079_D01",
+      "period": "2026-Q1",
+      "year": 2026,
+      "quarter": 1,
+      "value": 6687.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Centro",
+      "districtCode": "28079_D01",
+      "period": "2026-Q2",
+      "year": 2026,
+      "quarter": 2,
+      "value": 6638.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Centro",
+      "districtCode": "28079_D01",
+      "period": "2026-Q3",
+      "year": 2026,
+      "quarter": 3,
+      "value": 6867.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Chamartín",
+      "districtCode": "28079_D05",
+      "period": "2022-Q1",
+      "year": 2022,
+      "quarter": 1,
+      "value": 4907.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Chamartín",
+      "districtCode": "28079_D05",
+      "period": "2022-Q2",
+      "year": 2022,
+      "quarter": 2,
+      "value": 5024.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Chamartín",
+      "districtCode": "28079_D05",
+      "period": "2022-Q3",
+      "year": 2022,
+      "quarter": 3,
+      "value": 5149.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Chamartín",
+      "districtCode": "28079_D05",
+      "period": "2022-Q4",
+      "year": 2022,
+      "quarter": 4,
+      "value": 5191.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Chamartín",
+      "districtCode": "28079_D05",
+      "period": "2023-Q1",
+      "year": 2023,
+      "quarter": 1,
+      "value": 5179.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Chamartín",
+      "districtCode": "28079_D05",
+      "period": "2023-Q2",
+      "year": 2023,
+      "quarter": 2,
+      "value": 5232.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Chamartín",
+      "districtCode": "28079_D05",
+      "period": "2023-Q3",
+      "year": 2023,
+      "quarter": 3,
+      "value": 5412.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Chamartín",
+      "districtCode": "28079_D05",
+      "period": "2023-Q4",
+      "year": 2023,
+      "quarter": 4,
+      "value": 5325.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Chamartín",
+      "districtCode": "28079_D05",
+      "period": "2024-Q1",
+      "year": 2024,
+      "quarter": 1,
+      "value": 5442.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Chamartín",
+      "districtCode": "28079_D05",
+      "period": "2024-Q2",
+      "year": 2024,
+      "quarter": 2,
+      "value": 5700.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Chamartín",
+      "districtCode": "28079_D05",
+      "period": "2024-Q3",
+      "year": 2024,
+      "quarter": 3,
+      "value": 5970.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Chamartín",
+      "districtCode": "28079_D05",
+      "period": "2024-Q4",
+      "year": 2024,
+      "quarter": 4,
+      "value": 6130.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Chamartín",
+      "districtCode": "28079_D05",
+      "period": "2025-Q1",
+      "year": 2025,
+      "quarter": 1,
+      "value": 6513.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Chamartín",
+      "districtCode": "28079_D05",
+      "period": "2025-Q2",
+      "year": 2025,
+      "quarter": 2,
+      "value": 6772.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Chamartín",
+      "districtCode": "28079_D05",
+      "period": "2025-Q3",
+      "year": 2025,
+      "quarter": 3,
+      "value": 7092.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Chamartín",
+      "districtCode": "28079_D05",
+      "period": "2025-Q4",
+      "year": 2025,
+      "quarter": 4,
+      "value": 7130.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Chamartín",
+      "districtCode": "28079_D05",
+      "period": "2026-Q1",
+      "year": 2026,
+      "quarter": 1,
+      "value": 7254.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Chamartín",
+      "districtCode": "28079_D05",
+      "period": "2026-Q2",
+      "year": 2026,
+      "quarter": 2,
+      "value": 7472.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Chamartín",
+      "districtCode": "28079_D05",
+      "period": "2026-Q3",
+      "year": 2026,
+      "quarter": 3,
+      "value": 7580.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Chamberí",
+      "districtCode": "28079_D07",
+      "period": "2022-Q1",
+      "year": 2022,
+      "quarter": 1,
+      "value": 5137.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Chamberí",
+      "districtCode": "28079_D07",
+      "period": "2022-Q2",
+      "year": 2022,
+      "quarter": 2,
+      "value": 5259.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Chamberí",
+      "districtCode": "28079_D07",
+      "period": "2022-Q3",
+      "year": 2022,
+      "quarter": 3,
+      "value": 5456.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Chamberí",
+      "districtCode": "28079_D07",
+      "period": "2022-Q4",
+      "year": 2022,
+      "quarter": 4,
+      "value": 5560.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Chamberí",
+      "districtCode": "28079_D07",
+      "period": "2023-Q1",
+      "year": 2023,
+      "quarter": 1,
+      "value": 5561.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Chamberí",
+      "districtCode": "28079_D07",
+      "period": "2023-Q2",
+      "year": 2023,
+      "quarter": 2,
+      "value": 5825.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Chamberí",
+      "districtCode": "28079_D07",
+      "period": "2023-Q3",
+      "year": 2023,
+      "quarter": 3,
+      "value": 5966.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Chamberí",
+      "districtCode": "28079_D07",
+      "period": "2023-Q4",
+      "year": 2023,
+      "quarter": 4,
+      "value": 5932.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Chamberí",
+      "districtCode": "28079_D07",
+      "period": "2024-Q1",
+      "year": 2024,
+      "quarter": 1,
+      "value": 6003.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Chamberí",
+      "districtCode": "28079_D07",
+      "period": "2024-Q2",
+      "year": 2024,
+      "quarter": 2,
+      "value": 6282.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Chamberí",
+      "districtCode": "28079_D07",
+      "period": "2024-Q3",
+      "year": 2024,
+      "quarter": 3,
+      "value": 6567.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Chamberí",
+      "districtCode": "28079_D07",
+      "period": "2024-Q4",
+      "year": 2024,
+      "quarter": 4,
+      "value": 6681.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Chamberí",
+      "districtCode": "28079_D07",
+      "period": "2025-Q1",
+      "year": 2025,
+      "quarter": 1,
+      "value": 7158.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Chamberí",
+      "districtCode": "28079_D07",
+      "period": "2025-Q2",
+      "year": 2025,
+      "quarter": 2,
+      "value": 7519.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Chamberí",
+      "districtCode": "28079_D07",
+      "period": "2025-Q3",
+      "year": 2025,
+      "quarter": 3,
+      "value": 7755.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Chamberí",
+      "districtCode": "28079_D07",
+      "period": "2025-Q4",
+      "year": 2025,
+      "quarter": 4,
+      "value": 7834.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Chamberí",
+      "districtCode": "28079_D07",
+      "period": "2026-Q1",
+      "year": 2026,
+      "quarter": 1,
+      "value": 7976.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Chamberí",
+      "districtCode": "28079_D07",
+      "period": "2026-Q2",
+      "year": 2026,
+      "quarter": 2,
+      "value": 8149.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Chamberí",
+      "districtCode": "28079_D07",
+      "period": "2026-Q3",
+      "year": 2026,
+      "quarter": 3,
+      "value": 8378.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Ciudad Lineal",
+      "districtCode": "28079_D15",
+      "period": "2022-Q1",
+      "year": 2022,
+      "quarter": 1,
+      "value": 3018.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Ciudad Lineal",
+      "districtCode": "28079_D15",
+      "period": "2022-Q2",
+      "year": 2022,
+      "quarter": 2,
+      "value": 3102.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Ciudad Lineal",
+      "districtCode": "28079_D15",
+      "period": "2022-Q3",
+      "year": 2022,
+      "quarter": 3,
+      "value": 3193.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Ciudad Lineal",
+      "districtCode": "28079_D15",
+      "period": "2022-Q4",
+      "year": 2022,
+      "quarter": 4,
+      "value": 3181.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Ciudad Lineal",
+      "districtCode": "28079_D15",
+      "period": "2023-Q1",
+      "year": 2023,
+      "quarter": 1,
+      "value": 3199.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Ciudad Lineal",
+      "districtCode": "28079_D15",
+      "period": "2023-Q2",
+      "year": 2023,
+      "quarter": 2,
+      "value": 3213.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Ciudad Lineal",
+      "districtCode": "28079_D15",
+      "period": "2023-Q3",
+      "year": 2023,
+      "quarter": 3,
+      "value": 3287.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Ciudad Lineal",
+      "districtCode": "28079_D15",
+      "period": "2023-Q4",
+      "year": 2023,
+      "quarter": 4,
+      "value": 3315.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Ciudad Lineal",
+      "districtCode": "28079_D15",
+      "period": "2024-Q1",
+      "year": 2024,
+      "quarter": 1,
+      "value": 3392.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Ciudad Lineal",
+      "districtCode": "28079_D15",
+      "period": "2024-Q2",
+      "year": 2024,
+      "quarter": 2,
+      "value": 3505.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Ciudad Lineal",
+      "districtCode": "28079_D15",
+      "period": "2024-Q3",
+      "year": 2024,
+      "quarter": 3,
+      "value": 3623.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Ciudad Lineal",
+      "districtCode": "28079_D15",
+      "period": "2024-Q4",
+      "year": 2024,
+      "quarter": 4,
+      "value": 3759.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Ciudad Lineal",
+      "districtCode": "28079_D15",
+      "period": "2025-Q1",
+      "year": 2025,
+      "quarter": 1,
+      "value": 3918.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Ciudad Lineal",
+      "districtCode": "28079_D15",
+      "period": "2025-Q2",
+      "year": 2025,
+      "quarter": 2,
+      "value": 4208.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Ciudad Lineal",
+      "districtCode": "28079_D15",
+      "period": "2025-Q3",
+      "year": 2025,
+      "quarter": 3,
+      "value": 4317.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Ciudad Lineal",
+      "districtCode": "28079_D15",
+      "period": "2025-Q4",
+      "year": 2025,
+      "quarter": 4,
+      "value": 4428.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Ciudad Lineal",
+      "districtCode": "28079_D15",
+      "period": "2026-Q1",
+      "year": 2026,
+      "quarter": 1,
+      "value": 4731.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Ciudad Lineal",
+      "districtCode": "28079_D15",
+      "period": "2026-Q2",
+      "year": 2026,
+      "quarter": 2,
+      "value": 4905.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Ciudad Lineal",
+      "districtCode": "28079_D15",
+      "period": "2026-Q3",
+      "year": 2026,
+      "quarter": 3,
+      "value": 4946.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Fuencarral-El Pardo",
+      "districtCode": "28079_D08",
+      "period": "2022-Q1",
+      "year": 2022,
+      "quarter": 1,
+      "value": 3534.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Fuencarral-El Pardo",
+      "districtCode": "28079_D08",
+      "period": "2022-Q2",
+      "year": 2022,
+      "quarter": 2,
+      "value": 3583.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Fuencarral-El Pardo",
+      "districtCode": "28079_D08",
+      "period": "2022-Q3",
+      "year": 2022,
+      "quarter": 3,
+      "value": 3668.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Fuencarral-El Pardo",
+      "districtCode": "28079_D08",
+      "period": "2022-Q4",
+      "year": 2022,
+      "quarter": 4,
+      "value": 3652.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Fuencarral-El Pardo",
+      "districtCode": "28079_D08",
+      "period": "2023-Q1",
+      "year": 2023,
+      "quarter": 1,
+      "value": 3658.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Fuencarral-El Pardo",
+      "districtCode": "28079_D08",
+      "period": "2023-Q2",
+      "year": 2023,
+      "quarter": 2,
+      "value": 3691.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Fuencarral-El Pardo",
+      "districtCode": "28079_D08",
+      "period": "2023-Q3",
+      "year": 2023,
+      "quarter": 3,
+      "value": 3762.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Fuencarral-El Pardo",
+      "districtCode": "28079_D08",
+      "period": "2023-Q4",
+      "year": 2023,
+      "quarter": 4,
+      "value": 3755.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Fuencarral-El Pardo",
+      "districtCode": "28079_D08",
+      "period": "2024-Q1",
+      "year": 2024,
+      "quarter": 1,
+      "value": 3809.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Fuencarral-El Pardo",
+      "districtCode": "28079_D08",
+      "period": "2024-Q2",
+      "year": 2024,
+      "quarter": 2,
+      "value": 3944.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Fuencarral-El Pardo",
+      "districtCode": "28079_D08",
+      "period": "2024-Q3",
+      "year": 2024,
+      "quarter": 3,
+      "value": 4043.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Fuencarral-El Pardo",
+      "districtCode": "28079_D08",
+      "period": "2024-Q4",
+      "year": 2024,
+      "quarter": 4,
+      "value": 4171.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Fuencarral-El Pardo",
+      "districtCode": "28079_D08",
+      "period": "2025-Q1",
+      "year": 2025,
+      "quarter": 1,
+      "value": 4373.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Fuencarral-El Pardo",
+      "districtCode": "28079_D08",
+      "period": "2025-Q2",
+      "year": 2025,
+      "quarter": 2,
+      "value": 4673.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Fuencarral-El Pardo",
+      "districtCode": "28079_D08",
+      "period": "2025-Q3",
+      "year": 2025,
+      "quarter": 3,
+      "value": 4850.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Fuencarral-El Pardo",
+      "districtCode": "28079_D08",
+      "period": "2025-Q4",
+      "year": 2025,
+      "quarter": 4,
+      "value": 5013.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Fuencarral-El Pardo",
+      "districtCode": "28079_D08",
+      "period": "2026-Q1",
+      "year": 2026,
+      "quarter": 1,
+      "value": 5206.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Fuencarral-El Pardo",
+      "districtCode": "28079_D08",
+      "period": "2026-Q2",
+      "year": 2026,
+      "quarter": 2,
+      "value": 5338.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Fuencarral-El Pardo",
+      "districtCode": "28079_D08",
+      "period": "2026-Q3",
+      "year": 2026,
+      "quarter": 3,
+      "value": 5364.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Hortaleza",
+      "districtCode": "28079_D16",
+      "period": "2022-Q1",
+      "year": 2022,
+      "quarter": 1,
+      "value": 3631.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Hortaleza",
+      "districtCode": "28079_D16",
+      "period": "2022-Q2",
+      "year": 2022,
+      "quarter": 2,
+      "value": 3695.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Hortaleza",
+      "districtCode": "28079_D16",
+      "period": "2022-Q3",
+      "year": 2022,
+      "quarter": 3,
+      "value": 3771.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Hortaleza",
+      "districtCode": "28079_D16",
+      "period": "2022-Q4",
+      "year": 2022,
+      "quarter": 4,
+      "value": 3773.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Hortaleza",
+      "districtCode": "28079_D16",
+      "period": "2023-Q1",
+      "year": 2023,
+      "quarter": 1,
+      "value": 3782.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Hortaleza",
+      "districtCode": "28079_D16",
+      "period": "2023-Q2",
+      "year": 2023,
+      "quarter": 2,
+      "value": 3758.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Hortaleza",
+      "districtCode": "28079_D16",
+      "period": "2023-Q3",
+      "year": 2023,
+      "quarter": 3,
+      "value": 3818.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Hortaleza",
+      "districtCode": "28079_D16",
+      "period": "2023-Q4",
+      "year": 2023,
+      "quarter": 4,
+      "value": 3824.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Hortaleza",
+      "districtCode": "28079_D16",
+      "period": "2024-Q1",
+      "year": 2024,
+      "quarter": 1,
+      "value": 3897.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Hortaleza",
+      "districtCode": "28079_D16",
+      "period": "2024-Q2",
+      "year": 2024,
+      "quarter": 2,
+      "value": 4075.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Hortaleza",
+      "districtCode": "28079_D16",
+      "period": "2024-Q3",
+      "year": 2024,
+      "quarter": 3,
+      "value": 4175.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Hortaleza",
+      "districtCode": "28079_D16",
+      "period": "2024-Q4",
+      "year": 2024,
+      "quarter": 4,
+      "value": 4290.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Hortaleza",
+      "districtCode": "28079_D16",
+      "period": "2025-Q1",
+      "year": 2025,
+      "quarter": 1,
+      "value": 4451.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Hortaleza",
+      "districtCode": "28079_D16",
+      "period": "2025-Q2",
+      "year": 2025,
+      "quarter": 2,
+      "value": 4722.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Hortaleza",
+      "districtCode": "28079_D16",
+      "period": "2025-Q3",
+      "year": 2025,
+      "quarter": 3,
+      "value": 4876.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Hortaleza",
+      "districtCode": "28079_D16",
+      "period": "2025-Q4",
+      "year": 2025,
+      "quarter": 4,
+      "value": 4997.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Hortaleza",
+      "districtCode": "28079_D16",
+      "period": "2026-Q1",
+      "year": 2026,
+      "quarter": 1,
+      "value": 5170.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Hortaleza",
+      "districtCode": "28079_D16",
+      "period": "2026-Q2",
+      "year": 2026,
+      "quarter": 2,
+      "value": 5281.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Hortaleza",
+      "districtCode": "28079_D16",
+      "period": "2026-Q3",
+      "year": 2026,
+      "quarter": 3,
+      "value": 5304.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Latina",
+      "districtCode": "28079_D10",
+      "period": "2022-Q1",
+      "year": 2022,
+      "quarter": 1,
+      "value": 2211.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Latina",
+      "districtCode": "28079_D10",
+      "period": "2022-Q2",
+      "year": 2022,
+      "quarter": 2,
+      "value": 2277.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Latina",
+      "districtCode": "28079_D10",
+      "period": "2022-Q3",
+      "year": 2022,
+      "quarter": 3,
+      "value": 2348.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Latina",
+      "districtCode": "28079_D10",
+      "period": "2022-Q4",
+      "year": 2022,
+      "quarter": 4,
+      "value": 2323.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Latina",
+      "districtCode": "28079_D10",
+      "period": "2023-Q1",
+      "year": 2023,
+      "quarter": 1,
+      "value": 2343.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Latina",
+      "districtCode": "28079_D10",
+      "period": "2023-Q2",
+      "year": 2023,
+      "quarter": 2,
+      "value": 2354.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Latina",
+      "districtCode": "28079_D10",
+      "period": "2023-Q3",
+      "year": 2023,
+      "quarter": 3,
+      "value": 2386.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Latina",
+      "districtCode": "28079_D10",
+      "period": "2023-Q4",
+      "year": 2023,
+      "quarter": 4,
+      "value": 2416.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Latina",
+      "districtCode": "28079_D10",
+      "period": "2024-Q1",
+      "year": 2024,
+      "quarter": 1,
+      "value": 2458.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Latina",
+      "districtCode": "28079_D10",
+      "period": "2024-Q2",
+      "year": 2024,
+      "quarter": 2,
+      "value": 2573.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Latina",
+      "districtCode": "28079_D10",
+      "period": "2024-Q3",
+      "year": 2024,
+      "quarter": 3,
+      "value": 2667.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Latina",
+      "districtCode": "28079_D10",
+      "period": "2024-Q4",
+      "year": 2024,
+      "quarter": 4,
+      "value": 2827.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Latina",
+      "districtCode": "28079_D10",
+      "period": "2025-Q1",
+      "year": 2025,
+      "quarter": 1,
+      "value": 2958.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Latina",
+      "districtCode": "28079_D10",
+      "period": "2025-Q2",
+      "year": 2025,
+      "quarter": 2,
+      "value": 3199.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Latina",
+      "districtCode": "28079_D10",
+      "period": "2025-Q3",
+      "year": 2025,
+      "quarter": 3,
+      "value": 3313.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Latina",
+      "districtCode": "28079_D10",
+      "period": "2025-Q4",
+      "year": 2025,
+      "quarter": 4,
+      "value": 3384.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Latina",
+      "districtCode": "28079_D10",
+      "period": "2026-Q1",
+      "year": 2026,
+      "quarter": 1,
+      "value": 3545.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Latina",
+      "districtCode": "28079_D10",
+      "period": "2026-Q2",
+      "year": 2026,
+      "quarter": 2,
+      "value": 3665.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Latina",
+      "districtCode": "28079_D10",
+      "period": "2026-Q3",
+      "year": 2026,
+      "quarter": 3,
+      "value": 3682.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Moncloa-Aravaca",
+      "districtCode": "28079_D09",
+      "period": "2022-Q1",
+      "year": 2022,
+      "quarter": 1,
+      "value": 4030.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Moncloa-Aravaca",
+      "districtCode": "28079_D09",
+      "period": "2022-Q2",
+      "year": 2022,
+      "quarter": 2,
+      "value": 4118.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Moncloa-Aravaca",
+      "districtCode": "28079_D09",
+      "period": "2022-Q3",
+      "year": 2022,
+      "quarter": 3,
+      "value": 4187.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Moncloa-Aravaca",
+      "districtCode": "28079_D09",
+      "period": "2022-Q4",
+      "year": 2022,
+      "quarter": 4,
+      "value": 4187.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Moncloa-Aravaca",
+      "districtCode": "28079_D09",
+      "period": "2023-Q1",
+      "year": 2023,
+      "quarter": 1,
+      "value": 4260.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Moncloa-Aravaca",
+      "districtCode": "28079_D09",
+      "period": "2023-Q2",
+      "year": 2023,
+      "quarter": 2,
+      "value": 4287.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Moncloa-Aravaca",
+      "districtCode": "28079_D09",
+      "period": "2023-Q3",
+      "year": 2023,
+      "quarter": 3,
+      "value": 4504.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Moncloa-Aravaca",
+      "districtCode": "28079_D09",
+      "period": "2023-Q4",
+      "year": 2023,
+      "quarter": 4,
+      "value": 4546.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Moncloa-Aravaca",
+      "districtCode": "28079_D09",
+      "period": "2024-Q1",
+      "year": 2024,
+      "quarter": 1,
+      "value": 4485.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Moncloa-Aravaca",
+      "districtCode": "28079_D09",
+      "period": "2024-Q2",
+      "year": 2024,
+      "quarter": 2,
+      "value": 4757.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Moncloa-Aravaca",
+      "districtCode": "28079_D09",
+      "period": "2024-Q3",
+      "year": 2024,
+      "quarter": 3,
+      "value": 4866.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Moncloa-Aravaca",
+      "districtCode": "28079_D09",
+      "period": "2024-Q4",
+      "year": 2024,
+      "quarter": 4,
+      "value": 4957.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Moncloa-Aravaca",
+      "districtCode": "28079_D09",
+      "period": "2025-Q1",
+      "year": 2025,
+      "quarter": 1,
+      "value": 5300.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Moncloa-Aravaca",
+      "districtCode": "28079_D09",
+      "period": "2025-Q2",
+      "year": 2025,
+      "quarter": 2,
+      "value": 5467.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Moncloa-Aravaca",
+      "districtCode": "28079_D09",
+      "period": "2025-Q3",
+      "year": 2025,
+      "quarter": 3,
+      "value": 5619.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Moncloa-Aravaca",
+      "districtCode": "28079_D09",
+      "period": "2025-Q4",
+      "year": 2025,
+      "quarter": 4,
+      "value": 5820.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Moncloa-Aravaca",
+      "districtCode": "28079_D09",
+      "period": "2026-Q1",
+      "year": 2026,
+      "quarter": 1,
+      "value": 6017.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Moncloa-Aravaca",
+      "districtCode": "28079_D09",
+      "period": "2026-Q2",
+      "year": 2026,
+      "quarter": 2,
+      "value": 6171.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Moncloa-Aravaca",
+      "districtCode": "28079_D09",
+      "period": "2026-Q3",
+      "year": 2026,
+      "quarter": 3,
+      "value": 6265.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Moratalaz",
+      "districtCode": "28079_D14",
+      "period": "2022-Q1",
+      "year": 2022,
+      "quarter": 1,
+      "value": 2545.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Moratalaz",
+      "districtCode": "28079_D14",
+      "period": "2022-Q2",
+      "year": 2022,
+      "quarter": 2,
+      "value": 2613.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Moratalaz",
+      "districtCode": "28079_D14",
+      "period": "2022-Q3",
+      "year": 2022,
+      "quarter": 3,
+      "value": 2694.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Moratalaz",
+      "districtCode": "28079_D14",
+      "period": "2022-Q4",
+      "year": 2022,
+      "quarter": 4,
+      "value": 2659.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Moratalaz",
+      "districtCode": "28079_D14",
+      "period": "2023-Q1",
+      "year": 2023,
+      "quarter": 1,
+      "value": 2676.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Moratalaz",
+      "districtCode": "28079_D14",
+      "period": "2023-Q2",
+      "year": 2023,
+      "quarter": 2,
+      "value": 2668.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Moratalaz",
+      "districtCode": "28079_D14",
+      "period": "2023-Q3",
+      "year": 2023,
+      "quarter": 3,
+      "value": 2735.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Moratalaz",
+      "districtCode": "28079_D14",
+      "period": "2023-Q4",
+      "year": 2023,
+      "quarter": 4,
+      "value": 2771.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Moratalaz",
+      "districtCode": "28079_D14",
+      "period": "2024-Q1",
+      "year": 2024,
+      "quarter": 1,
+      "value": 2814.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Moratalaz",
+      "districtCode": "28079_D14",
+      "period": "2024-Q2",
+      "year": 2024,
+      "quarter": 2,
+      "value": 2932.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Moratalaz",
+      "districtCode": "28079_D14",
+      "period": "2024-Q3",
+      "year": 2024,
+      "quarter": 3,
+      "value": 3044.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Moratalaz",
+      "districtCode": "28079_D14",
+      "period": "2024-Q4",
+      "year": 2024,
+      "quarter": 4,
+      "value": 3140.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Moratalaz",
+      "districtCode": "28079_D14",
+      "period": "2025-Q1",
+      "year": 2025,
+      "quarter": 1,
+      "value": 3415.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Moratalaz",
+      "districtCode": "28079_D14",
+      "period": "2025-Q2",
+      "year": 2025,
+      "quarter": 2,
+      "value": 3622.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Moratalaz",
+      "districtCode": "28079_D14",
+      "period": "2025-Q3",
+      "year": 2025,
+      "quarter": 3,
+      "value": 3787.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Moratalaz",
+      "districtCode": "28079_D14",
+      "period": "2025-Q4",
+      "year": 2025,
+      "quarter": 4,
+      "value": 3845.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Moratalaz",
+      "districtCode": "28079_D14",
+      "period": "2026-Q1",
+      "year": 2026,
+      "quarter": 1,
+      "value": 4044.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Moratalaz",
+      "districtCode": "28079_D14",
+      "period": "2026-Q2",
+      "year": 2026,
+      "quarter": 2,
+      "value": 4204.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Moratalaz",
+      "districtCode": "28079_D14",
+      "period": "2026-Q3",
+      "year": 2026,
+      "quarter": 3,
+      "value": 4204.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Puente de Vallecas",
+      "districtCode": "28079_D13",
+      "period": "2022-Q1",
+      "year": 2022,
+      "quarter": 1,
+      "value": 1843.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Puente de Vallecas",
+      "districtCode": "28079_D13",
+      "period": "2022-Q2",
+      "year": 2022,
+      "quarter": 2,
+      "value": 1886.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Puente de Vallecas",
+      "districtCode": "28079_D13",
+      "period": "2022-Q3",
+      "year": 2022,
+      "quarter": 3,
+      "value": 1933.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Puente de Vallecas",
+      "districtCode": "28079_D13",
+      "period": "2022-Q4",
+      "year": 2022,
+      "quarter": 4,
+      "value": 1924.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Puente de Vallecas",
+      "districtCode": "28079_D13",
+      "period": "2023-Q1",
+      "year": 2023,
+      "quarter": 1,
+      "value": 1931.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Puente de Vallecas",
+      "districtCode": "28079_D13",
+      "period": "2023-Q2",
+      "year": 2023,
+      "quarter": 2,
+      "value": 1962.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Puente de Vallecas",
+      "districtCode": "28079_D13",
+      "period": "2023-Q3",
+      "year": 2023,
+      "quarter": 3,
+      "value": 1996.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Puente de Vallecas",
+      "districtCode": "28079_D13",
+      "period": "2023-Q4",
+      "year": 2023,
+      "quarter": 4,
+      "value": 2016.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Puente de Vallecas",
+      "districtCode": "28079_D13",
+      "period": "2024-Q1",
+      "year": 2024,
+      "quarter": 1,
+      "value": 2060.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Puente de Vallecas",
+      "districtCode": "28079_D13",
+      "period": "2024-Q2",
+      "year": 2024,
+      "quarter": 2,
+      "value": 2183.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Puente de Vallecas",
+      "districtCode": "28079_D13",
+      "period": "2024-Q3",
+      "year": 2024,
+      "quarter": 3,
+      "value": 2239.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Puente de Vallecas",
+      "districtCode": "28079_D13",
+      "period": "2024-Q4",
+      "year": 2024,
+      "quarter": 4,
+      "value": 2283.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Puente de Vallecas",
+      "districtCode": "28079_D13",
+      "period": "2025-Q1",
+      "year": 2025,
+      "quarter": 1,
+      "value": 2431.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Puente de Vallecas",
+      "districtCode": "28079_D13",
+      "period": "2025-Q2",
+      "year": 2025,
+      "quarter": 2,
+      "value": 2575.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Puente de Vallecas",
+      "districtCode": "28079_D13",
+      "period": "2025-Q3",
+      "year": 2025,
+      "quarter": 3,
+      "value": 2707.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Puente de Vallecas",
+      "districtCode": "28079_D13",
+      "period": "2025-Q4",
+      "year": 2025,
+      "quarter": 4,
+      "value": 2800.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Puente de Vallecas",
+      "districtCode": "28079_D13",
+      "period": "2026-Q1",
+      "year": 2026,
+      "quarter": 1,
+      "value": 2922.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Puente de Vallecas",
+      "districtCode": "28079_D13",
+      "period": "2026-Q2",
+      "year": 2026,
+      "quarter": 2,
+      "value": 3028.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Puente de Vallecas",
+      "districtCode": "28079_D13",
+      "period": "2026-Q3",
+      "year": 2026,
+      "quarter": 3,
+      "value": 3080.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Retiro",
+      "districtCode": "28079_D03",
+      "period": "2022-Q1",
+      "year": 2022,
+      "quarter": 1,
+      "value": 4463.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Retiro",
+      "districtCode": "28079_D03",
+      "period": "2022-Q2",
+      "year": 2022,
+      "quarter": 2,
+      "value": 4585.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Retiro",
+      "districtCode": "28079_D03",
+      "period": "2022-Q3",
+      "year": 2022,
+      "quarter": 3,
+      "value": 4687.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Retiro",
+      "districtCode": "28079_D03",
+      "period": "2022-Q4",
+      "year": 2022,
+      "quarter": 4,
+      "value": 4746.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Retiro",
+      "districtCode": "28079_D03",
+      "period": "2023-Q1",
+      "year": 2023,
+      "quarter": 1,
+      "value": 4750.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Retiro",
+      "districtCode": "28079_D03",
+      "period": "2023-Q2",
+      "year": 2023,
+      "quarter": 2,
+      "value": 4837.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Retiro",
+      "districtCode": "28079_D03",
+      "period": "2023-Q3",
+      "year": 2023,
+      "quarter": 3,
+      "value": 4848.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Retiro",
+      "districtCode": "28079_D03",
+      "period": "2023-Q4",
+      "year": 2023,
+      "quarter": 4,
+      "value": 4914.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Retiro",
+      "districtCode": "28079_D03",
+      "period": "2024-Q1",
+      "year": 2024,
+      "quarter": 1,
+      "value": 4985.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Retiro",
+      "districtCode": "28079_D03",
+      "period": "2024-Q2",
+      "year": 2024,
+      "quarter": 2,
+      "value": 5163.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Retiro",
+      "districtCode": "28079_D03",
+      "period": "2024-Q3",
+      "year": 2024,
+      "quarter": 3,
+      "value": 5470.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Retiro",
+      "districtCode": "28079_D03",
+      "period": "2024-Q4",
+      "year": 2024,
+      "quarter": 4,
+      "value": 5606.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Retiro",
+      "districtCode": "28079_D03",
+      "period": "2025-Q1",
+      "year": 2025,
+      "quarter": 1,
+      "value": 5949.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Retiro",
+      "districtCode": "28079_D03",
+      "period": "2025-Q2",
+      "year": 2025,
+      "quarter": 2,
+      "value": 6370.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Retiro",
+      "districtCode": "28079_D03",
+      "period": "2025-Q3",
+      "year": 2025,
+      "quarter": 3,
+      "value": 6578.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Retiro",
+      "districtCode": "28079_D03",
+      "period": "2025-Q4",
+      "year": 2025,
+      "quarter": 4,
+      "value": 6745.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Retiro",
+      "districtCode": "28079_D03",
+      "period": "2026-Q1",
+      "year": 2026,
+      "quarter": 1,
+      "value": 6841.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Retiro",
+      "districtCode": "28079_D03",
+      "period": "2026-Q2",
+      "year": 2026,
+      "quarter": 2,
+      "value": 6886.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Retiro",
+      "districtCode": "28079_D03",
+      "period": "2026-Q3",
+      "year": 2026,
+      "quarter": 3,
+      "value": 7025.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Salamanca",
+      "districtCode": "28079_D04",
+      "period": "2022-Q1",
+      "year": 2022,
+      "quarter": 1,
+      "value": 6275.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Salamanca",
+      "districtCode": "28079_D04",
+      "period": "2022-Q2",
+      "year": 2022,
+      "quarter": 2,
+      "value": 6443.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Salamanca",
+      "districtCode": "28079_D04",
+      "period": "2022-Q3",
+      "year": 2022,
+      "quarter": 3,
+      "value": 6772.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Salamanca",
+      "districtCode": "28079_D04",
+      "period": "2022-Q4",
+      "year": 2022,
+      "quarter": 4,
+      "value": 6892.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Salamanca",
+      "districtCode": "28079_D04",
+      "period": "2023-Q1",
+      "year": 2023,
+      "quarter": 1,
+      "value": 6929.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Salamanca",
+      "districtCode": "28079_D04",
+      "period": "2023-Q2",
+      "year": 2023,
+      "quarter": 2,
+      "value": 7224.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Salamanca",
+      "districtCode": "28079_D04",
+      "period": "2023-Q3",
+      "year": 2023,
+      "quarter": 3,
+      "value": 7520.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Salamanca",
+      "districtCode": "28079_D04",
+      "period": "2023-Q4",
+      "year": 2023,
+      "quarter": 4,
+      "value": 7584.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Salamanca",
+      "districtCode": "28079_D04",
+      "period": "2024-Q1",
+      "year": 2024,
+      "quarter": 1,
+      "value": 7500.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Salamanca",
+      "districtCode": "28079_D04",
+      "period": "2024-Q2",
+      "year": 2024,
+      "quarter": 2,
+      "value": 7846.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Salamanca",
+      "districtCode": "28079_D04",
+      "period": "2024-Q3",
+      "year": 2024,
+      "quarter": 3,
+      "value": 8142.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Salamanca",
+      "districtCode": "28079_D04",
+      "period": "2024-Q4",
+      "year": 2024,
+      "quarter": 4,
+      "value": 8409.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Salamanca",
+      "districtCode": "28079_D04",
+      "period": "2025-Q1",
+      "year": 2025,
+      "quarter": 1,
+      "value": 8722.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Salamanca",
+      "districtCode": "28079_D04",
+      "period": "2025-Q2",
+      "year": 2025,
+      "quarter": 2,
+      "value": 8993.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Salamanca",
+      "districtCode": "28079_D04",
+      "period": "2025-Q3",
+      "year": 2025,
+      "quarter": 3,
+      "value": 9346.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Salamanca",
+      "districtCode": "28079_D04",
+      "period": "2025-Q4",
+      "year": 2025,
+      "quarter": 4,
+      "value": 9591.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Salamanca",
+      "districtCode": "28079_D04",
+      "period": "2026-Q1",
+      "year": 2026,
+      "quarter": 1,
+      "value": 9669.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Salamanca",
+      "districtCode": "28079_D04",
+      "period": "2026-Q2",
+      "year": 2026,
+      "quarter": 2,
+      "value": 9910.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Salamanca",
+      "districtCode": "28079_D04",
+      "period": "2026-Q3",
+      "year": 2026,
+      "quarter": 3,
+      "value": 10066.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "San Blas-Canillejas",
+      "districtCode": "28079_D20",
+      "period": "2022-Q1",
+      "year": 2022,
+      "quarter": 1,
+      "value": 2492.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "San Blas-Canillejas",
+      "districtCode": "28079_D20",
+      "period": "2022-Q2",
+      "year": 2022,
+      "quarter": 2,
+      "value": 2568.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "San Blas-Canillejas",
+      "districtCode": "28079_D20",
+      "period": "2022-Q3",
+      "year": 2022,
+      "quarter": 3,
+      "value": 2648.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "San Blas-Canillejas",
+      "districtCode": "28079_D20",
+      "period": "2022-Q4",
+      "year": 2022,
+      "quarter": 4,
+      "value": 2627.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "San Blas-Canillejas",
+      "districtCode": "28079_D20",
+      "period": "2023-Q1",
+      "year": 2023,
+      "quarter": 1,
+      "value": 2619.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "San Blas-Canillejas",
+      "districtCode": "28079_D20",
+      "period": "2023-Q2",
+      "year": 2023,
+      "quarter": 2,
+      "value": 2639.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "San Blas-Canillejas",
+      "districtCode": "28079_D20",
+      "period": "2023-Q3",
+      "year": 2023,
+      "quarter": 3,
+      "value": 2704.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "San Blas-Canillejas",
+      "districtCode": "28079_D20",
+      "period": "2023-Q4",
+      "year": 2023,
+      "quarter": 4,
+      "value": 2710.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "San Blas-Canillejas",
+      "districtCode": "28079_D20",
+      "period": "2024-Q1",
+      "year": 2024,
+      "quarter": 1,
+      "value": 2787.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "San Blas-Canillejas",
+      "districtCode": "28079_D20",
+      "period": "2024-Q2",
+      "year": 2024,
+      "quarter": 2,
+      "value": 2877.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "San Blas-Canillejas",
+      "districtCode": "28079_D20",
+      "period": "2024-Q3",
+      "year": 2024,
+      "quarter": 3,
+      "value": 2904.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "San Blas-Canillejas",
+      "districtCode": "28079_D20",
+      "period": "2024-Q4",
+      "year": 2024,
+      "quarter": 4,
+      "value": 3020.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "San Blas-Canillejas",
+      "districtCode": "28079_D20",
+      "period": "2025-Q1",
+      "year": 2025,
+      "quarter": 1,
+      "value": 3143.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "San Blas-Canillejas",
+      "districtCode": "28079_D20",
+      "period": "2025-Q2",
+      "year": 2025,
+      "quarter": 2,
+      "value": 3381.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "San Blas-Canillejas",
+      "districtCode": "28079_D20",
+      "period": "2025-Q3",
+      "year": 2025,
+      "quarter": 3,
+      "value": 3530.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "San Blas-Canillejas",
+      "districtCode": "28079_D20",
+      "period": "2025-Q4",
+      "year": 2025,
+      "quarter": 4,
+      "value": 3635.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "San Blas-Canillejas",
+      "districtCode": "28079_D20",
+      "period": "2026-Q1",
+      "year": 2026,
+      "quarter": 1,
+      "value": 3765.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "San Blas-Canillejas",
+      "districtCode": "28079_D20",
+      "period": "2026-Q2",
+      "year": 2026,
+      "quarter": 2,
+      "value": 3908.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "San Blas-Canillejas",
+      "districtCode": "28079_D20",
+      "period": "2026-Q3",
+      "year": 2026,
+      "quarter": 3,
+      "value": 3913.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Tetuán",
+      "districtCode": "28079_D06",
+      "period": "2022-Q1",
+      "year": 2022,
+      "quarter": 1,
+      "value": 3716.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Tetuán",
+      "districtCode": "28079_D06",
+      "period": "2022-Q2",
+      "year": 2022,
+      "quarter": 2,
+      "value": 3775.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Tetuán",
+      "districtCode": "28079_D06",
+      "period": "2022-Q3",
+      "year": 2022,
+      "quarter": 3,
+      "value": 3871.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Tetuán",
+      "districtCode": "28079_D06",
+      "period": "2022-Q4",
+      "year": 2022,
+      "quarter": 4,
+      "value": 3855.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Tetuán",
+      "districtCode": "28079_D06",
+      "period": "2023-Q1",
+      "year": 2023,
+      "quarter": 1,
+      "value": 3859.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Tetuán",
+      "districtCode": "28079_D06",
+      "period": "2023-Q2",
+      "year": 2023,
+      "quarter": 2,
+      "value": 3869.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Tetuán",
+      "districtCode": "28079_D06",
+      "period": "2023-Q3",
+      "year": 2023,
+      "quarter": 3,
+      "value": 3963.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Tetuán",
+      "districtCode": "28079_D06",
+      "period": "2023-Q4",
+      "year": 2023,
+      "quarter": 4,
+      "value": 4011.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Tetuán",
+      "districtCode": "28079_D06",
+      "period": "2024-Q1",
+      "year": 2024,
+      "quarter": 1,
+      "value": 4100.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Tetuán",
+      "districtCode": "28079_D06",
+      "period": "2024-Q2",
+      "year": 2024,
+      "quarter": 2,
+      "value": 4272.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Tetuán",
+      "districtCode": "28079_D06",
+      "period": "2024-Q3",
+      "year": 2024,
+      "quarter": 3,
+      "value": 4424.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Tetuán",
+      "districtCode": "28079_D06",
+      "period": "2024-Q4",
+      "year": 2024,
+      "quarter": 4,
+      "value": 4622.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Tetuán",
+      "districtCode": "28079_D06",
+      "period": "2025-Q1",
+      "year": 2025,
+      "quarter": 1,
+      "value": 4817.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Tetuán",
+      "districtCode": "28079_D06",
+      "period": "2025-Q2",
+      "year": 2025,
+      "quarter": 2,
+      "value": 5085.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Tetuán",
+      "districtCode": "28079_D06",
+      "period": "2025-Q3",
+      "year": 2025,
+      "quarter": 3,
+      "value": 5272.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Tetuán",
+      "districtCode": "28079_D06",
+      "period": "2025-Q4",
+      "year": 2025,
+      "quarter": 4,
+      "value": 5430.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Tetuán",
+      "districtCode": "28079_D06",
+      "period": "2026-Q1",
+      "year": 2026,
+      "quarter": 1,
+      "value": 5660.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Tetuán",
+      "districtCode": "28079_D06",
+      "period": "2026-Q2",
+      "year": 2026,
+      "quarter": 2,
+      "value": 5735.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Tetuán",
+      "districtCode": "28079_D06",
+      "period": "2026-Q3",
+      "year": 2026,
+      "quarter": 3,
+      "value": 5829.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Usera",
+      "districtCode": "28079_D12",
+      "period": "2022-Q1",
+      "year": 2022,
+      "quarter": 1,
+      "value": 1876.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Usera",
+      "districtCode": "28079_D12",
+      "period": "2022-Q2",
+      "year": 2022,
+      "quarter": 2,
+      "value": 1921.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Usera",
+      "districtCode": "28079_D12",
+      "period": "2022-Q3",
+      "year": 2022,
+      "quarter": 3,
+      "value": 1977.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Usera",
+      "districtCode": "28079_D12",
+      "period": "2022-Q4",
+      "year": 2022,
+      "quarter": 4,
+      "value": 1967.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Usera",
+      "districtCode": "28079_D12",
+      "period": "2023-Q1",
+      "year": 2023,
+      "quarter": 1,
+      "value": 1987.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Usera",
+      "districtCode": "28079_D12",
+      "period": "2023-Q2",
+      "year": 2023,
+      "quarter": 2,
+      "value": 2019.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Usera",
+      "districtCode": "28079_D12",
+      "period": "2023-Q3",
+      "year": 2023,
+      "quarter": 3,
+      "value": 2048.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Usera",
+      "districtCode": "28079_D12",
+      "period": "2023-Q4",
+      "year": 2023,
+      "quarter": 4,
+      "value": 2042.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Usera",
+      "districtCode": "28079_D12",
+      "period": "2024-Q1",
+      "year": 2024,
+      "quarter": 1,
+      "value": 2075.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Usera",
+      "districtCode": "28079_D12",
+      "period": "2024-Q2",
+      "year": 2024,
+      "quarter": 2,
+      "value": 2216.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Usera",
+      "districtCode": "28079_D12",
+      "period": "2024-Q3",
+      "year": 2024,
+      "quarter": 3,
+      "value": 2267.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Usera",
+      "districtCode": "28079_D12",
+      "period": "2024-Q4",
+      "year": 2024,
+      "quarter": 4,
+      "value": 2376.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Usera",
+      "districtCode": "28079_D12",
+      "period": "2025-Q1",
+      "year": 2025,
+      "quarter": 1,
+      "value": 2537.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Usera",
+      "districtCode": "28079_D12",
+      "period": "2025-Q2",
+      "year": 2025,
+      "quarter": 2,
+      "value": 2715.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Usera",
+      "districtCode": "28079_D12",
+      "period": "2025-Q3",
+      "year": 2025,
+      "quarter": 3,
+      "value": 2849.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Usera",
+      "districtCode": "28079_D12",
+      "period": "2025-Q4",
+      "year": 2025,
+      "quarter": 4,
+      "value": 2905.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Usera",
+      "districtCode": "28079_D12",
+      "period": "2026-Q1",
+      "year": 2026,
+      "quarter": 1,
+      "value": 2999.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Usera",
+      "districtCode": "28079_D12",
+      "period": "2026-Q2",
+      "year": 2026,
+      "quarter": 2,
+      "value": 3104.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Usera",
+      "districtCode": "28079_D12",
+      "period": "2026-Q3",
+      "year": 2026,
+      "quarter": 3,
+      "value": 3148.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Vicálvaro",
+      "districtCode": "28079_D19",
+      "period": "2022-Q1",
+      "year": 2022,
+      "quarter": 1,
+      "value": 2316.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Vicálvaro",
+      "districtCode": "28079_D19",
+      "period": "2022-Q2",
+      "year": 2022,
+      "quarter": 2,
+      "value": 2389.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Vicálvaro",
+      "districtCode": "28079_D19",
+      "period": "2022-Q3",
+      "year": 2022,
+      "quarter": 3,
+      "value": 2472.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Vicálvaro",
+      "districtCode": "28079_D19",
+      "period": "2022-Q4",
+      "year": 2022,
+      "quarter": 4,
+      "value": 2462.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Vicálvaro",
+      "districtCode": "28079_D19",
+      "period": "2023-Q1",
+      "year": 2023,
+      "quarter": 1,
+      "value": 2455.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Vicálvaro",
+      "districtCode": "28079_D19",
+      "period": "2023-Q2",
+      "year": 2023,
+      "quarter": 2,
+      "value": 2496.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Vicálvaro",
+      "districtCode": "28079_D19",
+      "period": "2023-Q3",
+      "year": 2023,
+      "quarter": 3,
+      "value": 2545.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Vicálvaro",
+      "districtCode": "28079_D19",
+      "period": "2023-Q4",
+      "year": 2023,
+      "quarter": 4,
+      "value": 2549.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Vicálvaro",
+      "districtCode": "28079_D19",
+      "period": "2024-Q1",
+      "year": 2024,
+      "quarter": 1,
+      "value": 2543.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Vicálvaro",
+      "districtCode": "28079_D19",
+      "period": "2024-Q2",
+      "year": 2024,
+      "quarter": 2,
+      "value": 2678.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Vicálvaro",
+      "districtCode": "28079_D19",
+      "period": "2024-Q3",
+      "year": 2024,
+      "quarter": 3,
+      "value": 2729.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Vicálvaro",
+      "districtCode": "28079_D19",
+      "period": "2024-Q4",
+      "year": 2024,
+      "quarter": 4,
+      "value": 2831.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Vicálvaro",
+      "districtCode": "28079_D19",
+      "period": "2025-Q1",
+      "year": 2025,
+      "quarter": 1,
+      "value": 3047.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Vicálvaro",
+      "districtCode": "28079_D19",
+      "period": "2025-Q2",
+      "year": 2025,
+      "quarter": 2,
+      "value": 3209.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Vicálvaro",
+      "districtCode": "28079_D19",
+      "period": "2025-Q3",
+      "year": 2025,
+      "quarter": 3,
+      "value": 3387.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Vicálvaro",
+      "districtCode": "28079_D19",
+      "period": "2025-Q4",
+      "year": 2025,
+      "quarter": 4,
+      "value": 3480.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Vicálvaro",
+      "districtCode": "28079_D19",
+      "period": "2026-Q1",
+      "year": 2026,
+      "quarter": 1,
+      "value": 3622.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Vicálvaro",
+      "districtCode": "28079_D19",
+      "period": "2026-Q2",
+      "year": 2026,
+      "quarter": 2,
+      "value": 3738.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Vicálvaro",
+      "districtCode": "28079_D19",
+      "period": "2026-Q3",
+      "year": 2026,
+      "quarter": 3,
+      "value": 3808.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Villa de Vallecas",
+      "districtCode": "28079_D18",
+      "period": "2022-Q1",
+      "year": 2022,
+      "quarter": 1,
+      "value": 2226.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Villa de Vallecas",
+      "districtCode": "28079_D18",
+      "period": "2022-Q2",
+      "year": 2022,
+      "quarter": 2,
+      "value": 2290.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Villa de Vallecas",
+      "districtCode": "28079_D18",
+      "period": "2022-Q3",
+      "year": 2022,
+      "quarter": 3,
+      "value": 2360.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Villa de Vallecas",
+      "districtCode": "28079_D18",
+      "period": "2022-Q4",
+      "year": 2022,
+      "quarter": 4,
+      "value": 2331.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Villa de Vallecas",
+      "districtCode": "28079_D18",
+      "period": "2023-Q1",
+      "year": 2023,
+      "quarter": 1,
+      "value": 2326.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Villa de Vallecas",
+      "districtCode": "28079_D18",
+      "period": "2023-Q2",
+      "year": 2023,
+      "quarter": 2,
+      "value": 2370.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Villa de Vallecas",
+      "districtCode": "28079_D18",
+      "period": "2023-Q3",
+      "year": 2023,
+      "quarter": 3,
+      "value": 2352.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Villa de Vallecas",
+      "districtCode": "28079_D18",
+      "period": "2023-Q4",
+      "year": 2023,
+      "quarter": 4,
+      "value": 2395.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Villa de Vallecas",
+      "districtCode": "28079_D18",
+      "period": "2024-Q1",
+      "year": 2024,
+      "quarter": 1,
+      "value": 2459.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Villa de Vallecas",
+      "districtCode": "28079_D18",
+      "period": "2024-Q2",
+      "year": 2024,
+      "quarter": 2,
+      "value": 2568.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Villa de Vallecas",
+      "districtCode": "28079_D18",
+      "period": "2024-Q3",
+      "year": 2024,
+      "quarter": 3,
+      "value": 2656.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Villa de Vallecas",
+      "districtCode": "28079_D18",
+      "period": "2024-Q4",
+      "year": 2024,
+      "quarter": 4,
+      "value": 2732.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Villa de Vallecas",
+      "districtCode": "28079_D18",
+      "period": "2025-Q1",
+      "year": 2025,
+      "quarter": 1,
+      "value": 2918.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Villa de Vallecas",
+      "districtCode": "28079_D18",
+      "period": "2025-Q2",
+      "year": 2025,
+      "quarter": 2,
+      "value": 3075.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Villa de Vallecas",
+      "districtCode": "28079_D18",
+      "period": "2025-Q3",
+      "year": 2025,
+      "quarter": 3,
+      "value": 3190.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Villa de Vallecas",
+      "districtCode": "28079_D18",
+      "period": "2025-Q4",
+      "year": 2025,
+      "quarter": 4,
+      "value": 3256.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Villa de Vallecas",
+      "districtCode": "28079_D18",
+      "period": "2026-Q1",
+      "year": 2026,
+      "quarter": 1,
+      "value": 3390.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Villa de Vallecas",
+      "districtCode": "28079_D18",
+      "period": "2026-Q2",
+      "year": 2026,
+      "quarter": 2,
+      "value": 3499.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Villa de Vallecas",
+      "districtCode": "28079_D18",
+      "period": "2026-Q3",
+      "year": 2026,
+      "quarter": 3,
+      "value": 3559.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Villaverde",
+      "districtCode": "28079_D17",
+      "period": "2022-Q1",
+      "year": 2022,
+      "quarter": 1,
+      "value": 1671.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Villaverde",
+      "districtCode": "28079_D17",
+      "period": "2022-Q2",
+      "year": 2022,
+      "quarter": 2,
+      "value": 1699.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Villaverde",
+      "districtCode": "28079_D17",
+      "period": "2022-Q3",
+      "year": 2022,
+      "quarter": 3,
+      "value": 1739.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Villaverde",
+      "districtCode": "28079_D17",
+      "period": "2022-Q4",
+      "year": 2022,
+      "quarter": 4,
+      "value": 1736.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Villaverde",
+      "districtCode": "28079_D17",
+      "period": "2023-Q1",
+      "year": 2023,
+      "quarter": 1,
+      "value": 1746.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Villaverde",
+      "districtCode": "28079_D17",
+      "period": "2023-Q2",
+      "year": 2023,
+      "quarter": 2,
+      "value": 1799.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Villaverde",
+      "districtCode": "28079_D17",
+      "period": "2023-Q3",
+      "year": 2023,
+      "quarter": 3,
+      "value": 1788.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Villaverde",
+      "districtCode": "28079_D17",
+      "period": "2023-Q4",
+      "year": 2023,
+      "quarter": 4,
+      "value": 1816.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Villaverde",
+      "districtCode": "28079_D17",
+      "period": "2024-Q1",
+      "year": 2024,
+      "quarter": 1,
+      "value": 1854.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Villaverde",
+      "districtCode": "28079_D17",
+      "period": "2024-Q2",
+      "year": 2024,
+      "quarter": 2,
+      "value": 1958.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Villaverde",
+      "districtCode": "28079_D17",
+      "period": "2024-Q3",
+      "year": 2024,
+      "quarter": 3,
+      "value": 2032.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Villaverde",
+      "districtCode": "28079_D17",
+      "period": "2024-Q4",
+      "year": 2024,
+      "quarter": 4,
+      "value": 2080.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Villaverde",
+      "districtCode": "28079_D17",
+      "period": "2025-Q1",
+      "year": 2025,
+      "quarter": 1,
+      "value": 2201.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Villaverde",
+      "districtCode": "28079_D17",
+      "period": "2025-Q2",
+      "year": 2025,
+      "quarter": 2,
+      "value": 2339.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Villaverde",
+      "districtCode": "28079_D17",
+      "period": "2025-Q3",
+      "year": 2025,
+      "quarter": 3,
+      "value": 2473.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Villaverde",
+      "districtCode": "28079_D17",
+      "period": "2025-Q4",
+      "year": 2025,
+      "quarter": 4,
+      "value": 2588.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Villaverde",
+      "districtCode": "28079_D17",
+      "period": "2026-Q1",
+      "year": 2026,
+      "quarter": 1,
+      "value": 2629.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Villaverde",
+      "districtCode": "28079_D17",
+      "period": "2026-Q2",
+      "year": 2026,
+      "quarter": 2,
+      "value": 2766.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    },
+    {
+      "district": "Villaverde",
+      "districtCode": "28079_D17",
+      "period": "2026-Q3",
+      "year": 2026,
+      "quarter": 3,
+      "value": 2822.0,
+      "measure": "Precio estimado promedio",
+      "unit": "€/m²"
+    }
+  ],
+  "methodologyNote": "Precio estimado promedio (€/m²) de vivienda de segunda mano por distrito. Es una estimación modelizada aplicada a una cesta de referencia; no es la media aritmética de las compraventas del trimestre ni un precio de oferta. Este dataset no desglosa por tipología ni superficie."
+}\n
