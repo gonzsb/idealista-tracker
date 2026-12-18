@@ -250,11 +250,17 @@ if(current==="Mercado"){
      const key=normalizeText(area.district);
      const rows=market.records.filter(row=>{const territory=normalizeText(row.district);return territory===key||territory.endsWith(" "+key)||territory.includes(key)});
      const latest=rows.filter(row=>String(row.year)+"-"+String(row.period)===market.latestPeriod);
-     const selected=latest.filter(row=>/precio estimado/i.test(row.indicator)).sort((a,b)=>{const am=/mediana|mediano/i.test(a.indicator)?0:/media|promedio/i.test(a.indicator)?1:2;const bm=/mediana|mediano/i.test(b.indicator)?0:/media|promedio/i.test(b.indicator)?1:2;return am-bm}).slice(0,3);
+     const yoy=latest.find(row=>/igual período del año anterior/i.test(row.indicator));
+     const qoq=latest.find(row=>/periodo anterior/i.test(row.indicator));
+     const index=latest.find(row=>row.indicator==="Serie");
+     const history=rows.filter(row=>row.indicator==="Serie").sort((a,b)=>a.year-b.year||Number(String(a.period).replace(/\\D/g,""))-Number(String(b.period).replace(/\\D/g,""))).slice(-4);
      const card=add(districtBox,"div",null,"surface");
      add(card,"strong",area.district);
-     if(selected.length){for(const row of selected)add(card,"p",row.indicator+": "+Number(row.value).toLocaleString("es-ES",{maximumFractionDigits:1})+" "+row.unit)}
-     else{add(card,"p",latest.length?latest.map(row=>row.indicator+": "+row.value+" "+row.unit).slice(0,3).join(" · "):"No hay observación reconocible para este distrito y periodo en el recurso descargado.","caption")}
+     if(index)add(card,"p","Índice IPVCM: "+Number(index.value).toLocaleString("es-ES",{maximumFractionDigits:2}),"caption");
+     if(yoy)add(card,"p","Variación interanual: "+(yoy.value>0?"+":"")+Number(yoy.value).toLocaleString("es-ES",{maximumFractionDigits:1})+"%","metric");
+     if(qoq)add(card,"p","Variación trimestral: "+(qoq.value>0?"+":"")+Number(qoq.value).toLocaleString("es-ES",{maximumFractionDigits:1})+"%");
+     if(history.length)add(card,"p","Índice últimos trimestres: "+history.map(row=>row.period+" "+row.year+": "+Number(row.value).toFixed(1)).join(" · "),"caption");
+     if(!index&&!yoy&&!qoq)add(card,"p","No hay observación reconocible para este distrito y periodo en el recurso descargado.","caption")
     }
     add(districtBox,"p",market.methodologyNote,"caption");
     const source=add(districtBox,"p");source.append(external("Dataset oficial y licencia CC BY",market.sourceUrl));
