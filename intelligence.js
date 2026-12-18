@@ -334,7 +334,7 @@ if(current==="Mercado"){
      add(zoneHead,"th","Zona estadística");add(zoneHead,"th","Precio estimado promedio €/m²");
      zoneRows.forEach(item=>{const tr=add(zoneTable,"tr");add(tr,"td",item["TERRITORIO#es"]);add(tr,"td",Number(item.value).toLocaleString("es-ES")+" €")});
      const zoneSource=add(zoneDetails,"p");zoneSource.append(external("Fuente oficial · precio estimado por zona estadística",estimates.regionalZoneSourceUrl));
-     add(districtBox,"p","La colección pública de precios estimados de la base 2025 publica indicadores de precio medio/promedio; no se ha localizado una tabla descargable de mediana para el desglose distrital. No se calcula una mediana a partir del promedio.","caption");
+     add(districtBox,"p","La colección oficial Base 2025 organiza sus tablas de precios estimados bajo el bloque «Precios estimados (media)»; el recurso distrital 307_000013 es expresamente promedio. La ficha general de la operación menciona media y mediana, pero esta colección publicada no ofrece un recurso de mediana en el desglose territorial utilizado aquí. No se calcula una mediana a partir del promedio.","caption");
     }).catch(error=>{add(districtBox,"p","No se pudieron cargar las estimaciones oficiales €/m²: "+error.message,"caption")});
     const source=add(districtBox,"p");source.append(external("Dataset oficial y licencia CC BY",market.sourceUrl));
    }).catch(error=>{districtBox.replaceChildren();add(districtBox,"h4","Series distritales pendientes");add(districtBox,"p","No se pudo cargar data/market-districts.json: "+error.message,"caption")});
