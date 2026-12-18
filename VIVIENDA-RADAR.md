@@ -88,3 +88,10 @@ Antes de elevarla a referencia oficial debe cotejarse fila a fila con la exporta
 - Publicador y descarga: https://sukelly.com/datos
 - Recurso JSON: https://sukelly.com/data/metrics.json
 - Fuente municipal declarada: https://servpub.madrid.es/CSEBD_WBINTER/seleccionSerie.html?numSerie=0504020100060
+
+
+## Posicionamiento exploratorio de anuncios frente a barrio (18/12/2026)
+
+El módulo Mercado incorpora una comparación descriptiva de anuncios activos de segunda mano frente al precio medio registral 2025 de vivienda usada del barrio seleccionado en la ficha. Requiere barrio identificable y precio/superficie del anuncio; no asigna automáticamente Arturo Soria ni deduce barrio por geolocalización aproximada. Excluye obra nueva y precios «desde».
+
+El diferencial compara €/m² de oferta con €/m² registral secundario. No controla antigüedad, estado, planta, microzona ni definiciones de superficie; por tanto, no es tasación, descuento negociable ni valor razonable. La diferencia total es una extrapolación aritmética ilustrativa. El indicador no alimenta scoring, comparables, simulador ni estrategia de oferta. La fuente sigue marcada `secondary_republication_unverified` hasta cotejo con el Ayuntamiento.
