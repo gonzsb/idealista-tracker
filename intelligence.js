@@ -224,7 +224,7 @@ if(current==="Mercado"){
  add(body,"p","Contrasta dos capas independientes: comparables individuales de tus favoritos y evolución oficial del mercado. Las tasas oficiales reflejan evolución de compraventas; no son precios de anuncio ni una tasación individual.");
  table(["Vivienda","€/m² anuncio","Referencia comparables","Desviación vs. comparables","Fuente"],active().filter(r=>r.type==='inmueble'&&!r.from).map(r=>{const b=benchmark(r);return [r.title,fmt(unit(r)),fmt(b?.ref),b?(b.delta*100).toFixed(1)+"%":"—",b?b.source+(b.n?" · n="+b.n:""):"Sin comparables"]}));
  const localBox=add(body,"section",null,"surface");
- add(localBox,"h3","Contraste con precio oficial estimado por distrito");
+ add(localBox,"h3","Contraste con precio oficial estimado promedio por distrito");
  add(localBox,"p","Comparación orientativa para vivienda usada. Solo se asigna distrito cuando la zona guardada coincide con una agrupación territorial explícita; Arturo Soria queda sin asignación automática por atravesar más de un distrito.","caption");
  add(localBox,"p","Cargando referencias IPVCM…","caption");
  fetch("data/market-estimates.json?v=20261218-favorite-district-benchmark1").then(response=>{if(!response.ok)throw new Error("HTTP "+response.status);return response.json()}).then(estimates=>{
@@ -242,8 +242,8 @@ if(current==="Mercado"){
    const asking=r.price>0&&r.size>0?r.price/r.size:null,delta=official&&asking>0?asking/official.value-1:null;
    return [r.title,district||"Sin asignación fiable",asking?fmt(asking):"—",official?fmt(official.value):"—",delta==null?"—":(delta>0?"+":"")+(delta*100).toFixed(1)+"%",official?"IPVCM · "+official.period:"No comparable"];
   });
-  table(["Vivienda","Distrito de referencia","€/m² anuncio","€/m² oficial estimado","Diferencial","Cobertura"],rows);
-  add(localBox,"p","El diferencial compara precio y superficie anunciados (€/m²) con una estimación modelizada de vivienda usada por distrito. La estadística utiliza superficie construida homogénea, por lo que la diferencia de bases de superficie puede distorsionar el resultado. Tampoco homogeneiza antigüedad, microzona ni tipología: es una señal contextual, no una tasación ni una recomendación de oferta. Se excluye obra nueva y Arturo Soria sin distrito confirmado.","caption");
+  table(["Vivienda","Distrito de referencia","€/m² anuncio","€/m² oficial estimado promedio","Diferencial","Cobertura"],rows);
+  add(localBox,"p","El diferencial compara precio y superficie anunciados (€/m²) con el precio estimado promedio modelizado de vivienda usada por distrito. La estadística utiliza superficie construida homogénea, por lo que la diferencia de bases de superficie puede distorsionar el resultado. Tampoco homogeneiza antigüedad, microzona ni tipología: es una señal contextual, no una tasación ni una recomendación de oferta. Se excluye obra nueva y Arturo Soria sin distrito confirmado.","caption");
   const source=add(localBox,"p");source.append(external("Fuente oficial IPVCM · precio estimado promedio por distrito",estimates.sourceUrl));
  }).catch(error=>{localBox.replaceChildren();add(localBox,"h3","Contraste distrital pendiente");add(localBox,"p","No se pudieron cargar las estimaciones oficiales: "+error.message,"caption")});
  const official=add(body,"section",null,"surface");
