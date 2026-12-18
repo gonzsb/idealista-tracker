@@ -1,0 +1,38 @@
+name: Probe registral source form
+on:
+  push:
+    paths:
+      - ".github/workflows/probe-registral-source.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Inspect official form metadata
+        run: |
+          python - <<'PY'
+          import re, requests
+          from html.parser import HTMLParser
+          class P(HTMLParser):
+              def __init__(self): super().__init__(); self.forms=[]; self.scripts=[]; self.current=None
+              def handle_starttag(self,t,a):
+                  d=dict(a)
+                  if t=='form': self.current={'attrs':d,'controls':[]}; self.forms.append(self.current)
+                  elif t in ('input','select','button','textarea') and self.current is not None: self.current['controls'].append((t,d))
+                  elif t=='script': self.scripts.append(d.get('src') or 'INLINE')
+              def handle_endtag(self,t):
+                  if t=='form': self.current=None
+          u='https://servpub.madrid.es/CSEBD_WBINTER/seleccionSerie.html?numSerie=0504020100060'
+          s=requests.Session(); r=s.get(u,timeout=30)
+          print('STATUS',r.status_code,'URL',r.url,'BYTES',len(r.content),'COOKIES',s.cookies.get_dict())
+          p=P(); p.feed(r.text)
+          print('FORMS',p.forms); print('SCRIPTS',p.scripts)
+          print('HTML',r.text[:16000])
+          for src in p.scripts:
+              if src!='INLINE':
+                  q=requests.compat.urljoin(r.url,src)
+                  x=s.get(q,timeout=20)
+                  print('ASSET',q,x.status_code,len(x.content),x.text[:10000])
+          PY
