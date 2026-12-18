@@ -23,6 +23,7 @@ jobs:
       - name: Validate updater
         run: |
           python -m py_compile scripts/update_market_estimates.py
+          node --check intelligence.js
           git diff --check
       - name: Download official modelled estimates
         run: python scripts/update_market_estimates.py
