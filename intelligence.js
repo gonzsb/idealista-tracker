@@ -11,6 +11,7 @@ const distance=(a,b)=>{if(!a||!b||!coord(a.lat,a.lon)||!coord(b.lat,b.lon))retur
 const data=r=>(cfg.rows[Tracker.key(r)]||{});
 const zone=r=>data(r).zone||(/hispanoam[eé]rica/i.test(r.title)?"Hispanoamérica":/nueva españa/i.test(r.title)?"Nueva España":/pueblo nuevo/i.test(r.title)?"Pueblo Nuevo":null);
 const median=a=>{const s=[...a].sort((a,b)=>a-b);return s.length?(s[(s.length-1)>>1]+s[s.length>>1])/2:null};
+const quantile=(a,q)=>{const s=[...a].sort((x,y)=>x-y);if(!s.length)return null;const p=(s.length-1)*q,lo=Math.floor(p),hi=Math.ceil(p);return s[lo]+(s[hi]-s[lo])*(p-lo)};
 function floorClass(v){
  const s=norm(String(v||""));
  if(!s)return null;
@@ -72,8 +73,8 @@ function benchmark(r){
   return {row:x,value:valuationUnit(x),similarity,attributeCoverage,weight,sizeBasis:peerSize};
  });
  if(peers.length<opts().peers)return null;
- const ref=weightedMedian(peers.map(x=>({value:x.value,weight:x.weight}))),quality=peers.reduce((sum,x)=>sum+x.similarity,0)/peers.length,attributeCoverage=peers.reduce((sum,x)=>sum+x.attributeCoverage,0)/peers.length;
- return {ref,n:peers.length,quality,attributeCoverage,source:quality<70?"Favoritos · comparabilidad limitada":quality<85?"Favoritos · comparabilidad media":"Favoritos · comparabilidad alta",delta:u/ref-1,verified:false,comparables:peers.sort((a,b)=>b.similarity-a.similarity)};
+ const values=peers.map(x=>x.value),ref=weightedMedian(peers.map(x=>({value:x.value,weight:x.weight}))),quality=peers.reduce((sum,x)=>sum+x.similarity,0)/peers.length,attributeCoverage=peers.reduce((sum,x)=>sum+x.attributeCoverage,0)/peers.length,plainMedian=median(values),q1=quantile(values,.25),q3=quantile(values,.75),mad=median(values.map(v=>Math.abs(v-plainMedian))),dispersion=plainMedian>0?(q3-q1)/plainMedian*100:null;
+ return {ref,n:peers.length,quality,attributeCoverage,plainMedian,q1,q3,mad,min:Math.min(...values),max:Math.max(...values),dispersion,source:quality<70?"Favoritos · comparabilidad limitada":quality<85?"Favoritos · comparabilidad media":"Favoritos · comparabilidad alta",delta:u/ref-1,verified:false,comparables:peers.sort((a,b)=>b.similarity-a.similarity)};
 }
 function valuationSizeForAssessment(r){return valuationSize(r)}
 function priceAssessment(r){
@@ -83,12 +84,8 @@ function priceAssessment(r){
  const comparableAsking=b.ref*valuationSize;
  const ageDays=r.first?Math.max(0,(Date.now()-Date.parse(r.first))/86400000):null;
  const reductions=r.history.slice(1).filter((h,i)=>h.from===r.history[i].from&&h.price<r.history[i].price).length;
- let discount=2;
- if(ageDays!=null&&ageDays>=120)discount+=2;
- else if(ageDays!=null&&ageDays>=60)discount+=1;
- if(reductions>=2)discount+=1;
- discount=Math.min(6,discount);
- return {comparableAsking,valuationSize,quality:b.quality??null,attributeCoverage:b.attributeCoverage??null,comparables:b.comparables||[],ageDays,reductions,discount,offerLow:comparableAsking*(1-(discount+2)/100),offerHigh:comparableAsking*(1-discount/100),n:b.n,source:b.source};
+ const discount=2+(reductions>=2?1:0);
+ return {comparableAsking,valuationSize,quality:b.quality??null,attributeCoverage:b.attributeCoverage??null,comparables:b.comparables||[],ageDays,reductions,discount,offerLow:comparableAsking*(1-(discount+2)/100),offerHigh:comparableAsking*(1-discount/100),n:b.n,source:b.source,plainMedian:b.plainMedian,q1:b.q1,q3:b.q3,mad:b.mad,min:b.min,max:b.max,dispersion:b.dispersion};
 }
 function score(r){const d=data(r),b=benchmark(r),km=distance(cfg.home,d);const values={value:b&&d.market>0&&d.source?clip(50-b.delta*200):null,location:km==null?null:clip(100-km*10),size:r.size?clip(r.size/120*100):null,light:d.light??null,condition:d.condition??null,amenities:d.amenities??null,growth:d.growth??null};let sum=0,covered=0,total=0;for(const k of Object.keys(defaults)){const w=Number(cfg.weights[k])||0;total+=w;if(values[k]!=null){sum+=w*values[k];covered+=w}}return {score:covered&&total?sum/total:null,coverage:total?covered/total*100:0,km,values}}
 const active=()=>state.items.filter(r=>r.active);
@@ -239,11 +236,11 @@ if(current==="Analista"){const r=selectRow();if(!r)return;const d=data(r),b=benc
 const valuation=add(body,"section",null,"surface");add(valuation,"h3","Referencia de mercado y estrategia de oferta");
 if(assessment){
  const grid=add(valuation,"div",null,"intel-grid");
- for(const [label,value] of [["Referencia comparativa de anuncios",money(assessment.comparableAsking)],["Objetivo de oferta · rango",money(assessment.offerLow)+" – "+money(assessment.offerHigh)],["Descuento orientativo",assessment.discount+"–"+(assessment.discount+2)+"%"],["Comparables utilizados",String(assessment.n)],["Similitud media",assessment.quality==null?"—":Math.round(assessment.quality)+"/100"],["Cobertura de atributos",assessment.attributeCoverage==null?"—":Math.round(assessment.attributeCoverage)+"%"],["Superficie usada",assessment.valuationSize+" m²"+(assessment.valuationSize!==r.size?" útiles":" anunciados")],["Días en seguimiento",assessment.ageDays==null?"No disponible":Math.floor(assessment.ageDays)+" días"],["Bajadas registradas",String(assessment.reductions)]]){const box=add(grid,"div");add(box,"small",label);add(box,"strong",value)}
+ for(const [label,value] of [["Referencia comparativa de anuncios",money(assessment.comparableAsking)],["Objetivo de oferta · rango",money(assessment.offerLow)+" – "+money(assessment.offerHigh)],["Descuento orientativo",assessment.discount+"–"+(assessment.discount+2)+"%"],["Comparables utilizados",String(assessment.n)],["Similitud media",assessment.quality==null?"—":Math.round(assessment.quality)+"/100"],["Cobertura de atributos",assessment.attributeCoverage==null?"—":Math.round(assessment.attributeCoverage)+"%"],["Dispersión intercuartílica",assessment.dispersion==null?"—":assessment.dispersion.toFixed(1)+"%"],["Rango €/m² de comparables",money(assessment.min)+" – "+money(assessment.max)],["MAD €/m²",money(assessment.mad)],["Superficie usada",assessment.valuationSize+" m²"+(assessment.valuationSize!==r.size?" útiles":" anunciados")],["Días en seguimiento",assessment.ageDays==null?"No disponible":Math.floor(assessment.ageDays)+" días"],["Bajadas registradas",String(assessment.reductions)]]){const box=add(grid,"div");add(box,"small",label);add(box,"strong",value)}
  const compWrap=add(valuation,"div",null,"scroll"),compTable=add(compWrap,"table"),compHead=add(compTable,"tr");
  ["Comparables que sustentan el cálculo","€/m²","Similitud","Atributos disponibles"].forEach(x=>add(compHead,"th",x));
  for(const item of assessment.comparables.slice(0,8)){const row=add(compTable,"tr");add(row,"td",item.row.title);add(row,"td",money(item.value));add(row,"td",Math.round(item.similarity)+"/100");add(row,"td",Math.round(item.attributeCoverage)+"%")}
- add(valuation,"p","Método: mediana ponderada de €/m² de favoritos activos de la misma microzona, tipología y superficie similar (±30%). La ponderación considera similitud de superficie, habitaciones, planta, estado, ascensor y terraza cuando esos datos están disponibles; los pesos de atributos no informados se redistribuyen y la cobertura se muestra por separado. Los comparables con más atributos verificados reciben mayor peso. Si existe superficie útil verificada, se utiliza para trasladar el €/m²; si no, se usa la superficie anunciada. Los datos ausentes no se presumen iguales. El rango de oferta aplica un descuento heurístico base del 2–4%; añade 1 punto por tiempo en seguimiento ≥60 días (2 puntos si ≥120) y 1 punto si constan al menos dos bajadas, con tope del 6% antes del margen adicional del rango. No son precios de cierre ni una tasación. Contrastar estado, planta, orientación, eficiencia, gastos y comparables reales antes de ofertar.","caption");
+ add(valuation,"p","Método: mediana ponderada de €/m² de favoritos activos de la misma microzona, tipología y superficie similar (±30%). La ponderación considera similitud de superficie, habitaciones, planta, estado, ascensor y terraza cuando esos datos están disponibles; los pesos de atributos no informados se redistribuyen y la cobertura se muestra por separado. Los comparables con más atributos verificados reciben mayor peso. Se muestran rango, MAD y dispersión intercuartílica (IQR) para hacer visible la heterogeneidad de la muestra; una dispersión alta exige revisión manual y no debe interpretarse como precisión. Si existe superficie útil verificada, se utiliza para trasladar el €/m²; si no, se usa la superficie anunciada. Los datos ausentes no se presumen iguales. El rango de oferta aplica un descuento heurístico del 2–4%; añade 1 punto únicamente si constan al menos dos bajadas de precio verificadas en el histórico. Los días en seguimiento se muestran como dato operativo y no se confunden con la antigüedad real del anuncio ni se usan para inferir margen de negociación. No son precios de cierre ni una tasación. Contrastar estado, planta, orientación, eficiencia, gastos y comparables reales antes de ofertar.","caption");
 }else{
  add(valuation,"p","Estimación no disponible: hacen falta comparables suficientes y homogéneos (mínimo "+opts().peers+"), con histórico de precio, misma zona y tipología, y superficie dentro de ±30%. Una referencia manual €/m² no basta para generar automáticamente un precio objetivo. Completa los datos o incorpora comparables antes de utilizar un rango de oferta.","sub");
 }
