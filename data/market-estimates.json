@@ -6,7 +6,7 @@
   "sourceUrl": "https://iestadis.edatos.io/statistical-visualizer/visualizer/data.html?agencyId=IECM&resourceId=307_000013&resourceType=dataset&version=~latest",
   "apiUrl": "https://iestadis.edatos.io/statistical-resources/v1.0/datasets/IECM/307_000013/1.0.csv",
   "license": "Consultar aviso legal del IECM",
-  "fetchedAt": "2026-12-18T15:56:11.626483+00:00",
+  "fetchedAt": "2026-12-18T15:57:14.379180+00:00",
   "sourceRecordCount": 988,
   "recordCount": 399,
   "districtCount": 21,
@@ -4027,4 +4027,4 @@
     }
   ],
   "methodologyNote": "Precio estimado promedio (€/m²) de vivienda de segunda mano por distrito. Es una estimación modelizada aplicada a una cesta de referencia; no es la media aritmética de las compraventas del trimestre ni un precio de oferta. Este dataset no desglosa por tipología ni superficie."
-}\n
+}
