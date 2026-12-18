@@ -279,6 +279,8 @@ if(current==="Mercado"){
       add(card,"p",Number(row.value).toLocaleString("es-ES")+" €/m²","metric");
       if(previous)add(card,"p","Variación interanual: "+(row.value>=previous.value?"+":"")+((row.value/previous.value-1)*100).toFixed(1)+"%");
       if(priorQuarter)add(card,"p","Variación trimestral: "+(row.value>=priorQuarter.value?"+":"")+((row.value/priorQuarter.value-1)*100).toFixed(1)+"%");
+      const history=estimates.records.filter(item=>normalizeText(item.district)===key&&item.period<=row.period).sort((a,b)=>a.year-b.year||a.quarter-b.quarter).slice(-4);
+      if(history.length)add(card,"p","Últimos trimestres: "+history.map(item=>item.period+" · "+Number(item.value).toLocaleString("es-ES")+" €").join("  /  "),"caption");
       add(card,"p","Referencia de vivienda usada; no es precio de oferta ni media directa de escrituras.","caption");
      }
      const estimateSource=add(districtBox,"p");estimateSource.append(external("Dataset y API oficial IPVCM · precio estimado promedio",estimates.sourceUrl));
