@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Inspect adjacent official IPVCM resources for median, typology and surface."""
+"""Inspect adjacent official IPVCM resources for median, typology and surface.\n\nTemporary validation of public API dimensions.\n"""
 import csv,io,urllib.request
 for rid in ("307_000014","307_000015","307_000016"):
  url=f"https://iestadis.edatos.io/statistical-resources/v1.0/datasets/IECM/{rid}/1.0.csv"
