@@ -222,7 +222,29 @@ for(const k of Object.keys(defaults)){
 add(body,"h3","Punto de referencia privado");add(body,"p","Introduce las coordenadas de tu domicilio desde el mapa. No se publican en GitHub ni se envían a terceros.");const home=add(body,"div",null,"intel-grid");let lat=cfg.home?.lat??null,lon=cfg.home?.lon??null;field(home,"Latitud",lat,v=>lat=v);field(home,"Longitud",lon,v=>lon=v);body.append(button("Guardar referencia",()=>{if(!coord(lat,lon)){alert("Coordenadas no válidas");return}cfg.home={lat,lon};save();draw()}));}
 if(current==="Mercado"){
  add(body,"p","Contrasta dos capas independientes: comparables individuales de tus favoritos y evolución oficial del mercado. Las tasas oficiales reflejan evolución de compraventas; no son precios de anuncio ni una tasación individual.");
- table(["Vivienda","€/m² anuncio","Referencia comparables","Desviación","Fuente"],active().filter(r=>r.type==='inmueble'&&!r.from).map(r=>{const b=benchmark(r);return [r.title,fmt(unit(r)),fmt(b?.ref),b?(b.delta*100).toFixed(1)+"%":"—",b?b.source+(b.n?" · n="+b.n:""):"Sin comparables"]}));
+ table(["Vivienda","€/m² anuncio","Referencia comparables","Desviación vs. comparables","Fuente"],active().filter(r=>r.type==='inmueble'&&!r.from).map(r=>{const b=benchmark(r);return [r.title,fmt(unit(r)),fmt(b?.ref),b?(b.delta*100).toFixed(1)+"%":"—",b?b.source+(b.n?" · n="+b.n:""):"Sin comparables"]}));
+ const localBox=add(body,"section",null,"surface");
+ add(localBox,"h3","Contraste con precio oficial estimado por distrito");
+ add(localBox,"p","Comparación orientativa para vivienda usada. Solo se asigna distrito cuando la zona guardada coincide con una agrupación territorial explícita; Arturo Soria queda sin asignación automática por atravesar más de un distrito.","caption");
+ add(localBox,"p","Cargando referencias IPVCM…","caption");
+ fetch("data/market-estimates.json?v=20261218-favorite-district-benchmark1").then(response=>{if(!response.ok)throw new Error("HTTP "+response.status);return response.json()}).then(estimates=>{
+  localBox.replaceChildren();
+  add(localBox,"h3","Contraste con precio oficial estimado por distrito · "+estimates.latestPeriod);
+  const areaToDistrict=new Map();
+  const districtNames=new Set(estimates.districts.map(name=>norm(name)));
+  for(const [district,areas] of [["Chamartín",["Nueva España","Hispanoamérica","Ciudad Jardín","Prosperidad","El Viso"]],["Ciudad Lineal",["Ciudad Lineal","Concepción","San Pascual","San Juan Bautista","Colina","Quintana"]]])for(const area of areas)areaToDistrict.set(norm(area),district);
+  const eligible=active().filter(r=>r.type==="inmueble"&&!r.from&&!data(r).newBuild);
+  const rows=eligible.map(r=>{
+   const d=data(r),z=zone(r),explicit=d.district&&districtNames.has(norm(d.district))?d.district:null;
+   const district=explicit||areaToDistrict.get(norm(z||""));
+   const official=district?estimates.records.find(x=>norm(x.district)===norm(district)&&x.period===estimates.latestPeriod):null;
+   const asking=valuationUnit(r),delta=official&&asking>0?asking/official.value-1:null;
+   return [r.title,district||"Sin asignación fiable",asking?fmt(asking):"—",official?fmt(official.value):"—",delta==null?"—":(delta>0?"+":"")+(delta*100).toFixed(1)+"%",official?"IPVCM · "+official.period:"No comparable"];
+  });
+  table(["Vivienda","Distrito de referencia","€/m² anuncio","€/m² oficial estimado","Diferencial","Cobertura"],rows);
+  add(localBox,"p","El diferencial compara el €/m² anunciado (usando superficie útil cuando está disponible y es coherente; en otro caso, superficie del anuncio) con una estimación modelizada de vivienda usada por distrito. No homogeneiza antigüedad, microzona ni tipología y no constituye una tasación ni una recomendación automática de oferta. Las viviendas de obra nueva y Arturo Soria sin distrito confirmado se excluyen del contraste.","caption");
+  const source=add(localBox,"p");source.append(external("Fuente oficial IPVCM · precio estimado promedio por distrito",estimates.sourceUrl));
+ }).catch(error=>{localBox.replaceChildren();add(localBox,"h3","Contraste distrital pendiente");add(localBox,"p","No se pudieron cargar las estimaciones oficiales: "+error.message,"caption")});
  const official=add(body,"section",null,"surface");
  add(official,"h3","Indicadores oficiales · último trimestre disponible");
  add(official,"p","Cargando datos oficiales…","caption");
