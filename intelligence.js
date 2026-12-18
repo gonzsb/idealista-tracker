@@ -233,6 +233,15 @@ if(current==="Mercado"){
   for(const item of ctx.indicators){const card=add(grid,"div",null,"surface");add(card,"small",item.label);add(card,"strong",(item.value>0?"+":"")+item.value.toFixed(1)+item.unit);add(card,"p",item.measure+" · "+item.source,"caption");card.append(external("Consultar fuente",item.url))}
   add(official,"h3","Cómo interpretar estos indicadores");
   for(const note of ctx.methodology)add(official,"p",note,"caption");
+  add(official,"h3","Contexto territorial · distritos de Madrid");
+  if(ctx.territorial){
+   add(official,"p",ctx.territorial.description,"caption");
+   const areas=add(official,"div",null,"intel-grid");
+   for(const area of ctx.territorial.priorityAreas){const card=add(areas,"div",null,"surface");add(card,"small",area.areas.join(" · "));add(card,"strong",area.district);add(card,"p",area.note,"caption")}
+   add(official,"p",ctx.territorial.estimateCaveat,"caption");
+   const links=add(official,"div",null,"intel-actions");
+   for(const source of ctx.territorial.sources){const line=add(links,"p");line.append(external(source.name,source.url))}
+  }
   add(official,"h3","Fuentes y detalle territorial");
   for(const source of ctx.sources){const line=add(official,"p");line.append(external(source.name,source.url))}
  }).catch(error=>{official.replaceChildren();add(official,"h3","Indicadores oficiales no disponibles");add(official,"p","No se pudo cargar data/market-context.json: "+error.message,"caption")});
