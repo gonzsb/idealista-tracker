@@ -18,7 +18,7 @@ function floorClass(v){
  if(/atico|ultima/.test(s))return "atico";
  if(/exterior/.test(s))return "exterior";
  if(/interior/.test(s))return "interior";
- const n=Number((s.match(/\\d+/)||[])[0]);
+ const n=Number((s.match(/\d+/)||[])[0]);
  return Number.isFinite(n)?(n<=2?"bajo":n<=5?"medio":"alto"):s;
 }
 function weightedMedian(rows){
