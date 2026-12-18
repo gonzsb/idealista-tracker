@@ -285,6 +285,23 @@ if(current==="Mercado"){
      }
      const estimateSource=add(districtBox,"p");estimateSource.append(external("Dataset y API oficial IPVCM · precio estimado promedio",estimates.sourceUrl));
      add(districtBox,"p",estimates.methodologyNote,"caption");
+     const segmentDetails=add(districtBox,"details",null,"surface");
+     add(segmentDetails,"summary","Contexto regional · tipología y superficie (Comunidad de Madrid)");
+     add(segmentDetails,"p","No es un desglose por distrito. Sirve como referencia complementaria para comparar pisos y viviendas unifamiliares de distintos tamaños.","caption");
+     const segmentRows=estimates.regionalTypologySurface.filter(item=>item.period===estimates.regionalLatestPeriod);
+     const segmentWrap=add(segmentDetails,"div",null,"scroll");
+     const segmentTable=add(segmentWrap,"table"),segmentHead=add(segmentTable,"tr");
+     add(segmentHead,"th","Tipología / tramo de superficie");add(segmentHead,"th","Precio estimado €/m²");
+     segmentRows.forEach(item=>{const tr=add(segmentTable,"tr");add(tr,"td",item.category);add(tr,"td",Number(item.value).toLocaleString("es-ES")+" €")});
+     const ageDetails=add(districtBox,"details",null,"surface");
+     add(ageDetails,"summary","Contexto regional · antigüedad del edificio");
+     add(ageDetails,"p","Estimación regional por tipo de vivienda y antigüedad del edificio; no sustituye una valoración del inmueble concreto.","caption");
+     const ageRows=estimates.regionalBuildingAge.filter(item=>item.period===estimates.regionalLatestPeriod);
+     const ageWrap=add(ageDetails,"div",null,"scroll");
+     const ageTable=add(ageWrap,"table"),ageHead=add(ageTable,"tr");
+     add(ageHead,"th","Tipología");add(ageHead,"th","Antigüedad");add(ageHead,"th","Precio estimado €/m²");
+     ageRows.forEach(item=>{const tr=add(ageTable,"tr");add(tr,"td",item.typology);add(tr,"td",item.buildingAge);add(tr,"td",Number(item.value).toLocaleString("es-ES")+" €")});
+     const typologySource=add(ageDetails,"p");typologySource.append(external("Fuente oficial · tipología, superficie y antigüedad",estimates.regionalTypologySourceUrl));
     }).catch(error=>{add(districtBox,"p","No se pudieron cargar las estimaciones oficiales €/m²: "+error.message,"caption")});
     const source=add(districtBox,"p");source.append(external("Dataset oficial y licencia CC BY",market.sourceUrl));
    }).catch(error=>{districtBox.replaceChildren();add(districtBox,"h4","Series distritales pendientes");add(districtBox,"p","No se pudo cargar data/market-districts.json: "+error.message,"caption")});
