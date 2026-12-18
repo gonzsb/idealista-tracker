@@ -11,11 +11,48 @@ const distance=(a,b)=>{if(!a||!b||!coord(a.lat,a.lon)||!coord(b.lat,b.lon))retur
 const data=r=>(cfg.rows[Tracker.key(r)]||{});
 const zone=r=>data(r).zone||(/hispanoam[eé]rica/i.test(r.title)?"Hispanoamérica":/nueva españa/i.test(r.title)?"Nueva España":/pueblo nuevo/i.test(r.title)?"Pueblo Nuevo":null);
 const median=a=>{const s=[...a].sort((a,b)=>a-b);return s.length?(s[(s.length-1)>>1]+s[s.length>>1])/2:null};
-function benchmark(r){const d=data(r),u=unit(r);if(!u)return null;if(d.market>0)return {ref:d.market,n:null,source:d.source||"Referencia manual",delta:u/d.market-1,verified:false};const z=zone(r);if(!z||!r.history.length||d.equivalentGroup)return null;const peers=state.items.filter(x=>x.active&&Tracker.key(x)!==Tracker.key(r)&&zone(x)===z&&unit(x)&&x.size>=r.size*.7&&x.size<=r.size*1.3&&x.history.length>0 && !data(x).equivalentGroup && Boolean(data(x).newBuild)===Boolean(d.newBuild) && (!d.conditionText || !data(x).conditionText || norm(d.conditionText)===norm(data(x).conditionText)));if(peers.length<opts().peers)return null;const ref=median(peers.map(unit));return {ref,n:peers.length,source:peers.length<5?"Favoritos · confianza baja":"Favoritos · muestra orientativa",delta:u/ref-1,verified:false}}
+function floorClass(v){
+ const s=norm(String(v||""));
+ if(!s)return null;
+ if(/bajo|entresuelo|semisotano/.test(s))return "bajo";
+ if(/atico|ultima/.test(s))return "atico";
+ if(/exterior/.test(s))return "exterior";
+ if(/interior/.test(s))return "interior";
+ const n=Number((s.match(/\\d+/)||[])[0]);
+ return Number.isFinite(n)?(n<=2?"bajo":n<=5?"medio":"alto"):s;
+}
+function weightedMedian(rows){
+ const sorted=[...rows].sort((a,b)=>a.value-b.value),total=sorted.reduce((sum,x)=>sum+x.weight,0);
+ let cumulative=0;for(const x of sorted){cumulative+=x.weight;if(cumulative>=total/2)return x.value}
+ return sorted.at(-1)?.value??null;
+}
+function benchmark(r){
+ const d=data(r),u=unit(r);if(!u||!(r.size>0))return null;
+ if(d.market>0)return {ref:d.market,n:null,source:d.source||"Referencia manual",delta:u/d.market-1,verified:false,comparables:[]};
+ const z=zone(r);if(!z||!r.history.length||d.equivalentGroup)return null;
+ const peers=state.items.filter(x=>{
+  if(!x.active||Tracker.key(x)===Tracker.key(r)||x.from||!unit(x)||!x.history.length||!(x.size>0))return false;
+  const xd=data(x);if(xd.equivalentGroup||norm(zone(x)||"")!==norm(z)||Boolean(xd.newBuild)!==Boolean(d.newBuild))return false;
+  return x.size>=r.size*.7&&x.size<=r.size*1.3;
+ }).map(x=>{
+  const xd=data(x),ratio=Math.min(x.size,r.size)/Math.max(x.size,r.size),sizeScore=clip(100-(1-ratio)*250);
+  const roomsScore=r.rooms==null||x.rooms==null?50:(r.rooms===x.rooms?100:Math.max(0,100-Math.abs(r.rooms-x.rooms)*30));
+  const rf=floorClass(r.floor),xf=floorClass(x.floor),floorScore=rf==null||xf==null?50:(rf===xf?100:rf==="bajo"&&xf==="atico"?10:45);
+  const conditionScore=!d.conditionText||!xd.conditionText?50:(norm(d.conditionText)===norm(xd.conditionText)?100:35);
+  const elevatorScore=d.elevator==null||xd.elevator==null?50:(d.elevator===xd.elevator?100:0);
+  const terraceScore=d.terrace==null||xd.terrace==null?50:(d.terrace===xd.terrace?100:0);
+  const similarity=30+20+sizeScore*.25+roomsScore*.10+floorScore*.05+conditionScore*.05+elevatorScore*.025+terraceScore*.025;
+  return {row:x,value:unit(x),similarity,weight:Math.max(.05,similarity/100)};
+ });
+ if(peers.length<opts().peers)return null;
+ const ref=weightedMedian(peers.map(x=>({value:x.value,weight:x.weight}))),quality=peers.reduce((sum,x)=>sum+x.similarity,0)/peers.length;
+ return {ref,n:peers.length,quality,source:quality<70?"Favoritos · comparabilidad limitada":quality<85?"Favoritos · comparabilidad media":"Favoritos · comparabilidad alta",delta:u/ref-1,verified:false,comparables:peers.sort((a,b)=>b.similarity-a.similarity)};
+}
 function priceAssessment(r){
  const b=benchmark(r);
  if(!b||!(b.n>=opts().peers)||!(r.size>0)||!(b.ref>0))return null;
- const comparableAsking=b.ref*r.size;
+ const valuationSize=data(r).useful>0?data(r).useful:r.size;
+ const comparableAsking=b.ref*valuationSize;
  const ageDays=r.first?Math.max(0,(Date.now()-Date.parse(r.first))/86400000):null;
  const reductions=r.history.slice(1).filter((h,i)=>h.from===r.history[i].from&&h.price<r.history[i].price).length;
  let discount=2;
@@ -23,7 +60,7 @@ function priceAssessment(r){
  else if(ageDays!=null&&ageDays>=60)discount+=1;
  if(reductions>=2)discount+=1;
  discount=Math.min(6,discount);
- return {comparableAsking,ageDays,reductions,discount,offerLow:comparableAsking*(1-(discount+2)/100),offerHigh:comparableAsking*(1-discount/100),n:b.n,source:b.source};
+ return {comparableAsking,valuationSize,quality:b.quality??null,ageDays,reductions,discount,offerLow:comparableAsking*(1-(discount+2)/100),offerHigh:comparableAsking*(1-discount/100),n:b.n,source:b.source};
 }
 function score(r){const d=data(r),b=benchmark(r),km=distance(cfg.home,d);const values={value:b&&d.market>0&&d.source?clip(50-b.delta*200):null,location:km==null?null:clip(100-km*10),size:r.size?clip(r.size/120*100):null,light:d.light??null,condition:d.condition??null,amenities:d.amenities??null,growth:d.growth??null};let sum=0,covered=0,total=0;for(const k of Object.keys(defaults)){const w=Number(cfg.weights[k])||0;total+=w;if(values[k]!=null){sum+=w*values[k];covered+=w}}return {score:covered&&total?sum/total:null,coverage:total?covered/total*100:0,km,values}}
 const active=()=>state.items.filter(r=>r.active);
@@ -173,13 +210,13 @@ if(current==="Analista"){const r=selectRow();if(!r)return;const d=data(r),b=benc
 const valuation=add(body,"section",null,"surface");add(valuation,"h3","Referencia de mercado y estrategia de oferta");
 if(assessment){
  const grid=add(valuation,"div",null,"intel-grid");
- for(const [label,value] of [["Referencia comparativa de anuncios",money(assessment.comparableAsking)],["Objetivo de oferta · rango",money(assessment.offerLow)+" – "+money(assessment.offerHigh)],["Descuento orientativo",assessment.discount+"–"+(assessment.discount+2)+"%"],["Comparables utilizados",String(assessment.n)],["Antigüedad observada",assessment.ageDays==null?"No disponible":Math.floor(assessment.ageDays)+" días"],["Bajadas registradas",String(assessment.reductions)]]){const box=add(grid,"div");add(box,"small",label);add(box,"strong",value)}
- add(valuation,"p","Método: mediana €/m² de anuncios favoritos activos de la misma zona, tipología y superficie similar (±30%), multiplicada por la superficie anunciada. El rango de oferta aplica un descuento heurístico base del 2–4%; añade 1 punto por antigüedad ≥60 días (2 puntos si ≥120) y 1 punto si constan al menos dos bajadas, con tope del 6% antes del margen adicional del rango. No son precios de cierre ni una tasación. Contrastar estado, planta, orientación, eficiencia, gastos y comparables reales antes de ofertar.","caption");
+ for(const [label,value] of [["Referencia comparativa de anuncios",money(assessment.comparableAsking)],["Objetivo de oferta · rango",money(assessment.offerLow)+" – "+money(assessment.offerHigh)],["Descuento orientativo",assessment.discount+"–"+(assessment.discount+2)+"%"],["Comparables utilizados",String(assessment.n)],["Calidad media de comparabilidad",assessment.quality==null?"—":Math.round(assessment.quality)+"/100"],["Superficie usada",assessment.valuationSize+" m²"+(assessment.valuationSize!==r.size?" útiles":" anunciados")],["Antigüedad observada",assessment.ageDays==null?"No disponible":Math.floor(assessment.ageDays)+" días"],["Bajadas registradas",String(assessment.reductions)]]){const box=add(grid,"div");add(box,"small",label);add(box,"strong",value)}
+ add(valuation,"p","Método: mediana ponderada de €/m² de favoritos activos de la misma microzona, tipología y superficie similar (±30%). La ponderación considera similitud de superficie, habitaciones, planta, estado, ascensor y terraza cuando esos datos están disponibles. Si existe superficie útil verificada, se utiliza para trasladar el €/m²; si no, se usa la superficie anunciada. Los datos ausentes no se presumen iguales. El rango de oferta aplica un descuento heurístico base del 2–4%; añade 1 punto por antigüedad ≥60 días (2 puntos si ≥120) y 1 punto si constan al menos dos bajadas, con tope del 6% antes del margen adicional del rango. No son precios de cierre ni una tasación. Contrastar estado, planta, orientación, eficiencia, gastos y comparables reales antes de ofertar.","caption");
 }else{
  add(valuation,"p","Estimación no disponible: hacen falta comparables suficientes y homogéneos (mínimo "+opts().peers+"), con histórico de precio, misma zona y tipología, y superficie dentro de ±30%. Una referencia manual €/m² no basta para generar automáticamente un precio objetivo. Completa los datos o incorpora comparables antes de utilizar un rango de oferta.","sub");
 }
 add(body,"p","Analista explicable por reglas locales; no usa un modelo generativo ni analiza fotos.");
-if(d.sourceUrl){const box=add(body,"div",null,"intel-source");add(box,"strong","Ficha pública recuperada · copia de hace "+d.cacheAge);add(box,"p",[d.address,d.zone,d.baths?d.baths+" baños":null,d.useful?d.useful+" m² útiles":null,d.orientation,d.year,d.conditionText,d.features,d.community?money(d.community)+"/mes de comunidad":null].filter(Boolean).join(" · "));add(box,"p","Precio en copia antigua: "+money(d.cachedPrice)+". No sustituye el precio actual ni inicia un histórico.");box.append(external("Fuente: Idealista",Tracker.link(r)));}else add(body,"p","Ficha pública todavía no validada.","sub");add(body,"p",b?"Desviación frente a "+b.source+": "+(b.delta*100).toFixed(1)+"%.":"No hay referencia de mercado suficiente.");add(body,"p",s.km==null?"Distancia pendiente de coordenadas.":"Distancia en línea recta: "+s.km.toFixed(2)+" km.");add(body,"p","Comprobar superficie útil, orientación, ruido, derramas, ITE, cargas y coste de reforma. "+(r.floor==="Bajo"?"Especial atención a privacidad y humedad.":"")+(r.from?" Verificar precio de unidad, entrega y garantías.":""));add(body,"h3","Enriquecer ficha");const g=add(body,"div",null,"intel-grid");field(g,"Barrio",zone(r),v=>patch(r,"zone",v),"text");field(g,"Referencia externa €/m²",d.market,v=>patch(r,"market",v>0?v:null));field(g,"Fuente y fecha de referencia",d.source,v=>patch(r,"source",v),"text");field(g,"Latitud del anuncio",d.lat,v=>patch(r,"lat",v));field(g,"Longitud del anuncio",d.lon,v=>patch(r,"lon",v));for(const k of ["light","condition","amenities","growth"])field(g,labels[k]+" (0–100)",d[k],v=>patch(r,k,v==null?null:clip(v)));body.append(button("Actualizar análisis",draw,"primary"),external("Buscar ubicación en OpenStreetMap","https://www.openstreetmap.org/search?query="+encodeURIComponent(r.title+", Madrid")));add(body,"p","Campos guardados únicamente en este navegador; incluidos al descargar una copia privada completa.","sub")}
+if(d.sourceUrl){const box=add(body,"div",null,"intel-source");add(box,"strong","Ficha pública recuperada · copia de hace "+d.cacheAge);add(box,"p",[d.address,d.zone,d.baths?d.baths+" baños":null,d.useful?d.useful+" m² útiles":null,d.orientation,d.year,d.conditionText,d.features,d.community?money(d.community)+"/mes de comunidad":null].filter(Boolean).join(" · "));add(box,"p","Precio en copia antigua: "+money(d.cachedPrice)+". No sustituye el precio actual ni inicia un histórico.");box.append(external("Fuente: Idealista",Tracker.link(r)));}else add(body,"p","Ficha pública todavía no validada.","sub");add(body,"p",b?"Desviación frente a "+b.source+": "+(b.delta*100).toFixed(1)+"%.":"No hay referencia de mercado suficiente.");add(body,"p",s.km==null?"Distancia pendiente de coordenadas.":"Distancia en línea recta: "+s.km.toFixed(2)+" km.");add(body,"p","Comprobar superficie útil, orientación, ruido, derramas, ITE, cargas y coste de reforma. "+(r.floor==="Bajo"?"Especial atención a privacidad y humedad.":"")+(r.from?" Verificar precio de unidad, entrega y garantías.":""));add(body,"h3","Enriquecer ficha");const g=add(body,"div",null,"intel-grid");field(g,"Barrio / microzona",zone(r),v=>patch(r,"zone",v),"text");field(g,"Superficie útil verificada (m²)",d.useful,v=>patch(r,"useful",v));field(g,"Año de construcción",d.year,v=>patch(r,"year",v));field(g,"Estado / reforma (texto)",d.conditionText,v=>patch(r,"conditionText",v),"text");field(g,"Ascensor (sí/no)",d.elevator==null?"":String(d.elevator),v=>patch(r,"elevator",v===""?null:v==="true"),"text");field(g,"Terraza (sí/no)",d.terrace==null?"":String(d.terrace),v=>patch(r,"terrace",v===""?null:v==="true"),"text");field(g,"Referencia externa €/m²",d.market,v=>patch(r,"market",v>0?v:null));field(g,"Fuente y fecha de referencia",d.source,v=>patch(r,"source",v),"text");field(g,"Latitud del anuncio",d.lat,v=>patch(r,"lat",v));field(g,"Longitud del anuncio",d.lon,v=>patch(r,"lon",v));for(const k of ["light","condition","amenities","growth"])field(g,labels[k]+" (0–100)",d[k],v=>patch(r,k,v==null?null:clip(v)));body.append(button("Actualizar análisis",draw,"primary"),external("Buscar ubicación en OpenStreetMap","https://www.openstreetmap.org/search?query="+encodeURIComponent(r.title+", Madrid")));add(body,"p","Campos guardados únicamente en este navegador; incluidos al descargar una copia privada completa. Ascensor y terraza admiten sí/no; deja el campo vacío si no está confirmado. El año se conserva como contexto y no ajusta todavía el precio automáticamente.","sub")}
 }
 window.purchaseFigures=r=>purchaseScenario(r,data(r));
 window.purchaseDisplay=r=>{const metric=opts().metric,v=purchaseScenario(r,data(r));return metric+" · "+money(v[{"Coste total":"total","Efectivo inicial":"cash","Cuota mensual":"monthly"}[metric]])};
