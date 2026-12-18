@@ -15,7 +15,7 @@ OUT = Path("data/registral-madrid-secondary.json")
 HEADERS = {"User-Agent": "Vivienda-Idealista-Tracker/1.0", "Accept": "application/json"}
 TARGETS = {
     "Nueva España", "Hispanoamérica", "Ciudad Jardín", "Prosperidad", "El Viso",
-    "Concepción", "San Pascual", "San Juan Bautista", "Colina", "Quintana",
+    "La Concepción", "San Pascual", "San Juan Bautista", "Colina", "Quintana",
     "Atalaya", "Costillares",
 }
 
