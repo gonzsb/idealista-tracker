@@ -94,9 +94,8 @@ def main() -> None:
         "indicators": sorted({row["indicator"] for row in records}),
         "records": records,
         "methodologyNote": (
-            "Precios estimados modelizados para una cesta de referencia; "
-            "no equivalen a medias directas de las compraventas del trimestre "
-            "ni a precios de oferta."
+            "Serie de índice de precios de vivienda usada y tasas de variación "
+            "trimestral/anual. Este recurso no contiene niveles de precio en €/m²."
         ),
     }
     OUT.parent.mkdir(parents=True, exist_ok=True)
