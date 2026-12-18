@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Probe official IECM statistical-resource endpoints for dataset 307_000013."""
+"""Probe official IECM statistical-resource endpoints for dataset 307_000013.\n\nTemporary connectivity validation.\n"""
 import urllib.request
 from urllib.error import HTTPError, URLError
 
