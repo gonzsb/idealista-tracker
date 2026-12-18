@@ -238,6 +238,27 @@ if(current==="Mercado"){
    add(official,"p",ctx.territorial.description,"caption");
    const areas=add(official,"div",null,"intel-grid");
    for(const area of ctx.territorial.priorityAreas){const card=add(areas,"div",null,"surface");add(card,"small",area.areas.join(" · "));add(card,"strong",area.district);add(card,"p",area.note,"caption")}
+   const districtBox=add(official,"div",null,"surface");
+   add(districtBox,"h4","Series oficiales por distrito");
+   add(districtBox,"p","Cargando observaciones territoriales validadas…","caption");
+   fetch("data/market-districts.json?v=20261218-district-series1").then(response=>{if(!response.ok)throw new Error("HTTP "+response.status);return response.json()}).then(market=>{
+    districtBox.replaceChildren();
+    add(districtBox,"h4","Series oficiales por distrito · "+(market.latestPeriod||"último periodo"));
+    add(districtBox,"p",market.recordCount+" observaciones · "+market.districtCount+" distritos · descarga "+humanDate(market.fetchedAt.slice(0,10)),"caption");
+    const normalizeText=value=>norm(String(value||"")).replace(/\\s+/g," ").trim();
+    for(const area of ctx.territorial.priorityAreas){
+     const key=normalizeText(area.district);
+     const rows=market.records.filter(row=>{const territory=normalizeText(row.district);return territory===key||territory.endsWith(" "+key)||territory.includes(key)});
+     const latest=rows.filter(row=>String(row.year)+"-"+String(row.period)===market.latestPeriod);
+     const selected=latest.filter(row=>/precio estimado/i.test(row.indicator)).sort((a,b)=>{const am=/mediana|mediano/i.test(a.indicator)?0:/media|promedio/i.test(a.indicator)?1:2;const bm=/mediana|mediano/i.test(b.indicator)?0:/media|promedio/i.test(b.indicator)?1:2;return am-bm}).slice(0,3);
+     const card=add(districtBox,"div",null,"surface");
+     add(card,"strong",area.district);
+     if(selected.length){for(const row of selected)add(card,"p",row.indicator+": "+Number(row.value).toLocaleString("es-ES",{maximumFractionDigits:1})+" "+row.unit)}
+     else{add(card,"p",latest.length?latest.map(row=>row.indicator+": "+row.value+" "+row.unit).slice(0,3).join(" · "):"No hay observación reconocible para este distrito y periodo en el recurso descargado.","caption")}
+    }
+    add(districtBox,"p",market.methodologyNote,"caption");
+    const source=add(districtBox,"p");source.append(external("Dataset oficial y licencia CC BY",market.sourceUrl));
+   }).catch(error=>{districtBox.replaceChildren();add(districtBox,"h4","Series distritales pendientes");add(districtBox,"p","No se pudo cargar data/market-districts.json: "+error.message,"caption")});
    add(official,"p",ctx.territorial.estimateCaveat,"caption");
    const links=add(official,"div",null,"intel-actions");
    for(const source of ctx.territorial.sources){const line=add(links,"p");line.append(external(source.name,source.url))}
