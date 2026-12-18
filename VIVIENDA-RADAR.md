@@ -75,3 +75,16 @@ La automatización no está habilitada todavía. En las pruebas de GitHub Action
 Fuente interactiva: https://servpub.madrid.es/CSEBD_WBINTER/seleccionSerie.html?numSerie=0504020100060
 
 Hasta resolver el bloqueo de acceso, los precios registrales por barrio quedan pendientes de integración. Cuando se obtenga una exportación oficial, deberá conservar año, tipo de vivienda, indicador, distrito/barrio y valores ausentes por el umbral de 15 casos; no debe interpretarse la ausencia de dato como precio cero. La cobertura municipal no debe presentarse como cobertura específica de cada barrio.
+
+
+## Referencia registral secundaria por barrio (2025)
+
+Se ha localizado una reproducción pública de la estadística registral municipal que declara como fuente original el Colegio de Registradores vía Ayuntamiento de Madrid. Publica una capa JSON abierta con precios por barrio, distinción nueva/usada, compraventas y superficie media. Esta vía permite recuperar una referencia exploratoria mientras el servidor municipal devuelve HTTP 403 a las descargas automatizadas.
+
+La integración se mantiene deliberadamente separada del dato oficial directo: `data/registral-madrid-secondary.json` incluye el estado `secondary_republication_unverified`. El proceso conserva únicamente los campos atribuidos a la estadística registral; excluye puntuaciones, alquileres, rentas y previsiones del publicador. La tabla del módulo Mercado la muestra como contexto, con advertencia visible. No interviene en scoring, comparables automáticos, tasación ni recomendación de oferta.
+
+Antes de elevarla a referencia oficial debe cotejarse fila a fila con la exportación del Banco de Datos municipal, confirmar unidades, tipos y cobertura, y documentar la metodología de cualquier diferencia. La ausencia de valor no debe interpretarse como cero. Arturo Soria no es un barrio administrativo y no se asigna a un barrio sin dirección verificada.
+
+- Publicador y descarga: https://sukelly.com/datos
+- Recurso JSON: https://sukelly.com/data/metrics.json
+- Fuente municipal declarada: https://servpub.madrid.es/CSEBD_WBINTER/seleccionSerie.html?numSerie=0504020100060
