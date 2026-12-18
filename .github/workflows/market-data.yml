@@ -7,6 +7,7 @@ on:
     paths:
       - ".github/workflows/market-data.yml"
       - "scripts/update_market_districts.py"
+      - "data/market-context.json"
 permissions:
   contents: write
 concurrency:
