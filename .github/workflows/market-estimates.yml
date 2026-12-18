@@ -1,0 +1,44 @@
+name: Actualizar estimaciones oficiales €/m² por distrito
+on:
+  schedule:
+    - cron: "41 7 * * 1"
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/market-estimates.yml"
+      - "scripts/update_market_estimates.py"
+permissions:
+  contents: write
+concurrency:
+  group: vivienda-market-estimates
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate updater
+        run: |
+          python -m py_compile scripts/update_market_estimates.py
+          git diff --check
+      - name: Download official modelled estimates
+        run: python scripts/update_market_estimates.py
+      - name: Commit refreshed data
+        run: |
+          git add data/market-estimates.json
+          if git diff --cached --quiet; then
+            echo "Official price estimates unchanged"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh official district price estimates"
+          for attempt in 1 2 3; do
+            if git pull --rebase origin main && git push origin HEAD:main; then exit 0; fi
+            git rebase --abort || true
+            sleep $((attempt * 5))
+          done
+          exit 1
