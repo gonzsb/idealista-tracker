@@ -85,6 +85,7 @@ def main():
         raise RuntimeError(f"El periodo más reciente {latest} solo tiene {len(latest_rows)} distritos")
     typology_rows, typology_bytes = fetch_resource("307_000015")
     age_rows, age_bytes = fetch_resource("307_000016")
+    zone_rows, zone_bytes = fetch_resource("307_000014")
     regional_typology = parse_regional(typology_rows, {
         "category": "TIPOLOGIA_SUPERFICIE#es",
         "categoryCode": "TIPOLOGIA_SUPERFICIE_CODE",
@@ -95,6 +96,29 @@ def main():
         "buildingAge": "ANIO_ANTIGUEDAD#es",
         "buildingAgeCode": "ANIO_ANTIGUEDAD_CODE",
     })
+    zone_dimension_keys = [
+        key for key in (zone_rows[0].keys() if zone_rows else [])
+        if (key.endswith("#es") or key.endswith("_CODE"))
+        and key not in {"TIME_PERIOD_CODE", "OBS_VALUE"}
+    ]
+    regional_zones = []
+    for row in zone_rows:
+        period = (row.get("TIME_PERIOD_CODE") or "").strip()
+        value_raw = (row.get("OBS_VALUE") or "").strip()
+        if not period or not value_raw:
+            continue
+        try:
+            value = float(value_raw.replace(",", "."))
+            year, quarter = period.split("-Q")
+            year, quarter = int(year), int(quarter)
+        except (ValueError, TypeError):
+            continue
+        item = {"period": period, "year": year, "quarter": quarter, "value": value, "unit": "€/m²"}
+        for key in zone_dimension_keys:
+            item[key] = (row.get(key) or "").strip()
+        regional_zones.append(item)
+    if len(regional_zones) < 100 or not zone_dimension_keys:
+        raise RuntimeError(f"Dataset de zonas incompleto: {len(regional_zones)} observaciones; dimensiones {zone_dimension_keys}")
     if len(regional_typology) < 200 or len(regional_age) < 400:
         raise RuntimeError(f"Segmentos regionales incompletos: tipología/superficie {len(regional_typology)}, antigüedad {len(regional_age)}")
     payload = {
@@ -114,8 +138,11 @@ def main():
         "records": sorted(records, key=lambda r: (r["district"], r["year"], r["quarter"])),
         "regionalTypologySurface": regional_typology,
         "regionalBuildingAge": regional_age,
+        "regionalZones": regional_zones,
+        "regionalZoneDimensionKeys": zone_dimension_keys,
         "regionalLatestPeriod": latest,
         "regionalTypologySourceUrl": "https://iestadis.edatos.io/statistical-visualizer/visualizer/data.html?agencyId=IECM&resourceId=307_000015&resourceType=dataset&version=~latest",
+        "regionalZoneSourceUrl": "https://iestadis.edatos.io/statistical-visualizer/visualizer/data.html?agencyId=IECM&resourceId=307_000014&resourceType=dataset&version=~latest",
         "regionalBuildingAgeSourceUrl": "https://iestadis.edatos.io/statistical-visualizer/visualizer/data.html?agencyId=IECM&resourceId=307_000016&resourceType=dataset&version=~latest",
         "methodologyNote": (
             "Precio estimado promedio (€/m²) de vivienda de segunda mano por distrito. "
@@ -126,7 +153,7 @@ def main():
     }
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"Actualizado {OUT}: distritos {len(records)}, tipología/superficie {len(regional_typology)}, antigüedad {len(regional_age)}, último {latest}, bytes {byte_count + typology_bytes + age_bytes}")
+    print(f"Actualizado {OUT}: distritos {len(records)}, tipología/superficie {len(regional_typology)}, antigüedad {len(regional_age)}, último {latest}, bytes {byte_count + typology_bytes + age_bytes + zone_bytes}")
 
 if __name__ == "__main__":
     main()
