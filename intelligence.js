@@ -325,6 +325,16 @@ if(current==="Mercado"){
      add(ageHead,"th","Tipología");add(ageHead,"th","Antigüedad");add(ageHead,"th","Precio estimado €/m²");
      ageRows.forEach(item=>{const tr=add(ageTable,"tr");add(tr,"td",item.typology);add(tr,"td",item.buildingAge);add(tr,"td",Number(item.value).toLocaleString("es-ES")+" €")});
      const typologySource=add(ageDetails,"p");typologySource.append(external("Fuente oficial · tipología, superficie y antigüedad",estimates.regionalTypologySourceUrl));
+     const zoneDetails=add(districtBox,"details",null,"surface");
+     add(zoneDetails,"summary","Contexto territorial · zonas estadísticas de la Comunidad de Madrid");
+     add(zoneDetails,"p","Son 11 grandes zonas estadísticas más Madrid municipio. No corresponden a barrios ni permiten asignar directamente una vivienda de Hispanoamérica, Nueva España o Arturo Soria. Se muestran solo como contexto regional.","caption");
+     const zoneRows=estimates.regionalZones.filter(item=>item.period===estimates.regionalLatestPeriod).sort((a,b)=>String(a["TERRITORIO#es"]).localeCompare(String(b["TERRITORIO#es"]),"es"));
+     const zoneWrap=add(zoneDetails,"div",null,"scroll");
+     const zoneTable=add(zoneWrap,"table"),zoneHead=add(zoneTable,"tr");
+     add(zoneHead,"th","Zona estadística");add(zoneHead,"th","Precio estimado promedio €/m²");
+     zoneRows.forEach(item=>{const tr=add(zoneTable,"tr");add(tr,"td",item["TERRITORIO#es"]);add(tr,"td",Number(item.value).toLocaleString("es-ES")+" €")});
+     const zoneSource=add(zoneDetails,"p");zoneSource.append(external("Fuente oficial · precio estimado por zona estadística",estimates.regionalZoneSourceUrl));
+     add(districtBox,"p","La colección pública de precios estimados de la base 2025 publica indicadores de precio medio/promedio; no se ha localizado una tabla descargable de mediana para el desglose distrital. No se calcula una mediana a partir del promedio.","caption");
     }).catch(error=>{add(districtBox,"p","No se pudieron cargar las estimaciones oficiales €/m²: "+error.message,"caption")});
     const source=add(districtBox,"p");source.append(external("Dataset oficial y licencia CC BY",market.sourceUrl));
    }).catch(error=>{districtBox.replaceChildren();add(districtBox,"h4","Series distritales pendientes");add(districtBox,"p","No se pudo cargar data/market-districts.json: "+error.message,"caption")});
