@@ -1,0 +1,26 @@
+name: Inspeccionar fuente municipal de precios
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "scripts/inspect_municipal_market.py"
+permissions:
+  contents: write
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install openpyxl
+      - name: Download and inspect official workbook
+        run: python scripts/inspect_municipal_market.py
+      - name: Save inspection
+        run: |
+          git add data/municipal-market-inspection.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Inspect municipal registry price workbook"
+          git push
