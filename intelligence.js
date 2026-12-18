@@ -230,19 +230,20 @@ if(current==="Mercado"){
  fetch("data/market-estimates.json?v=20261218-favorite-district-benchmark1").then(response=>{if(!response.ok)throw new Error("HTTP "+response.status);return response.json()}).then(estimates=>{
   localBox.replaceChildren();
   add(localBox,"h3","Contraste con precio oficial estimado por distrito · "+estimates.latestPeriod);
+  const normalizeDistrict=value=>String(value||"").normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLowerCase().trim();
   const areaToDistrict=new Map();
-  const districtNames=new Set(estimates.districts.map(name=>norm(name)));
-  for(const [district,areas] of [["Chamartín",["Nueva España","Hispanoamérica","Ciudad Jardín","Prosperidad","El Viso"]],["Ciudad Lineal",["Ciudad Lineal","Concepción","San Pascual","San Juan Bautista","Colina","Quintana"]]])for(const area of areas)areaToDistrict.set(norm(area),district);
-  const eligible=active().filter(r=>r.type==="inmueble"&&!r.from&&!data(r).newBuild);
+  const districtNames=new Set(estimates.districts.map(name=>normalizeDistrict(name)));
+  for(const [district,areas] of [["Chamartín",["Nueva España","Hispanoamérica","Ciudad Jardín","Prosperidad","El Viso"]],["Ciudad Lineal",["Ciudad Lineal","Concepción","San Pascual","San Juan Bautista","Colina","Quintana"]]])for(const area of areas)areaToDistrict.set(normalizeDistrict(area),district);
+  const eligible=active().filter(r=>r.type==="inmueble"&&!r.from&&!data(r).newBuild&&!/obra nueva|promocion|promoción/i.test(r.title||""));
   const rows=eligible.map(r=>{
-   const d=data(r),z=zone(r),explicit=d.district&&districtNames.has(norm(d.district))?d.district:null;
-   const district=explicit||areaToDistrict.get(norm(z||""));
-   const official=district?estimates.records.find(x=>norm(x.district)===norm(district)&&x.period===estimates.latestPeriod):null;
-   const asking=valuationUnit(r),delta=official&&asking>0?asking/official.value-1:null;
+   const d=data(r),z=zone(r),explicit=d.district&&districtNames.has(normalizeDistrict(d.district))?d.district:null;
+   const district=explicit||areaToDistrict.get(normalizeDistrict(z||""));
+   const official=district?estimates.records.find(x=>normalizeDistrict(x.district)===normalizeDistrict(district)&&x.period===estimates.latestPeriod):null;
+   const asking=r.price>0&&r.size>0?r.price/r.size:null,delta=official&&asking>0?asking/official.value-1:null;
    return [r.title,district||"Sin asignación fiable",asking?fmt(asking):"—",official?fmt(official.value):"—",delta==null?"—":(delta>0?"+":"")+(delta*100).toFixed(1)+"%",official?"IPVCM · "+official.period:"No comparable"];
   });
   table(["Vivienda","Distrito de referencia","€/m² anuncio","€/m² oficial estimado","Diferencial","Cobertura"],rows);
-  add(localBox,"p","El diferencial compara el €/m² anunciado (usando superficie útil cuando está disponible y es coherente; en otro caso, superficie del anuncio) con una estimación modelizada de vivienda usada por distrito. No homogeneiza antigüedad, microzona ni tipología y no constituye una tasación ni una recomendación automática de oferta. Las viviendas de obra nueva y Arturo Soria sin distrito confirmado se excluyen del contraste.","caption");
+  add(localBox,"p","El diferencial compara precio y superficie anunciados (€/m²) con una estimación modelizada de vivienda usada por distrito. La estadística utiliza superficie construida homogénea, por lo que la diferencia de bases de superficie puede distorsionar el resultado. Tampoco homogeneiza antigüedad, microzona ni tipología: es una señal contextual, no una tasación ni una recomendación de oferta. Se excluye obra nueva y Arturo Soria sin distrito confirmado.","caption");
   const source=add(localBox,"p");source.append(external("Fuente oficial IPVCM · precio estimado promedio por distrito",estimates.sourceUrl));
  }).catch(error=>{localBox.replaceChildren();add(localBox,"h3","Contraste distrital pendiente");add(localBox,"p","No se pudieron cargar las estimaciones oficiales: "+error.message,"caption")});
  const official=add(body,"section",null,"surface");
