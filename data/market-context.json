@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-18",
+  "referencePeriod": "2026-T3",
+  "releaseDate": "2026-12-04",
+  "scope": "Indicadores oficiales de evolución de precios de vivienda. No constituyen una valoración individual ni una referencia €/m² para cada barrio.",
+  "indicators": [
+    {
+      "id": "ine-spain-total-yoy",
+      "label": "España · vivienda total",
+      "scope": "Nacional",
+      "measure": "Variación anual",
+      "value": 11.9,
+      "unit": "%",
+      "source": "INE · IPV base 2025, 3T 2026",
+      "url": "https://www.ine.es/dyngs/Prensa/IPV3T26.htm",
+      "kind": "transaction_index"
+    },
+    {
+      "id": "ine-madrid-total-yoy",
+      "label": "Comunidad de Madrid · vivienda total",
+      "scope": "Comunidad de Madrid",
+      "measure": "Variación anual",
+      "value": 11.7,
+      "unit": "%",
+      "source": "INE · IPV base 2025, 3T 2026",
+      "url": "https://www.ine.es/dyngs/Prensa/es/IPV3T26.htm",
+      "kind": "transaction_index"
+    },
+    {
+      "id": "ine-spain-new-yoy",
+      "label": "España · vivienda nueva",
+      "scope": "Nacional",
+      "measure": "Variación anual",
+      "value": 10.4,
+      "unit": "%",
+      "source": "INE · IPV base 2025, 3T 2026",
+      "url": "https://www.ine.es/dyngs/Prensa/IPV3T26.htm",
+      "kind": "transaction_index"
+    },
+    {
+      "id": "ine-spain-used-yoy",
+      "label": "España · segunda mano",
+      "scope": "Nacional",
+      "measure": "Variación anual",
+      "value": 12.1,
+      "unit": "%",
+      "source": "INE · IPV base 2025, 3T 2026",
+      "url": "https://www.ine.es/dyngs/Prensa/IPV3T26.htm",
+      "kind": "transaction_index"
+    },
+    {
+      "id": "ine-spain-total-qoq",
+      "label": "España · vivienda total",
+      "scope": "Nacional",
+      "measure": "Variación trimestral",
+      "value": 2.7,
+      "unit": "%",
+      "source": "INE · IPV base 2025, 3T 2026",
+      "url": "https://www.ine.es/dyngs/Prensa/IPV3T26.htm",
+      "kind": "transaction_index"
+    },
+    {
+      "id": "ine-madrid-used-yoy",
+      "label": "Comunidad de Madrid · segunda mano",
+      "scope": "Comunidad de Madrid",
+      "measure": "Variación anual",
+      "value": 10.1,
+      "unit": "%",
+      "source": "IECM · IPVCM base 2025, 3T 2026",
+      "url": "https://web.comunidad.madrid/iestadis/fijas/coyuntu/economicos/indice_precios_vivienda_base_2025_intedatos.htm",
+      "kind": "regional_transaction_index"
+    },
+    {
+      "id": "ine-madrid-used-qoq",
+      "label": "Comunidad de Madrid · segunda mano",
+      "scope": "Comunidad de Madrid",
+      "measure": "Variación trimestral",
+      "value": 1.5,
+      "unit": "%",
+      "source": "IECM · IPVCM base 2025, 3T 2026",
+      "url": "https://web.comunidad.madrid/iestadis/fijas/coyuntu/economicos/indice_precios_vivienda_base_2025_intedatos.htm",
+      "kind": "regional_transaction_index"
+    }
+  ],
+  "methodology": [
+    "El IPV del INE mide la evolución de precios de compraventa de vivienda libre a partir de viviendas escrituradas; no es un índice de precios anunciados.",
+    "El IPVCM de la Comunidad de Madrid se basa en registros administrativos tributarios y publica evolución de segunda mano con desgloses territoriales y tipológicos.",
+    "Los indicadores nacionales y autonómicos proceden de operaciones estadísticas distintas. No deben combinarse en una única tasa ni convertirse directamente en €/m² de un inmueble.",
+    "No se incluyen aquí cifras por distrito ni barrio porque la descarga y validación de la tabla territorial aún no está automatizada."
+  ],
+  "sources": [
+    {
+      "name": "INE · IPV, tercer trimestre de 2026",
+      "url": "https://www.ine.es/dyngs/Prensa/IPV3T26.htm"
+    },
+    {
+      "name": "Comunidad de Madrid · IPVCM, base 2025",
+      "url": "https://web.comunidad.madrid/iestadis/fijas/coyuntu/economicos/indice_precios_vivienda_base_2025_intedatos.htm"
+    },
+    {
+      "name": "IECM · Explorador de datos territoriales y tipológicos",
+      "url": "https://iestadis.edatos.io/statistical-visualizer/visualizer/collection.html?agencyId=IECM&resourceId=307_000002&resourceType=collection"
+    }
+  ]
+}
