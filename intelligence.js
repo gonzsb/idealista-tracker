@@ -241,12 +241,37 @@ if(current==="Simulador"){
 if(current==="Analista"){const r=selectRow();if(!r)return;const d=data(r),b=benchmark(r),s=score(r),assessment=priceAssessment(r);add(body,"h3",price(r)+" · "+fmt(unit(r))+"/m²");
 const valuation=add(body,"section",null,"surface");add(valuation,"h3","Referencia de mercado y estrategia de oferta");
 if(assessment){
- const grid=add(valuation,"div",null,"intel-grid");
- for(const [label,value] of [["Referencia comparativa de anuncios",money(assessment.comparableAsking)],["Objetivo de oferta · rango",assessment.canSuggestOffer?money(assessment.offerLow)+" – "+money(assessment.offerHigh):"No recomendado · confianza baja"],["Descuento orientativo",assessment.discount+"–"+(assessment.discount+2)+"%"],["Confianza estadística",assessment.confidence],["Comparables válidos",assessment.n+" de "+assessment.rawN],["Atípicos excluidos",String(assessment.outlierCount)],["Similitud media",assessment.quality==null?"—":Math.round(assessment.quality)+"/100"],["Cobertura de atributos",assessment.attributeCoverage==null?"—":Math.round(assessment.attributeCoverage)+"%"],["Dispersión intercuartílica",assessment.dispersion==null?"—":assessment.dispersion.toFixed(1)+"%"],["Rango €/m² de comparables",money(assessment.min)+" – "+money(assessment.max)],["MAD €/m²",money(assessment.mad)],["Superficie usada",assessment.valuationSize+" m²"+(assessment.valuationSize!==r.size?" útiles":" anunciados")],["Días en seguimiento",assessment.ageDays==null?"No disponible":Math.floor(assessment.ageDays)+" días"],["Bajadas registradas",String(assessment.reductions)]]){const box=add(grid,"div");add(box,"small",label);add(box,"strong",value)}
+ const headline=add(valuation,"div",null,"intel-grid");
+ const reference=add(headline,"div",null,"surface");
+ add(reference,"small","REFERENCIA CENTRAL · PRECIOS ANUNCIADOS");
+ add(reference,"h2",money(assessment.comparableAsking));
+ add(reference,"p",money(assessment.ref)+" / m² · mediana ponderada de anuncios comparables","caption");
+ const confidence=add(headline,"div",null,"surface");
+ add(confidence,"small","FIABILIDAD DE LA ESTIMACIÓN");
+ add(confidence,"h2",assessment.confidence);
+ add(confidence,"p",assessment.n+" comparables válidos de "+assessment.rawN+" · "+assessment.outlierCount+" atípicos excluidos","caption");
+ const strategy=add(valuation,"section",null,"surface");
+ add(strategy,"h3","Rango de negociación orientativo");
+ if(assessment.canSuggestOffer){
+  const scenarios=add(strategy,"div",null,"intel-grid");
+  const cases=[
+   ["Prudente",assessment.offerLow,assessment.discount+2,"Mayor margen de seguridad"],
+   ["Central",assessment.comparableAsking*(1-(assessment.discount+1)/100),assessment.discount+1,"Punto de partida equilibrado"],
+   ["Agresivo",assessment.offerHigh,assessment.discount,"Más próximo al precio anunciado"]
+  ];
+  for(const [name,value,pct,note] of cases){const card=add(scenarios,"div",null,"surface");add(card,"small",name.toUpperCase()+" · −"+pct+"%");add(card,"h2",money(value));add(card,"p",note,"caption")}
+  add(strategy,"p","Escenarios heurísticos sobre la referencia de anuncios; no son precios de cierre ni una predicción de aceptación. Ajustar tras visitar, revisar documentación y contrastar operaciones comparables.","caption");
+ }else{
+  add(strategy,"h3","No se recomienda proponer una oferta automática");
+  add(strategy,"p","La confianza estadística es baja. Se muestra la referencia de anuncios, pero no se calcula un rango de negociación hasta disponer de una muestra más sólida.","caption");
+ }
+ const metrics=add(valuation,"div",null,"intel-grid");
+ for(const [label,value] of [["Descuento base aplicado",assessment.discount+"–"+(assessment.discount+2)+"%"],["Similitud media",assessment.quality==null?"—":Math.round(assessment.quality)+"/100"],["Cobertura de atributos",assessment.attributeCoverage==null?"—":Math.round(assessment.attributeCoverage)+"%"],["Dispersión intercuartílica",assessment.dispersion==null?"—":assessment.dispersion.toFixed(1)+"%"],["Rango €/m²",money(assessment.min)+" – "+money(assessment.max)],["MAD €/m²",money(assessment.mad)],["Superficie de valoración",assessment.valuationSize+" m²"+(assessment.valuationSize!==r.size?" útiles":" anunciados")],["Días en seguimiento",assessment.ageDays==null?"No disponible":Math.floor(assessment.ageDays)+" días"],["Bajadas registradas",String(assessment.reductions)]]){const box=add(metrics,"div");add(box,"small",label);add(box,"strong",value)}
  const compWrap=add(valuation,"div",null,"scroll"),compTable=add(compWrap,"table"),compHead=add(compTable,"tr");
- ["Comparables que sustentan el cálculo","€/m²","Similitud","Atributos disponibles"].forEach(x=>add(compHead,"th",x));
+ ["Comparables · precios de anuncio","€/m²","Similitud","Atributos disponibles"].forEach(x=>add(compHead,"th",x));
  for(const item of assessment.comparables.slice(0,8)){const row=add(compTable,"tr");add(row,"td",item.row.title);add(row,"td",money(item.value));add(row,"td",Math.round(item.similarity)+"/100");add(row,"td",Math.round(item.attributeCoverage)+"%")}
- add(valuation,"p","Método: mediana ponderada de €/m² de favoritos activos de la misma microzona, tipología y superficie similar (±30%). La ponderación considera similitud de superficie, habitaciones, planta, estado, ascensor y terraza cuando esos datos están disponibles; los pesos de atributos no informados se redistribuyen y la cobertura se muestra por separado. Los comparables con más atributos verificados reciben mayor peso. Se identifican valores atípicos mediante MAD modificado (umbral 3,5) o, cuando MAD es cero, regla de Tukey 1,5×IQR; solo se excluyen si permanece el mínimo de comparables exigido. La confianza es alta con al menos 5 comparables válidos, similitud ≥85, cobertura ≥65% e IQR ≤15%; media con al menos 3, similitud ≥75, cobertura ≥45% e IQR ≤30%; el resto es baja. Se muestran rango, MAD e IQR para hacer visible la heterogeneidad; la confianza baja exige revisión manual y no debe interpretarse como precisión. Si existe superficie útil verificada, se utiliza para trasladar el €/m²; si no, se usa la superficie anunciada. Los datos ausentes no se presumen iguales. El rango de oferta aplica un descuento heurístico del 2–4%; añade 1 punto únicamente si constan al menos dos bajadas de precio verificadas en el histórico. Los días en seguimiento se muestran como dato operativo y no se confunden con la antigüedad real del anuncio ni se usan para inferir margen de negociación. No son precios de cierre ni una tasación. Contrastar estado, planta, orientación, eficiencia, gastos y comparables reales antes de ofertar.","caption");
+ add(valuation,"p","Método: mediana ponderada de €/m² de favoritos activos de la misma microzona, tipología y superficie similar (±30%). Son precios publicados/solicitados, no transacciones. La ponderación considera superficie, habitaciones, planta, año, estado, ascensor y terraza cuando están informados; los atributos ausentes no se presumen iguales. Los atípicos se detectan mediante MAD modificado (umbral 3,5) o regla de Tukey cuando MAD es cero; solo se excluyen si permanece la muestra mínima. Confianza alta: ≥5 comparables, similitud ≥85, cobertura ≥65% e IQR ≤15%; media: ≥3, similitud ≥75, cobertura ≥45% e IQR ≤30%; el resto baja. Los escenarios aplican descuentos heurísticos del "+assessment.discount+"–"+(assessment.discount+2)+"%, añadiendo un punto únicamente si constan al menos dos bajadas verificadas. No se incorporan fuentes externas ni precios de cierre en esta versión. La referencia no es una tasación; revisar individualmente estado, planta, orientación, eficiencia, gastos y documentación.","caption");
+
 }else{
  add(valuation,"p","Estimación no disponible: hacen falta comparables suficientes y homogéneos (mínimo "+opts().peers+"), con histórico de precio, misma zona y tipología, y superficie dentro de ±30%. Una referencia manual €/m² no basta para generar automáticamente un precio objetivo. Completa los datos o incorpora comparables antes de utilizar un rango de oferta.","sub");
 }
