@@ -229,7 +229,7 @@ if(current==="Mercado"){
  fetch("data/registral-madrid-secondary.json?v=20261218-secondary-registral1").then(response=>{if(!response.ok)throw new Error("HTTP "+response.status);return response.json()}).then(registral=>{
   registralBox.replaceChildren();
   add(registralBox,"h3","Referencia registral por barrio · "+registral.referenceYear);
-  const targetAreas=new Set(["Nueva España","Hispanoamérica","Ciudad Jardín","Prosperidad","El Viso","Concepción","San Pascual","San Juan Bautista","Colina","Quintana","Atalaya","Costillares"]);
+  const targetAreas=new Set(["Nueva España","Hispanoamérica","Ciudad Jardín","Prosperidad","El Viso","La Concepción","San Pascual","San Juan Bautista","Colina","Quintana","Atalaya","Costillares"]);
   const rows=registral.records.filter(row=>targetAreas.has(row.neighbourhood)).map(row=>[
    row.neighbourhood+" · "+row.district,
    row.priceSecondHandEurM2?fmt(row.priceSecondHandEurM2):"—",
