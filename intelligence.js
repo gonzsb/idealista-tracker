@@ -244,6 +244,7 @@ if(current==="Mercado"){
    fetch("data/market-districts.json?v=20261218-district-series1").then(response=>{if(!response.ok)throw new Error("HTTP "+response.status);return response.json()}).then(market=>{
     districtBox.replaceChildren();
     add(districtBox,"h4","Series oficiales por distrito · "+(market.latestPeriod||"último periodo"));
+    const estimateLink=add(districtBox,"p");estimateLink.append(external("Consultar precio estimado oficial en €/m² · visualizador IECM","https://iestadis.edatos.io/statistical-visualizer/visualizer/data.html?agencyId=IECM&resourceId=307_000013&resourceType=dataset&version=~latest"));
     add(districtBox,"p",market.recordCount+" observaciones · "+market.districtCount+" distritos · descarga "+humanDate(market.fetchedAt.slice(0,10)),"caption");
     const normalizeText=value=>norm(String(value||"")).replace(/\\s+/g," ").trim();
     for(const area of ctx.territorial.priorityAreas){
