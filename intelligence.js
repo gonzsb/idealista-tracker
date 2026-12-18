@@ -41,7 +41,7 @@ function conditionClass(value){
  if(/reformado|reformada|renovado|renovada|actualizado|actualizada/.test(s))return "reformado";
  if(/obra nueva|nuevo|nueva construccion/.test(s))return "nuevo";
  if(/buen estado|conservado|habitable|buenas condiciones/.test(s))return "bueno";
- return "otro";
+ return null;
 }
 function benchmark(r){
  const d=data(r),targetSize=valuationSize(r),u=valuationUnit(r);if(!u||!(targetSize>0))return null;
