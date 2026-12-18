@@ -26,39 +26,60 @@ function weightedMedian(rows){
  let cumulative=0;for(const x of sorted){cumulative+=x.weight;if(cumulative>=total/2)return x.value}
  return sorted.at(-1)?.value??null;
 }
+function valuationSize(r){
+ const d=data(r),useful=Number(d.useful);
+ return useful>0&&r.size>0&&useful<=r.size*1.1&&useful>=r.size*.5?useful:r.size;
+}
+function valuationUnit(r){
+ const size=valuationSize(r);
+ return r.type==="inmueble"&&!r.from&&r.price>0&&size>0?r.price/size:null;
+}
+function conditionClass(value){
+ const s=norm(String(value||""));
+ if(!s)return null;
+ if(/a reformar|para reformar|reforma integral|necesita reforma/.test(s))return "reformar";
+ if(/reformado|reformada|renovado|renovada|actualizado|actualizada/.test(s))return "reformado";
+ if(/obra nueva|nuevo|nueva construccion/.test(s))return "nuevo";
+ if(/buen estado|conservado|habitable|buenas condiciones/.test(s))return "bueno";
+ return "otro";
+}
 function benchmark(r){
- const d=data(r),u=unit(r);if(!u||!(r.size>0))return null;
+ const d=data(r),targetSize=valuationSize(r),u=valuationUnit(r);if(!u||!(targetSize>0))return null;
  if(d.market>0)return {ref:d.market,n:null,source:d.source||"Referencia manual",delta:u/d.market-1,verified:false,comparables:[]};
  const z=zone(r);if(!z||!r.history.length||d.equivalentGroup)return null;
  const peers=state.items.filter(x=>{
-  if(!x.active||Tracker.key(x)===Tracker.key(r)||x.from||!unit(x)||!x.history.length||!(x.size>0))return false;
-  const xd=data(x);if(xd.equivalentGroup||norm(zone(x)||"")!==norm(z)||Boolean(xd.newBuild)!==Boolean(d.newBuild))return false;
-  return x.size>=r.size*.7&&x.size<=r.size*1.3;
+  const xd=data(x),size=valuationSize(x);
+  if(!x.active||Tracker.key(x)===Tracker.key(r)||x.from||!valuationUnit(x)||!x.history.length||!(size>0))return false;
+  if(x.type!=="inmueble"||xd.equivalentGroup||norm(zone(x)||"")!==norm(z)||Boolean(xd.newBuild)!==Boolean(d.newBuild))return false;
+  return size>=targetSize*.7&&size<=targetSize*1.3;
  }).map(x=>{
-  const xd=data(x),ratio=Math.min(x.size,r.size)/Math.max(x.size,r.size),sizeScore=clip(100-(1-ratio)*250);
-  const rf=floorClass(r.floor),xf=floorClass(x.floor);
+  const xd=data(x),peerSize=valuationSize(x),ratio=Math.min(peerSize,targetSize)/Math.max(peerSize,targetSize),sizeScore=clip(100-(1-ratio)*250);
+  const rf=floorClass(r.floor),xf=floorClass(x.floor),rc=conditionClass(d.conditionText),xc=conditionClass(xd.conditionText);
+  const yearScore=d.year>1800&&xd.year>1800?clip(100-Math.abs(d.year-xd.year)*3):null;
   const attributes=[
    {weight:25,score:sizeScore},
    {weight:10,score:r.rooms==null||x.rooms==null?null:(r.rooms===x.rooms?100:Math.max(0,100-Math.abs(r.rooms-x.rooms)*30))},
    {weight:5,score:rf==null||xf==null?null:(rf===xf?100:rf==="bajo"&&xf==="atico"?10:45)},
-   {weight:5,score:!d.conditionText||!xd.conditionText?null:(norm(d.conditionText)===norm(xd.conditionText)?100:35)},
+   {weight:5,score:yearScore},
+   {weight:5,score:rc==null||xc==null?null:(rc===xc?100:rc==="reformar"&&xc==="reformado"?0:35)},
    {weight:2.5,score:d.elevator==null||xd.elevator==null?null:(d.elevator===xd.elevator?100:0)},
    {weight:2.5,score:d.terrace==null||xd.terrace==null?null:(d.terrace===xd.terrace?100:0)}
   ];
   const observed=attributes.filter(a=>a.score!=null),availableWeight=observed.reduce((sum,a)=>sum+a.weight,0);
-  const attributeCoverage=availableWeight/50*100;
+  const attributeCoverage=availableWeight/55*100;
   const similarity=50+(availableWeight?observed.reduce((sum,a)=>sum+a.score*a.weight,0)/availableWeight*.5:0);
   const weight=Math.max(.025,(similarity/100)*(.5+.5*attributeCoverage/100));
-  return {row:x,value:unit(x),similarity,attributeCoverage,weight};
+  return {row:x,value:valuationUnit(x),similarity,attributeCoverage,weight,sizeBasis:peerSize};
  });
  if(peers.length<opts().peers)return null;
  const ref=weightedMedian(peers.map(x=>({value:x.value,weight:x.weight}))),quality=peers.reduce((sum,x)=>sum+x.similarity,0)/peers.length,attributeCoverage=peers.reduce((sum,x)=>sum+x.attributeCoverage,0)/peers.length;
  return {ref,n:peers.length,quality,attributeCoverage,source:quality<70?"Favoritos · comparabilidad limitada":quality<85?"Favoritos · comparabilidad media":"Favoritos · comparabilidad alta",delta:u/ref-1,verified:false,comparables:peers.sort((a,b)=>b.similarity-a.similarity)};
 }
+function valuationSizeForAssessment(r){return valuationSize(r)}
 function priceAssessment(r){
  const b=benchmark(r);
  if(!b||!(b.n>=opts().peers)||!(r.size>0)||!(b.ref>0))return null;
- const valuationSize=data(r).useful>0?data(r).useful:r.size;
+ const valuationSize=valuationSizeForAssessment(r);
  const comparableAsking=b.ref*valuationSize;
  const ageDays=r.first?Math.max(0,(Date.now()-Date.parse(r.first))/86400000):null;
  const reductions=r.history.slice(1).filter((h,i)=>h.from===r.history[i].from&&h.price<r.history[i].price).length;
@@ -227,7 +248,7 @@ if(assessment){
  add(valuation,"p","Estimación no disponible: hacen falta comparables suficientes y homogéneos (mínimo "+opts().peers+"), con histórico de precio, misma zona y tipología, y superficie dentro de ±30%. Una referencia manual €/m² no basta para generar automáticamente un precio objetivo. Completa los datos o incorpora comparables antes de utilizar un rango de oferta.","sub");
 }
 add(body,"p","Analista explicable por reglas locales; no usa un modelo generativo ni analiza fotos.");
-if(d.sourceUrl){const box=add(body,"div",null,"intel-source");add(box,"strong","Ficha pública recuperada · copia de hace "+d.cacheAge);add(box,"p",[d.address,d.zone,d.baths?d.baths+" baños":null,d.useful?d.useful+" m² útiles":null,d.orientation,d.year,d.conditionText,d.features,d.community?money(d.community)+"/mes de comunidad":null].filter(Boolean).join(" · "));add(box,"p","Precio en copia antigua: "+money(d.cachedPrice)+". No sustituye el precio actual ni inicia un histórico.");box.append(external("Fuente: Idealista",Tracker.link(r)));}else add(body,"p","Ficha pública todavía no validada.","sub");add(body,"p",b?"Desviación frente a "+b.source+": "+(b.delta*100).toFixed(1)+"%.":"No hay referencia de mercado suficiente.");add(body,"p",s.km==null?"Distancia pendiente de coordenadas.":"Distancia en línea recta: "+s.km.toFixed(2)+" km.");add(body,"p","Comprobar superficie útil, orientación, ruido, derramas, ITE, cargas y coste de reforma. "+(r.floor==="Bajo"?"Especial atención a privacidad y humedad.":"")+(r.from?" Verificar precio de unidad, entrega y garantías.":""));add(body,"h3","Enriquecer ficha");const g=add(body,"div",null,"intel-grid");field(g,"Barrio / microzona",zone(r),v=>patch(r,"zone",v),"text");field(g,"Superficie útil verificada (m²)",d.useful,v=>patch(r,"useful",v));field(g,"Año de construcción",d.year,v=>patch(r,"year",v));field(g,"Estado / reforma (texto)",d.conditionText,v=>patch(r,"conditionText",v),"text");booleanField(g,"Ascensor",d.elevator,v=>patch(r,"elevator",v));booleanField(g,"Terraza",d.terrace,v=>patch(r,"terrace",v));field(g,"Referencia externa €/m²",d.market,v=>patch(r,"market",v>0?v:null));field(g,"Fuente y fecha de referencia",d.source,v=>patch(r,"source",v),"text");field(g,"Latitud del anuncio",d.lat,v=>patch(r,"lat",v));field(g,"Longitud del anuncio",d.lon,v=>patch(r,"lon",v));for(const k of ["light","condition","amenities","growth"])field(g,labels[k]+" (0–100)",d[k],v=>patch(r,k,v==null?null:clip(v)));body.append(button("Actualizar análisis",draw,"primary"),external("Buscar ubicación en OpenStreetMap","https://www.openstreetmap.org/search?query="+encodeURIComponent(r.title+", Madrid")));add(body,"p","Campos guardados únicamente en este navegador; incluidos al descargar una copia privada completa. Ascensor y terraza admiten sí/no; deja el campo vacío si no está confirmado. El año se conserva como contexto y no ajusta todavía el precio automáticamente.","sub")}
+if(d.sourceUrl){const box=add(body,"div",null,"intel-source");add(box,"strong","Ficha pública recuperada · copia de hace "+d.cacheAge);add(box,"p",[d.address,d.zone,d.baths?d.baths+" baños":null,d.useful?d.useful+" m² útiles":null,d.orientation,d.year,d.conditionText,d.features,d.community?money(d.community)+"/mes de comunidad":null].filter(Boolean).join(" · "));add(box,"p","Precio en copia antigua: "+money(d.cachedPrice)+". No sustituye el precio actual ni inicia un histórico.");box.append(external("Fuente: Idealista",Tracker.link(r)));}else add(body,"p","Ficha pública todavía no validada.","sub");add(body,"p",b?"Desviación frente a "+b.source+": "+(b.delta*100).toFixed(1)+"%.":"No hay referencia de mercado suficiente.");add(body,"p",s.km==null?"Distancia pendiente de coordenadas.":"Distancia en línea recta: "+s.km.toFixed(2)+" km.");add(body,"p","Comprobar superficie útil, orientación, ruido, derramas, ITE, cargas y coste de reforma. "+(r.floor==="Bajo"?"Especial atención a privacidad y humedad.":"")+(r.from?" Verificar precio de unidad, entrega y garantías.":""));add(body,"h3","Enriquecer ficha");const g=add(body,"div",null,"intel-grid");field(g,"Barrio / microzona",zone(r),v=>patch(r,"zone",v),"text");field(g,"Superficie útil verificada (m²)",d.useful,v=>patch(r,"useful",v));field(g,"Año de construcción",d.year,v=>patch(r,"year",v));field(g,"Estado / reforma (texto)",d.conditionText,v=>patch(r,"conditionText",v),"text");booleanField(g,"Ascensor",d.elevator,v=>patch(r,"elevator",v));booleanField(g,"Terraza",d.terrace,v=>patch(r,"terrace",v));field(g,"Referencia externa €/m²",d.market,v=>patch(r,"market",v>0?v:null));field(g,"Fuente y fecha de referencia",d.source,v=>patch(r,"source",v),"text");field(g,"Latitud del anuncio",d.lat,v=>patch(r,"lat",v));field(g,"Longitud del anuncio",d.lon,v=>patch(r,"lon",v));for(const k of ["light","condition","amenities","growth"])field(g,labels[k]+" (0–100)",d[k],v=>patch(r,k,v==null?null:clip(v)));body.append(button("Actualizar análisis",draw,"primary"),external("Buscar ubicación en OpenStreetMap","https://www.openstreetmap.org/search?query="+encodeURIComponent(r.title+", Madrid")));add(body,"p","Campos guardados únicamente en este navegador; incluidos al descargar una copia privada completa. Ascensor y terraza admiten sí/no; deja el campo vacío si no está confirmado. El año y el estado contribuyen ahora a la similitud cuando están informados en ambas fichas; no se aplica una prima o descuento monetario automático por antigüedad o reforma.","sub")}
 }
 window.purchaseFigures=r=>purchaseScenario(r,data(r));
 window.purchaseDisplay=r=>{const metric=opts().metric,v=purchaseScenario(r,data(r));return metric+" · "+money(v[{"Coste total":"total","Efectivo inicial":"cash","Cuota mensual":"monthly"}[metric]])};
