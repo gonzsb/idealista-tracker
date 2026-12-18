@@ -98,8 +98,7 @@ def main():
     })
     zone_dimension_keys = [
         key for key in (zone_rows[0].keys() if zone_rows else [])
-        if (key.endswith("#es") or key.endswith("_CODE"))
-        and key not in {"TIME_PERIOD_CODE", "OBS_VALUE"}
+        if key.startswith("TERRITORIO")
     ]
     regional_zones = []
     for row in zone_rows:
