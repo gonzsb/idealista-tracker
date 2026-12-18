@@ -87,7 +87,8 @@
     "El IPV del INE mide la evolución de precios de compraventa de vivienda libre a partir de viviendas escrituradas; no es un índice de precios anunciados.",
     "El IPVCM de la Comunidad de Madrid se basa en registros administrativos tributarios y publica evolución de segunda mano con desgloses territoriales y tipológicos.",
     "Los indicadores nacionales y autonómicos proceden de operaciones estadísticas distintas. No deben combinarse en una única tasa ni convertirse directamente en €/m² de un inmueble.",
-    "El IPVCM base 2025 publica series trimestrales por los 21 distritos de Madrid y precios estimados por tipología; esta versión del dashboard enlaza la fuente oficial, pero no incorpora aún valores distritales a sus cálculos hasta completar la descarga, el control de calidad y la validación de series."
+    "El IPVCM base 2025 publica series trimestrales por los 21 distritos de Madrid y precios estimados por tipología; esta versión del dashboard enlaza la fuente oficial, pero no incorpora aún valores distritales a sus cálculos hasta completar la descarga, el control de calidad y la validación de series.",
+    "Como contraste de nivel de precios, el Ayuntamiento de Madrid publica una estadística registral anual con precio medio declarado en €/m² por distrito y barrio, desglosado por tipo de vivienda. Es una referencia basada en operaciones registradas y no equivale a precio anunciado ni a la estimación modelizada del IPVCM."
   ],
   "sources": [
     {
@@ -101,6 +102,10 @@
     {
       "name": "IECM · Explorador de datos territoriales y tipológicos",
       "url": "https://iestadis.edatos.io/statistical-visualizer/visualizer/collection.html?agencyId=IECM&resourceId=307_000002&resourceType=collection"
+    },
+    {
+      "name": "Ayuntamiento de Madrid · precio medio declarado €/m² por distrito y barrio según tipo (estadística registral)",
+      "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/El-Ayuntamiento/Estadistica/Areas-de-informacion-estadistica/Edificacion-y-vivienda/Mercado-de-la-vivienda/Compra-venta-de-viviendas/?vgnextchannel=22613c7ea422a210VgnVCM1000000b205a0aRCRD&vgnextoid=9b8db9602f841510VgnVCM1000000b205a0aRCRD"
     }
   ],
   "territorial": {
