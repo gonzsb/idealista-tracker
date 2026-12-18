@@ -87,7 +87,7 @@
     "El IPV del INE mide la evolución de precios de compraventa de vivienda libre a partir de viviendas escrituradas; no es un índice de precios anunciados.",
     "El IPVCM de la Comunidad de Madrid se basa en registros administrativos tributarios y publica evolución de segunda mano con desgloses territoriales y tipológicos.",
     "Los indicadores nacionales y autonómicos proceden de operaciones estadísticas distintas. No deben combinarse en una única tasa ni convertirse directamente en €/m² de un inmueble.",
-    "No se incluyen aquí cifras por distrito ni barrio porque la descarga y validación de la tabla territorial aún no está automatizada."
+    "El IPVCM base 2025 publica series trimestrales por los 21 distritos de Madrid y precios estimados por tipología; esta versión del dashboard enlaza la fuente oficial, pero no incorpora aún valores distritales a sus cálculos hasta completar la descarga, el control de calidad y la validación de series."
   ],
   "sources": [
     {
@@ -102,5 +102,57 @@
       "name": "IECM · Explorador de datos territoriales y tipológicos",
       "url": "https://iestadis.edatos.io/statistical-visualizer/visualizer/collection.html?agencyId=IECM&resourceId=307_000002&resourceType=collection"
     }
-  ]
+  ],
+  "territorial": {
+    "description": "El IPVCM base 2025 dispone de indicadores por distrito del municipio de Madrid y estimaciones de precios de segunda mano. Esta capa identifica qué distritos consultar para las zonas objetivo; todavía no alimenta el scoring ni la valoración automática.",
+    "referencePeriod": "2026-T3",
+    "scope": "Segunda mano. Serie basada en registros administrativos tributarios de compraventas; las estimaciones de precio proceden de un modelo aplicado a una cesta de referencia.",
+    "priorityAreas": [
+      {
+        "district": "Chamartín",
+        "areas": [
+          "Nueva España",
+          "Hispanoamérica",
+          "Ciudad Jardín",
+          "Prosperidad",
+          "El Viso"
+        ],
+        "note": "Referencia territorial oficial para las áreas indicadas; revisar límites de microzona en cada inmueble."
+      },
+      {
+        "district": "Ciudad Lineal",
+        "areas": [
+          "Ciudad Lineal",
+          "Concepción",
+          "San Pascual",
+          "San Juan Bautista",
+          "Colina",
+          "Quintana"
+        ],
+        "note": "Agrupación orientativa por distrito administrativo; no sustituye la geolocalización exacta."
+      },
+      {
+        "district": "Hortaleza",
+        "areas": [
+          "Arturo Soria"
+        ],
+        "note": "Arturo Soria se extiende por distintos ámbitos; confirmar distrito con la dirección exacta del activo."
+      }
+    ],
+    "estimateCaveat": "Los precios estimados oficiales no son medias simples de las compraventas del trimestre ni precios de oferta. La metodología aplica un modelo de ajuste a una cesta de referencia. No se deben comparar directamente con €/m² anunciado sin homogeneizar tipología, superficie y antigüedad.",
+    "sources": [
+      {
+        "name": "IECM · Precio estimado por distrito (visualizador oficial)",
+        "url": "https://iestadis.edatos.io/statistical-visualizer/visualizer/data.html?agencyId=IECM&resourceId=307_000013&resourceType=dataset&version=~latest"
+      },
+      {
+        "name": "Comunidad de Madrid · Dataset IPVCM base 2025 por distrito (CSV/JSON)",
+        "url": "https://datos.comunidad.madrid/dataset/ipvcm_base_2025_distrito_madrid"
+      },
+      {
+        "name": "IECM · Metodología IPVCM base 2025 (PDF)",
+        "url": "https://web.comunidad.madrid/iestadis/fijas/coyuntu/economicos/descarga/Metodologia_Indice_Precios_Vivienda_IPVCM_B25.pdf"
+      }
+    ]
+  }
 }
