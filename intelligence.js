@@ -47,7 +47,7 @@ function benchmark(r){
   ];
   const observed=attributes.filter(a=>a.score!=null),availableWeight=observed.reduce((sum,a)=>sum+a.weight,0);
   const attributeCoverage=availableWeight/50*100;
-  const similarity=50+(availableWeight?observed.reduce((sum,a)=>sum+a.score*a.weight,0)/availableWeight*50:0);
+  const similarity=50+(availableWeight?observed.reduce((sum,a)=>sum+a.score*a.weight,0)/availableWeight*.5:0);
   const weight=Math.max(.025,(similarity/100)*(.5+.5*attributeCoverage/100));
   return {row:x,value:unit(x),similarity,attributeCoverage,weight};
  });
