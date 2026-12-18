@@ -43,3 +43,24 @@ Each scheduled scan enriches candidate links with a transparent heuristic releva
 
 ## Observed market signals
 The Radar's market panel compares the two latest manually registered price observations per promotion, counts observed reductions/increases and calculates the median percentage movement where a valid comparison exists. It deliberately shows no trend when there are fewer than two dated price observations. This is asking-price history, not transaction-price evidence or a valuation.
+
+
+## Estadística oficial de precios (IPVCM Base 2025)
+
+Actualización: 18/12/2026.
+
+Fuentes oficiales integradas en `data/market-estimates.json`:
+
+- `307_000013`: precio estimado promedio de vivienda usada por municipio y distrito de Madrid (21 distritos; 19 trimestres en la extracción actual).
+- `307_000014`: precio estimado promedio por zona estadística (incluye Madrid municipio y 11 zonas estadísticas de la Comunidad).
+- `307_000015`: precio estimado promedio por tipología constructiva y superficie, agregado para la Comunidad de Madrid.
+- `307_000016`: precio estimado promedio por tipología constructiva y antigüedad, agregado para la Comunidad de Madrid.
+
+La colección oficial Base 2025 agrupa estos recursos bajo «Precios estimados (media)». Aunque la ficha general de la operación describe indicadores de media y mediana, no se ha identificado un recurso de mediana en la colección publicada que estamos utilizando. No debe inferirse ni calcularse una mediana a partir de la media.
+
+Metodología: precios estimados por un modelo aplicado a una cesta de referencia, no medias directas de las compraventas trimestrales. Se trata de vivienda usada. Los segmentos 307_000015 y 307_000016 son regionales y no deben atribuirse a distritos o barrios. Las zonas de 307_000014 son agregaciones amplias y tampoco equivalen a barrios.
+
+Fuentes:
+- Colección oficial Base 2025: https://iestadis.edatos.io/statistical-visualizer/visualizer/collection.html?agencyId=IECM&resourceId=307_000002&resourceType=collection
+- Operación IPVCM: https://iestadis.edatos.io/statistical-operations-external/operations/307
+- Dataset distrital: https://iestadis.edatos.io/statistical-visualizer/visualizer/data.html?agencyId=IECM&resourceId=307_000013&resourceType=dataset&version=~latest
