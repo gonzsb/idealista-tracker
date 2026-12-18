@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Inspect the official Madrid municipal registry-price workbook structure."""
+"""Inspect the official Madrid municipal registry-price workbook structure.\n\nTriggered automatically after the workflow is installed.\n"""
 import json
 import urllib.request
 from datetime import datetime, timezone
