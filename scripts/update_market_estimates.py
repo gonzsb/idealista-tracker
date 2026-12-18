@@ -80,7 +80,7 @@ def main():
         ),
     }
     OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Actualizado {OUT}: {len(records)} observaciones, {len(districts)} distritos, último {latest}, {byte_count} bytes")
 
 if __name__ == "__main__":
