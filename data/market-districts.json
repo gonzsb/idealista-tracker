@@ -4,7 +4,7 @@
   "resourceId": "947411b3-f6df-4ec6-b42f-b361a3a6a269",
   "sourceUrl": "https://datos.comunidad.madrid/dataset/ipvcm_base_2025_distrito_madrid",
   "license": "Creative Commons Attribution",
-  "fetchedAt": "2026-12-18T15:37:39.224226+00:00",
+  "fetchedAt": "2026-12-18T15:42:10.718505+00:00",
   "recordCount": 1092,
   "districtCount": 21,
   "latestPeriod": "2026-T3",
@@ -87,7 +87,7 @@
       "period": "T3",
       "district": "Barajas",
       "indicator": "Tasa de variación sobre igual período del año anterior",
-      "value": 13,
+      "value": 13.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -114,7 +114,7 @@
       "period": "T3",
       "district": "Carabanchel",
       "indicator": "Tasa de variación sobre igual período del año anterior",
-      "value": 10,
+      "value": 10.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -222,7 +222,7 @@
       "period": "T3",
       "district": "Ciudad Lineal",
       "indicator": "Tasa de variación sobre igual período del año anterior",
-      "value": 14,
+      "value": 14.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -303,7 +303,7 @@
       "period": "T3",
       "district": "Latina",
       "indicator": "Tasa de variación sobre igual período del año anterior",
-      "value": 11,
+      "value": 11.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -348,7 +348,7 @@
       "period": "T3",
       "district": "Moratalaz",
       "indicator": "Tasa de variación sobre el periodo anterior",
-      "value": 0,
+      "value": 0.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -357,7 +357,7 @@
       "period": "T3",
       "district": "Moratalaz",
       "indicator": "Tasa de variación sobre igual período del año anterior",
-      "value": 11,
+      "value": 11.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -402,7 +402,7 @@
       "period": "T3",
       "district": "Retiro",
       "indicator": "Tasa de variación sobre el periodo anterior",
-      "value": 2,
+      "value": 2.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -591,7 +591,7 @@
       "period": "T3",
       "district": "Villaverde",
       "indicator": "Tasa de variación sobre el periodo anterior",
-      "value": 2,
+      "value": 2.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -672,7 +672,7 @@
       "period": "T2",
       "district": "Carabanchel",
       "indicator": "Tasa de variación sobre el periodo anterior",
-      "value": 3,
+      "value": 3.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -708,7 +708,7 @@
       "period": "T2",
       "district": "Centro",
       "indicator": "Tasa de variación sobre igual período del año anterior",
-      "value": 4,
+      "value": 4.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -726,7 +726,7 @@
       "period": "T2",
       "district": "Chamartín",
       "indicator": "Tasa de variación sobre el periodo anterior",
-      "value": 3,
+      "value": 3.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -735,7 +735,7 @@
       "period": "T2",
       "district": "Chamartín",
       "indicator": "Tasa de variación sobre igual período del año anterior",
-      "value": 10,
+      "value": 10.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -789,7 +789,7 @@
       "period": "T2",
       "district": "Ciudad Lineal",
       "indicator": "Tasa de variación sobre igual período del año anterior",
-      "value": 16,
+      "value": 16.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -915,7 +915,7 @@
       "period": "T2",
       "district": "Moratalaz",
       "indicator": "Tasa de variación sobre el periodo anterior",
-      "value": 4,
+      "value": 4.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -924,7 +924,7 @@
       "period": "T2",
       "district": "Moratalaz",
       "indicator": "Tasa de variación sobre igual período del año anterior",
-      "value": 16,
+      "value": 16.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -978,7 +978,7 @@
       "period": "T2",
       "district": "Retiro",
       "indicator": "Tasa de variación sobre igual período del año anterior",
-      "value": 8,
+      "value": 8.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -1302,7 +1302,7 @@
       "period": "T1",
       "district": "Chamartín",
       "indicator": "Tasa de variación sobre igual período del año anterior",
-      "value": 11,
+      "value": 11.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -1725,7 +1725,7 @@
       "period": "T1",
       "district": "Villaverde",
       "indicator": "Tasa de variación sobre el periodo anterior",
-      "value": 2,
+      "value": 2.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -1788,7 +1788,7 @@
       "period": "T4",
       "district": "Barajas",
       "indicator": "Tasa de variación sobre igual período del año anterior",
-      "value": 17,
+      "value": 17.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -1887,7 +1887,7 @@
       "period": "T4",
       "district": "Chamberí",
       "indicator": "Tasa de variación sobre el periodo anterior",
-      "value": 1,
+      "value": 1.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -1977,7 +1977,7 @@
       "period": "T4",
       "district": "Hortaleza",
       "indicator": "Tasa de variación sobre igual período del año anterior",
-      "value": 17,
+      "value": 17.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -2085,7 +2085,7 @@
       "period": "T4",
       "district": "Puente de Vallecas",
       "indicator": "Tasa de variación sobre igual período del año anterior",
-      "value": 22,
+      "value": 22.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -2157,7 +2157,7 @@
       "period": "T4",
       "district": "San Blas-Canillejas",
       "indicator": "Tasa de variación sobre el periodo anterior",
-      "value": 3,
+      "value": 3.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -2184,7 +2184,7 @@
       "period": "T4",
       "district": "Tetuán",
       "indicator": "Tasa de variación sobre el periodo anterior",
-      "value": 3,
+      "value": 3.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -2211,7 +2211,7 @@
       "period": "T4",
       "district": "Usera",
       "indicator": "Tasa de variación sobre el periodo anterior",
-      "value": 2,
+      "value": 2.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -2526,7 +2526,7 @@
       "period": "T3",
       "district": "Fuencarral-El Pardo",
       "indicator": "Tasa de variación sobre igual período del año anterior",
-      "value": 20,
+      "value": 20.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -2688,7 +2688,7 @@
       "period": "T3",
       "district": "Retiro",
       "indicator": "Tasa de variación sobre igual período del año anterior",
-      "value": 20,
+      "value": 20.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -2796,7 +2796,7 @@
       "period": "T3",
       "district": "Usera",
       "indicator": "Tasa de variación sobre el periodo anterior",
-      "value": 5,
+      "value": 5.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -2859,7 +2859,7 @@
       "period": "T3",
       "district": "Villa de Vallecas",
       "indicator": "Tasa de variación sobre igual período del año anterior",
-      "value": 20,
+      "value": 20.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -3012,7 +3012,7 @@
       "period": "T2",
       "district": "Chamartín",
       "indicator": "Tasa de variación sobre el periodo anterior",
-      "value": 4,
+      "value": 4.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -3039,7 +3039,7 @@
       "period": "T2",
       "district": "Chamberí",
       "indicator": "Tasa de variación sobre el periodo anterior",
-      "value": 5,
+      "value": 5.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -3291,7 +3291,7 @@
       "period": "T2",
       "district": "Salamanca",
       "indicator": "Tasa de variación sobre igual período del año anterior",
-      "value": 16,
+      "value": 16.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -3354,7 +3354,7 @@
       "period": "T2",
       "district": "Usera",
       "indicator": "Tasa de variación sobre el periodo anterior",
-      "value": 7,
+      "value": 7.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -3840,7 +3840,7 @@
       "period": "T1",
       "district": "Salamanca",
       "indicator": "Tasa de variación sobre el periodo anterior",
-      "value": 5,
+      "value": 5.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -3957,7 +3957,7 @@
       "period": "T1",
       "district": "Vicálvaro",
       "indicator": "Tasa de variación sobre el periodo anterior",
-      "value": 8,
+      "value": 8.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -4290,7 +4290,7 @@
       "period": "T4",
       "district": "Latina",
       "indicator": "Tasa de variación sobre el periodo anterior",
-      "value": 6,
+      "value": 6.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -4299,7 +4299,7 @@
       "period": "T4",
       "district": "Latina",
       "indicator": "Tasa de variación sobre igual período del año anterior",
-      "value": 17,
+      "value": 17.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -4326,7 +4326,7 @@
       "period": "T4",
       "district": "Moncloa-Aravaca",
       "indicator": "Tasa de variación sobre igual período del año anterior",
-      "value": 9,
+      "value": 9.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -4371,7 +4371,7 @@
       "period": "T4",
       "district": "Puente de Vallecas",
       "indicator": "Tasa de variación sobre el periodo anterior",
-      "value": 2,
+      "value": 2.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -4452,7 +4452,7 @@
       "period": "T4",
       "district": "San Blas-Canillejas",
       "indicator": "Tasa de variación sobre el periodo anterior",
-      "value": 4,
+      "value": 4.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -4641,7 +4641,7 @@
       "period": "T3",
       "district": "Barajas",
       "indicator": "Tasa de variación sobre igual período del año anterior",
-      "value": 5,
+      "value": 5.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -4686,7 +4686,7 @@
       "period": "T3",
       "district": "Centro",
       "indicator": "Tasa de variación sobre el periodo anterior",
-      "value": 2,
+      "value": 2.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -4893,7 +4893,7 @@
       "period": "T3",
       "district": "Moncloa-Aravaca",
       "indicator": "Tasa de variación sobre igual período del año anterior",
-      "value": 8,
+      "value": 8.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -5190,7 +5190,7 @@
       "period": "T2",
       "district": "Arganzuela",
       "indicator": "Tasa de variación sobre igual período del año anterior",
-      "value": 8,
+      "value": 8.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -5298,7 +5298,7 @@
       "period": "T2",
       "district": "Chamartín",
       "indicator": "Tasa de variación sobre igual período del año anterior",
-      "value": 9,
+      "value": 9.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -5514,7 +5514,7 @@
       "period": "T2",
       "district": "Puente de Vallecas",
       "indicator": "Tasa de variación sobre el periodo anterior",
-      "value": 6,
+      "value": 6.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -5604,7 +5604,7 @@
       "period": "T2",
       "district": "San Blas-Canillejas",
       "indicator": "Tasa de variación sobre igual período del año anterior",
-      "value": 9,
+      "value": 9.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -5928,7 +5928,7 @@
       "period": "T1",
       "district": "Ciudad Lineal",
       "indicator": "Tasa de variación sobre igual período del año anterior",
-      "value": 6,
+      "value": 6.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -5982,7 +5982,7 @@
       "period": "T1",
       "district": "Hortaleza",
       "indicator": "Tasa de variación sobre igual período del año anterior",
-      "value": 3,
+      "value": 3.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -6387,7 +6387,7 @@
       "period": "T4",
       "district": "Carabanchel",
       "indicator": "Tasa de variación sobre igual período del año anterior",
-      "value": 5,
+      "value": 5.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -6576,7 +6576,7 @@
       "period": "T4",
       "district": "Latina",
       "indicator": "Tasa de variación sobre igual período del año anterior",
-      "value": 4,
+      "value": 4.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -6648,7 +6648,7 @@
       "period": "T4",
       "district": "Puente de Vallecas",
       "indicator": "Tasa de variación sobre el periodo anterior",
-      "value": 1,
+      "value": 1.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -6711,7 +6711,7 @@
       "period": "T4",
       "district": "Salamanca",
       "indicator": "Tasa de variación sobre igual período del año anterior",
-      "value": 10,
+      "value": 10.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -7278,7 +7278,7 @@
       "period": "T3",
       "district": "Salamanca",
       "indicator": "Tasa de variación sobre igual período del año anterior",
-      "value": 11,
+      "value": 11.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -7377,7 +7377,7 @@
       "period": "T3",
       "district": "Vicálvaro",
       "indicator": "Tasa de variación sobre el periodo anterior",
-      "value": 2,
+      "value": 2.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -7386,7 +7386,7 @@
       "period": "T3",
       "district": "Vicálvaro",
       "indicator": "Tasa de variación sobre igual período del año anterior",
-      "value": 3,
+      "value": 3.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -7458,7 +7458,7 @@
       "period": "T2",
       "district": "Arganzuela",
       "indicator": "Tasa de variación sobre el periodo anterior",
-      "value": 1,
+      "value": 1.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -7494,7 +7494,7 @@
       "period": "T2",
       "district": "Barajas",
       "indicator": "Tasa de variación sobre igual período del año anterior",
-      "value": 1,
+      "value": 1.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -7575,7 +7575,7 @@
       "period": "T2",
       "district": "Chamartín",
       "indicator": "Tasa de variación sobre el periodo anterior",
-      "value": 1,
+      "value": 1.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -7665,7 +7665,7 @@
       "period": "T2",
       "district": "Fuencarral-El Pardo",
       "indicator": "Tasa de variación sobre igual período del año anterior",
-      "value": 3,
+      "value": 3.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -7800,7 +7800,7 @@
       "period": "T2",
       "district": "Puente de Vallecas",
       "indicator": "Tasa de variación sobre igual período del año anterior",
-      "value": 4,
+      "value": 4.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -8007,7 +8007,7 @@
       "period": "T2",
       "district": "Villaverde",
       "indicator": "Tasa de variación sobre el periodo anterior",
-      "value": 3,
+      "value": 3.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -8097,7 +8097,7 @@
       "period": "T1",
       "district": "Carabanchel",
       "indicator": "Tasa de variación sobre igual período del año anterior",
-      "value": 5,
+      "value": 5.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -8178,7 +8178,7 @@
       "period": "T1",
       "district": "Chamberí",
       "indicator": "Tasa de variación sobre el periodo anterior",
-      "value": 0,
+      "value": 0.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -8214,7 +8214,7 @@
       "period": "T1",
       "district": "Ciudad Lineal",
       "indicator": "Tasa de variación sobre igual período del año anterior",
-      "value": 6,
+      "value": 6.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -8502,7 +8502,7 @@
       "period": "T1",
       "district": "Usera",
       "indicator": "Tasa de variación sobre el periodo anterior",
-      "value": 1,
+      "value": 1.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -8511,7 +8511,7 @@
       "period": "T1",
       "district": "Usera",
       "indicator": "Tasa de variación sobre igual período del año anterior",
-      "value": 6,
+      "value": 6.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -8538,7 +8538,7 @@
       "period": "T1",
       "district": "Vicálvaro",
       "indicator": "Tasa de variación sobre igual período del año anterior",
-      "value": 6,
+      "value": 6.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -8781,7 +8781,7 @@
       "period": "T4",
       "district": "Moncloa-Aravaca",
       "indicator": "Tasa de variación sobre el periodo anterior",
-      "value": 0,
+      "value": 0.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -9123,7 +9123,7 @@
       "period": "T3",
       "district": "Hortaleza",
       "indicator": "Tasa de variación sobre el periodo anterior",
-      "value": 2,
+      "value": 2.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -9510,7 +9510,7 @@
       "period": "T2",
       "district": "Latina",
       "indicator": "Tasa de variación sobre el periodo anterior",
-      "value": 3,
+      "value": 3.0,
       "unit": "Porcentaje",
       "status": ""
     },
@@ -9866,5 +9866,5 @@
       "status": ""
     }
   ],
-  "methodologyNote": "Serie oficial de índice de precios de vivienda usada y tasas de variación trimestral/anual por distrito. Este recurso no contiene niveles de precio en €/m²."
+  "methodologyNote": "Serie de índice de precios de vivienda usada y tasas de variación trimestral/anual. Este recurso no contiene niveles de precio en €/m²."
 }
