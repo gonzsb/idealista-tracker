@@ -223,6 +223,28 @@ add(body,"h3","Punto de referencia privado");add(body,"p","Introduce las coorden
 if(current==="Mercado"){
  add(body,"p","Contrasta dos capas independientes: comparables individuales de tus favoritos y evolución oficial del mercado. Las tasas oficiales reflejan evolución de compraventas; no son precios de anuncio ni una tasación individual.");
  table(["Vivienda","€/m² anuncio","Referencia comparables","Desviación vs. comparables","Fuente"],active().filter(r=>r.type==='inmueble'&&!r.from).map(r=>{const b=benchmark(r);return [r.title,fmt(unit(r)),fmt(b?.ref),b?(b.delta*100).toFixed(1)+"%":"—",b?b.source+(b.n?" · n="+b.n:""):"Sin comparables"]}));
+ const registralBox=add(body,"section",null,"surface");
+ add(registralBox,"h3","Referencia registral por barrio · 2025");
+ add(registralBox,"p","Cargando una reproducción secundaria de la estadística municipal…","caption");
+ fetch("data/registral-madrid-secondary.json?v=20261218-secondary-registral1").then(response=>{if(!response.ok)throw new Error("HTTP "+response.status);return response.json()}).then(registral=>{
+  registralBox.replaceChildren();
+  add(registralBox,"h3","Referencia registral por barrio · "+registral.referenceYear);
+  const targetAreas=new Set(["Nueva España","Hispanoamérica","Ciudad Jardín","Prosperidad","El Viso","Concepción","San Pascual","San Juan Bautista","Colina","Quintana","Atalaya","Costillares"]);
+  const rows=registral.records.filter(row=>targetAreas.has(row.neighbourhood)).map(row=>[
+   row.neighbourhood+" · "+row.district,
+   row.priceSecondHandEurM2?fmt(row.priceSecondHandEurM2):"—",
+   row.priceAllEurM2?fmt(row.priceAllEurM2):"—",
+   row.transactions==null?"—":Number(row.transactions).toLocaleString("es-ES"),
+   row.meanBuiltAreaM2==null?"—":Number(row.meanBuiltAreaM2).toLocaleString("es-ES",{maximumFractionDigits:1})+" m²"
+  ]);
+  table(["Barrio","Usada €/m²","Total €/m²","Compraventas","Superficie media"],rows);
+  add(registralBox,"p",registral.recordCount+" barrios incluidos · actualización "+humanDate(registral.fetchedAt.slice(0,10))+".","caption");
+  add(registralBox,"p",registral.provenance.warning,"caption");
+  const links=add(registralBox,"p");
+  links.append(external("Publicador y descarga de datos abiertos",registral.provenance.publisherUrl)," · ");
+  links.append(external("Serie oficial Ayuntamiento de Madrid",registral.provenance.officialSeriesUrl));
+  add(registralBox,"p","Esta capa se muestra únicamente como referencia exploratoria separada. No alimenta el scoring, la valoración individual ni la estrategia de oferta hasta cotejar los valores con la exportación oficial. Arturo Soria no es un barrio administrativo; no se asigna a un barrio sin dirección verificada.","caption");
+ }).catch(error=>{registralBox.replaceChildren();add(registralBox,"h3","Referencia registral por barrio pendiente");add(registralBox,"p","No se pudo cargar la reproducción secundaria: "+error.message,"caption")});
  const localBox=add(body,"section",null,"surface");
  add(localBox,"h3","Contraste con precio oficial estimado promedio por distrito");
  add(localBox,"p","Comparación orientativa para vivienda usada. Solo se asigna distrito cuando la zona guardada coincide con una agrupación territorial explícita; Arturo Soria queda sin asignación automática por atravesar más de un distrito.","caption");
