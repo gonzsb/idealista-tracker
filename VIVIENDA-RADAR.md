@@ -64,3 +64,14 @@ Fuentes:
 - Colección oficial Base 2025: https://iestadis.edatos.io/statistical-visualizer/visualizer/collection.html?agencyId=IECM&resourceId=307_000002&resourceType=collection
 - Operación IPVCM: https://iestadis.edatos.io/statistical-operations-external/operations/307
 - Dataset distrital: https://iestadis.edatos.io/statistical-visualizer/visualizer/data.html?agencyId=IECM&resourceId=307_000013&resourceType=dataset&version=~latest
+
+
+## Benchmark registral municipal por barrio · estado de integración
+
+La serie municipal 4.2.1.6 («Precio medio declarado de la vivienda (euros/m²) por Distrito y Barrio según Tipo de vivienda») identifica como fuente al Colegio de Registradores. La interfaz pública permite seleccionar año, distrito, barrio, indicador y tipo de vivienda; la nota metodológica municipal indica un umbral mínimo de 15 operaciones para publicar el dato de barrio. La cobertura de transmisiones registrada se publica para el municipio y alcanza el 97,7% en 2025.
+
+La automatización no está habilitada todavía. En las pruebas de GitHub Actions del 18/12/2026, tanto la descarga Excel estática como la página interactiva de selección devolvieron HTTP 403 (Access Denied) al runner. Por ello no se ha podido verificar el contrato de exportación CSV/TXT ni extraer los datos. No se han incorporado valores aproximados ni se han inferido barrios a partir de distritos.
+
+Fuente interactiva: https://servpub.madrid.es/CSEBD_WBINTER/seleccionSerie.html?numSerie=0504020100060
+
+Hasta resolver el bloqueo de acceso, los precios registrales por barrio quedan pendientes de integración. Cuando se obtenga una exportación oficial, deberá conservar año, tipo de vivienda, indicador, distrito/barrio y valores ausentes por el umbral de 15 casos; no debe interpretarse la ausencia de dato como precio cero. La cobertura municipal no debe presentarse como cobertura específica de cada barrio.
