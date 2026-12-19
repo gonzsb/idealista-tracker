@@ -55,7 +55,14 @@ function addBanner(){
   const rows=extract(),total=declaredTotal(),page=pageNo(),url=location.href;
   if(!rows.length)throw Error("No se detectaron anuncios en esta página; la captura se detiene sin marcarla como completa.");
   const old=(await chrome.storage.local.get(KEY))[KEY]||{items:[],captures:[],searches:[]},map=new Map((old.items||[]).map(x=>[x.id,x]));
-  rows.forEach(x=>{const item={...x,searchKey:searchKey(),crawlId:run?.id||null};const prev=map.get(x.id);map.set(x.id,prev?{...prev,...item,firstCapturedAt:prev.firstCapturedAt||x.capturedAt}:{...item,firstCapturedAt:x.capturedAt})});
+  rows.forEach(x=>{
+   const item={...x,searchKey:searchKey(),crawlId:run?.id||null},prev=map.get(x.id);
+   const observation={capturedAt:x.capturedAt,price:x.price,size:x.size,rooms:x.rooms,zone:x.zone,title:x.title,url:x.url,searchKey:searchKey(),crawlId:run?.id||null};
+   const history=prev?.observations||[];
+   const duplicate=history.some(h=>(run?.id&&h.crawlId===run.id&&h.searchKey===searchKey())||(!run?.id&&h.capturedAt===observation.capturedAt));
+   const observations=duplicate?history:[...history,observation].slice(-100);
+   map.set(x.id,prev?{...prev,...item,firstCapturedAt:prev.firstCapturedAt||x.capturedAt,observations}:{...item,firstCapturedAt:x.capturedAt,observations:[observation]});
+  });
   const capture={url,page,searchKey:searchKey(),declaredTotal:total,capturedCount:rows.length,capturedAt:new Date().toISOString(),crawlId:run?.id||null};
   const captures=[...(old.captures||[]).filter(x=>x.url!==url),capture];
   const searches=[...(old.searches||[])];
