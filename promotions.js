@@ -107,6 +107,38 @@ function renderMarketInsights(){
  el.innerHTML='<div class="market-metrics">'+metric("Promociones con ≥2 precios",observations.length)+metric("Bajadas observadas",drops.length)+metric("Subidas observadas",rises.length)+metric("Mediana del cambio",pct(medianPct))+metric("Revisadas últimos 30 días",recent)+'</div>'+
  (ranked.length?'<div class="market-table"><div class="market-row market-head"><span>Promoción</span><span>Precio anterior</span><span>Último precio</span><span>Variación</span></div>'+ranked.map(o=>'<div class="market-row"><span><b>'+esc(o.x.name)+'</b><small>'+esc(o.x.district||"Zona sin confirmar")+'</small></span><span>'+fmt(Number(o.first.priceFrom))+'</span><span>'+fmt(Number(o.last.priceFrom))+'</span><strong class="'+(o.delta<0?"down":o.delta>0?"up":"")+'">'+(o.delta>0?"+":"")+fmt(o.delta)+' · '+pct(o.pct)+'</strong></div>').join("")+'</div>':'<p class="muted">Aún no hay dos observaciones de precio fechadas para una misma promoción. Registra revisiones sucesivas para activar el análisis.</p>');
 }
+
+const OFFER_KEY="idealista-offer-capture-v1";
+let offerInventory={schema:"idealista-offer-inventory-v1",items:[],captures:[],updatedAt:null};
+async function readOfferInventory(){try{if(window.chrome?.storage?.local){const r=await chrome.storage.local.get(OFFER_KEY);if(r[OFFER_KEY])offerInventory=r[OFFER_KEY]}}catch{}renderOfferInventory()}
+function renderOfferInventory(){
+ const root=$("offer-list");if(!root)return;
+ const zone=$("offer-area").value,kind=$("offer-kind").value,max=Number($("offer-max-price").value)||Infinity,min=Number($("offer-min-size").value)||0;
+ const rows=offerInventory.items.filter(x=>(!zone||x.zone===zone)&&(!kind||x.type===kind)&&(x.price==null||x.price<=max)&&(x.size==null||x.size>=min)).sort((a,b)=>(a.price??Infinity)-(b.price??Infinity));
+ const priced=rows.filter(x=>x.price!=null).map(x=>x.price).sort((a,b)=>a-b),sizes=rows.filter(x=>x.size!=null).map(x=>x.size).sort((a,b)=>a-b);
+ const median=a=>!a.length?null:a.length%2?a[(a.length-1)/2]:(a[a.length/2-1]+a[a.length/2])/2;
+ const euro=n=>n==null?"—":fmt(n);
+ $("offer-capture-status").textContent=offerInventory.items.length+" anuncios únicos · "+offerInventory.captures.length+" páginas capturadas";
+ $("offer-summary").innerHTML=[["Anuncios únicos",rows.length],["Precio mediano",euro(median(priced))],["Superficie mediana",median(sizes)==null?"—":Math.round(median(sizes))+" m²"],["Última importación",offerInventory.updatedAt?date(offerInventory.updatedAt):"Sin fecha"]].map(([a,b])=>'<div><small>'+a+'</small><strong>'+b+'</strong></div>').join("");
+ const zones=new Map();rows.forEach(x=>{const z=x.zone||"Zona sin clasificar";zones.set(z,(zones.get(z)||0)+1)});
+ const maxZone=Math.max(1,...zones.values());
+ $("offer-map").innerHTML=zones.size?'<div class="zone-distribution">'+[...zones].sort((a,b)=>b[1]-a[1]).map(([z,n])=>'<div class="zone-row"><span>'+esc(z)+'</span><span class="zone-bar"><i style="width:'+Math.max(3,n/maxZone*100)+'%"></i></span><b>'+n+'</b></div>').join("")+'</div><small class="muted">Distribución por barrio detectado en el texto de la ficha; sin geocodificación ni precisión de portal.</small>':'<p class="muted">Aún no hay anuncios capturados.</p>';
+ $("offer-list").innerHTML=rows.length?'<div class="offer-table-wrap"><table class="offer-table"><thead><tr><th>Anuncio</th><th>Precio</th><th>m²</th><th>€/m²</th><th>Zona detectada</th><th>Captura</th></tr></thead><tbody>'+rows.map(x=>'<tr><td><a href="'+esc(x.url)+'" target="_blank" rel="noopener noreferrer">'+esc(x.title||("Anuncio "+x.id))+'</a><small>'+(x.type==="obra-nueva"?"Obra nueva":"Segunda mano")+' · ID '+esc(x.id)+'</small></td><td>'+euro(x.price)+'</td><td>'+(x.size??"—")+'</td><td>'+(x.price&&x.size?euro(x.price/x.size):"—")+'</td><td>'+esc(x.zone||"Sin clasificar")+'</td><td>'+date(x.capturedAt)+'</td></tr>').join("")+'</tbody></table></div>':'<p class="muted">No hay anuncios que cumplan los filtros.</p>';
+}
+async function importOfferCapture(){
+ if(!window.chrome?.storage?.local){alert("No se detecta la extensión Chrome. Instala/actualiza el conector y vuelve a cargar esta página.");return}
+ const data=(await chrome.storage.local.get(OFFER_KEY))[OFFER_KEY];
+ if(!data||!Array.isArray(data.items)){alert("No hay capturas guardadas en Chrome. Abre una búsqueda de Idealista y pulsa «Guardar esta página» en la banda del conector.");return}
+ const merged=new Map(offerInventory.items.map(x=>[x.id,x]));
+ data.items.forEach(x=>{const old=merged.get(x.id);merged.set(x.id,old?{...old,...x,firstCapturedAt:old.firstCapturedAt||x.firstCapturedAt}:x)});
+ offerInventory={schema:"idealista-offer-inventory-v1",items:[...merged.values()],captures:data.captures||[],updatedAt:data.updatedAt||new Date().toISOString()};
+ localStorage.setItem(OFFER_KEY,JSON.stringify(offerInventory));renderOfferInventory();
+}
+$("offer-import")?.addEventListener("click",importOfferCapture);
+$("offer-export")?.addEventListener("click",()=>{const blob=new Blob([JSON.stringify(offerInventory,null,2)],{type:"application/json"}),a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="idealista-oferta-capturada.json";a.click();URL.revokeObjectURL(a.href)});
+$("offer-clear")?.addEventListener("click",()=>{if(!confirm("¿Borrar el inventario de oferta guardado en este navegador? No afecta a tus favoritos ni a promociones."))return;offerInventory={schema:"idealista-offer-inventory-v1",items:[],captures:[],updatedAt:null};localStorage.removeItem(OFFER_KEY);renderOfferInventory()});
+["offer-area","offer-kind","offer-max-price","offer-min-size"].forEach(id=>$(id)?.addEventListener("input",renderOfferInventory));
+
 function render(){
  const q=$("q").value.toLocaleLowerCase("es"),area=$("area").value,status=$("status").value,conf=$("confidence").value;
  const rows=items.filter(x=>(!q||[x.name,x.developer,x.commercializer,x.district,x.address,x.notes].join(" ").toLocaleLowerCase("es").includes(q))&&(!area||x.district===area||x.area===area)&&(!status||x.status===status)&&(!conf||x.statusConfidence===conf)).sort((a,b)=>(b.lastVerified||"").localeCompare(a.lastVerified||""));
@@ -114,6 +146,7 @@ function render(){
  renderDuplicates();
  renderMarketInsights();
  renderUnifiedInventory();
+ renderOfferInventory();
  renderMap();
  $("cards").innerHTML=rows.length?rows.map(x=>'<article class="card"><div class="card-top"><span class="badge '+(x.statusConfidence==="lead"?"lead":"")+'">'+esc(statusNames[x.status]||x.status)+'</span><span class="priority">'+(x.statusConfidence==="confirmed"?"● Fuente oficial":"◌ Por validar")+'</span></div><h3>'+esc(x.name)+'</h3><div class="developer">'+esc(x.developer||"Promotora por identificar")+(x.commercializer?" · "+esc(x.commercializer):"")+'</div><div class="meta">'+[x.district,x.area,x.units?x.units+" viviendas":null,x.idealistaStatus==="publicada"?"En Idealista":"Presencia en Idealista por comprobar"].filter(Boolean).map(v=>"<span>"+esc(v)+"</span>").join("")+'</div><div class="price">'+(x.priceFrom!=null?fmt(x.priceFrom)+" desde":"Consultar precio")+'</div><div class="card-foot"><small>Revisado: '+date(x.lastVerified)+'</small><a href="'+esc(x.sourceUrl)+'" target="_blank" rel="noopener">FUENTE ↗</a></div>'+historyMarkup(x)+'<button class="secondary update-card" data-update="'+esc(x.id)+'">Registrar revisión / actualizar</button></article>').join(""):'<div class="empty">No hay promociones con estos filtros.</div>';
  const n=items.length,leads=items.filter(x=>x.statusConfidence==="lead").length,active=items.filter(x=>x.status!=="agotada").length,external=items.filter(x=>x.idealistaStatus!=="publicada").length;
@@ -153,4 +186,5 @@ $("export").onclick=()=>{const blob=new Blob([JSON.stringify({schema:"vivienda-p
 $("import").onclick=()=>$("file").click();$("file").onchange=async e=>{try{const data=JSON.parse(await e.target.files[0].text());if(!Array.isArray(data.items))throw Error("Formato no válido");const map=new Map(items.map(x=>[x.id,x]));data.items.forEach(x=>map.set(x.id,x));items=[...map.values()];items.forEach(x=>{if(!Array.isArray(x.history))x.history=[]});persist()}catch(err){alert("No se pudo importar: "+err.message)}e.target.value=""};
 window.addEventListener("storage",e=>{if(e.key==="idealista-tracker/favoritos/v1")renderUnifiedInventory()});
 render();
+readOfferInventory();
 })();
