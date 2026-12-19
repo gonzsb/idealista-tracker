@@ -6,7 +6,7 @@ const clean=s=>String(s||"").replace(/\s+/g," ").trim();
 const num=s=>{if(!s)return null;const m=String(s).replace(/\./g,"").replace(",",".").match(/\d+(?:\.\d+)?/);return m?Number(m[0]):null};
 const zones=["Nueva España","Hispanoamérica","Ciudad Lineal","Arturo Soria","Ciudad Jardín","Chamartín","Concepción","San Pascual","San Juan Bautista","Prosperidad","El Viso","Colina","Quintana"];
 const pageNo=()=>Number(location.pathname.match(/pagina-(\d+)/)?.[1]||1);
-const basePath=()=>location.pathname.replace(/pagina-\d+\/?$/,"").replace(/\/?$/,"/");
+const basePath=()=>location.pathname.replace(/pagina-\d+\.html?\/?$/,"").replace(/pagina-\d+\/?$/,"").replace(/\/?$/,"/");
 const searchKey=()=>location.origin+basePath()+location.search.replace(/([?&])(?:ordenado-por|orden|pag|pagina)=[^&]*/g,"$1").replace(/[?&]$/,"");
 function declaredTotal(){
  const text=document.body.innerText||"";
@@ -26,7 +26,13 @@ function extract(){
   const rooms=num(details.find(x=>/hab/i.test(x))?.match(/[\d.,]+/)?.[0]);
   const loc=clean(card.querySelector(".item-link,[class*=location],.item-info-container")?.innerText||txt.slice(0,220));
   const lower=loc.toLocaleLowerCase("es"),zone=zones.find(z=>lower.includes(z.toLocaleLowerCase("es")))||null;
-  rows.push({id:m[2],type:m[1],title,price:num(priceText),size,rooms,zone,locationText:loc,url:"https://www.idealista.com/"+m[1]+"/"+m[2]+"/",capturedAt:new Date().toISOString(),locationPrecision:"unverified"});
+  const coordNodes=[card,...card.querySelectorAll("[data-latitude],[data-lat],[data-longitude],[data-lng]")];
+  let lat=null,lng=null,coordinateSource=null;
+  for(const node of coordNodes){
+   const ds=node.dataset||{},la=Number(ds.latitude??ds.lat??node.getAttribute("data-latitude")??node.getAttribute("data-lat")),lo=Number(ds.longitude??ds.lng??node.getAttribute("data-longitude")??node.getAttribute("data-lng"));
+   if(Number.isFinite(la)&&Number.isFinite(lo)&&Math.abs(la)<=90&&Math.abs(lo)<=180){lat=la;lng=lo;coordinateSource="Idealista result-card DOM attributes";break}
+  }
+  rows.push({id:m[2],type:m[1],title,price:num(priceText),size,rooms,zone,locationText:loc,lat,lng,coordinateSource,url:"https://www.idealista.com/"+m[1]+"/"+m[2]+"/",capturedAt:new Date().toISOString(),locationPrecision:lat!=null?"portal_coordinate_unverified":"unavailable"});
  }
  return rows;
 }
@@ -35,7 +41,7 @@ function nextPageUrl(){
  const next=anchors.find(a=>a.rel==="next"||/siguiente|página siguiente|pagina siguiente/i.test((a.getAttribute("aria-label")||"")+" "+a.textContent));
  if(next){const u=new URL(next.href);if(u.origin===location.origin&&u.pathname.startsWith(basePath()))return u.href}
  const target=pageNo()+1;
- const numbered=anchors.find(a=>{try{const u=new URL(a.href);return u.origin===location.origin&&new RegExp("/pagina-"+target+"/?$").test(u.pathname)}catch{return false}});
+ const numbered=anchors.find(a=>{try{const u=new URL(a.href);return u.origin===location.origin&&new RegExp("/pagina-"+target+"(?:\\.html?)?/?$").test(u.pathname)}catch{return false}});
  return numbered?.href||null;
 }
 function addBanner(){
