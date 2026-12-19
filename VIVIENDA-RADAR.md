@@ -95,3 +95,21 @@ Antes de elevarla a referencia oficial debe cotejarse fila a fila con la exporta
 El módulo Mercado incorpora una comparación descriptiva de anuncios activos de segunda mano frente al precio medio registral 2025 de vivienda usada del barrio seleccionado en la ficha. Requiere barrio identificable y precio/superficie del anuncio; no asigna automáticamente Arturo Soria ni deduce barrio por geolocalización aproximada. Excluye obra nueva y precios «desde».
 
 El diferencial compara €/m² de oferta con €/m² registral secundario y se etiqueta como señal indicativa de cribado. No controla antigüedad, estado, planta, microzona ni equivalencia entre superficies anunciadas y registrales; por tanto, no es tasación, descuento negociable ni valor razonable. Se ha eliminado la extrapolación a diferencia total para evitar falsa precisión. El indicador no alimenta scoring, comparables, simulador ni estrategia de oferta. La fuente sigue marcada `secondary_republication_unverified` hasta cotejo con el Ayuntamiento.
+
+
+## Investigación de series históricas registrales y API secundaria (19/12/2026)
+
+La API pública de PrecioBarrio declara en sus metadatos `year: 2025` y expone recursos de metadatos, barrios, distritos, ficha individual y previsión; no documenta un endpoint de series históricas por barrio. Por tanto, no se debe reconstruir una evolución 2007–2025 a partir de sus indicadores de corte 2025 ni mezclarla con previsiones. La API puede seguir sirviendo para refrescar el corte actual, siempre con atribución y estado de procedencia secundaria.
+
+La vía prioritaria para construir el histórico debe ser la fuente municipal: la serie 4.2.1.6 de precio medio declarado por distrito/barrio y tipo de vivienda, con fuente Colegio de Registradores. La página municipal de compra-venta publica el Excel anual de esa tabla y otros ficheros de transacciones y superficie. La serie 4.2.1.1 aporta número de transacciones, no precio; debe usarse como contexto de volumen y para identificar años/barrios con muestras insuficientes. El Ayuntamiento indica que solo publica precio de barrio cuando existen al menos 15 operaciones, mientras que el dato de distrito recoge todos los casos.
+
+La serie 4.3.20.B de evolución €/m² por distrito y barrio hasta 2022 utiliza datos de Idealista, no registros de compraventa; puede servir como contexto de precios de oferta, pero nunca concatenarse con la serie registral. Tampoco debe sustituir los precios de cierre.
+
+Próximo paso técnico: resolver el acceso automatizado al Excel oficial desde GitHub Actions o incorporar una exportación municipal descargada manualmente y versionada, conservando año, barrio, distrito, tipo, indicador y valores ausentes. Hasta entonces, el JSON secundario sigue sin validación fila a fila.
+
+Fuentes consultadas:
+- API y metadatos de PrecioBarrio: https://sukelly.com/api y https://sukelly.com/api/v1/meta.json
+- Serie municipal de precios registrales 4.2.1.6: https://servpub.madrid.es/CSEBD_WBINTER/seleccionSerie.html?numSerie=0504020100060
+- Serie municipal de transacciones 4.2.1.1: https://servpub.madrid.es/CSEBD_WBINTER/seleccionSerie.html?numSerie=0504020100010
+- Descargas oficiales de compra-venta: https://www.madrid.es/portales/munimadrid/es/Inicio/El-Ayuntamiento/Estadistica/Areas-de-informacion-estadistica/Edificacion-y-vivienda/Mercado-de-la-vivienda/Compra-venta-de-viviendas/
+- Serie de precios de oferta Idealista hasta 2022 (distinta de registral): https://servpub.madrid.es/CSEBD_WBINTER/seleccionSerie.html?numSerie=0504030000202
