@@ -185,3 +185,10 @@ Son estadísticas descriptivas de precios de oferta de la muestra capturada, no 
 ### Segmentación de €/m² por tipología (19/12/2026)
 
 La tabla por zona separa ahora la mediana de €/m² entre segunda mano y obra nueva. Cada mediana se calcula exclusivamente con anuncios de su tipología que contienen precio y superficie positivos; la tabla muestra el tamaño de ambas muestras. No se comparan directamente precios «desde» con viviendas de segunda mano como si fueran observaciones homogéneas. Las muestras pequeñas se presentan como descriptivas y no representativas.
+
+
+### Distribución por tramos y matriz territorial (19/12/2026)
+
+La captura de oferta incluye ahora dos distribuciones independientes: precio de oferta (<250k, 250–300k, 300–350k, 350–400k, 400–450k, 450–500k, 500–600k, 600–700k, 700–800k y >800k) y superficie (<60, 60–80, 80–100, 100–120, 120–150 y >150 m²). Cada tabla muestra recuento y porcentaje sobre los anuncios filtrados que contienen el campo correspondiente; los registros sin precio/superficie no se imputan a ningún tramo.
+
+Se añade matriz zona detectada × tipología (segunda mano/obra nueva), con recuento y peso de obra nueva por zona. «Zona sin clasificar» permanece visible. Los resultados describen únicamente la muestra capturada y filtrada; no representan el inventario total del portal ni el mercado de Madrid.
