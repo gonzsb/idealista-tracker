@@ -17,3 +17,15 @@ chrome.runtime.onMessage.addListener((m,s,reply)=>{
  window.addEventListener("tracker-import-result",ack,{once:true});
  window.dispatchEvent(new CustomEvent("tracker-import",{detail:JSON.stringify(m.payload)}));return true;
 });
+
+/* Private bridge: expose only the local Idealista offer capture on explicit dashboard request. */
+document.addEventListener("tracker-offer-read",async()=>{
+ try{
+  const key="idealista-offer-capture-v1",data=(await chrome.storage.local.get(key))[key]||null;
+  document.dispatchEvent(new CustomEvent("tracker-offer-data",{detail:JSON.stringify(data)}));
+ }catch(e){document.dispatchEvent(new CustomEvent("tracker-offer-data",{detail:JSON.stringify({error:e.message})}))}
+});
+document.addEventListener("tracker-offer-clear",async()=>{
+ try{await chrome.storage.local.remove("idealista-offer-capture-v1");document.dispatchEvent(new CustomEvent("tracker-offer-cleared"))}
+ catch(e){document.dispatchEvent(new CustomEvent("tracker-offer-cleared",{detail:e.message}))}
+});
