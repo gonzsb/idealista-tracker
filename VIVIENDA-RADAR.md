@@ -165,3 +165,7 @@ La extensión no navega automáticamente por las páginas siguientes en esta pri
 La extensión ofrece «Capturar búsqueda completa». El flujo guarda cada página, avanza mediante el enlace de paginación detectado y deduplica por ID. Se detiene al alcanzar el total declarado, al terminar la paginación, al detectar un bucle, al superar 60 páginas o ante un error de extracción. El resultado de cada búsqueda queda marcado como `complete`, `partial` o `error`. `complete` solo significa que el número de IDs únicos capturados en esa ejecución alcanza el total declarado por Idealista para esa búsqueda; no garantiza que el portal haya mostrado todo el mercado potencial ni que la clasificación de barrio sea exhaustiva.
 
 La vista de oferta muestra un historial de cobertura por búsqueda con páginas, IDs únicos, total declarado, porcentaje y estado. Los filtros de precio y superficie excluyen registros cuyo dato correspondiente no se haya podido extraer.
+
+
+### Geolocalización de anuncios capturados
+La extensión solo guarda coordenadas cuando encuentra pares latitud/longitud explícitos en atributos DOM de la tarjeta de Idealista. Se conserva la fuente y se marca `locationPrecision=portal_coordinate_unverified`. El mapa muestra estos puntos con una advertencia visible de precisión no verificada. Si no hay coordenadas, el sistema no geocodifica por su cuenta ni crea puntos por barrio; utiliza únicamente la distribución agregada de anuncios clasificados por texto.
