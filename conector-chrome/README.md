@@ -37,3 +37,8 @@ El estado **completa** solo indica que los IDs únicos capturados en esa ejecuci
 
 ### Coordenadas cartográficas
 Si una tarjeta de resultados expone atributos DOM explícitos de latitud y longitud, se guardan junto al anuncio y se muestran como círculos en el mapa. Su precisión se etiqueta como no verificada: no se asume que corresponda al portal o edificio exacto. Si no existen coordenadas explícitas, no se genera un pin y se mantiene la distribución por zona.
+
+
+### Histórico local de observaciones (1.0.8)
+
+Cada captura añade al anuncio una observación fechada con precio, superficie, habitaciones, zona detectada y referencia a la búsqueda/crawl. Se conservan las últimas 100 observaciones por ID de Idealista. Una captura repetida dentro del mismo crawl no duplica el registro. El historial permanece en `chrome.storage.local`; al importar desde el Radar se incorpora al almacenamiento local del navegador. No se sincroniza entre dispositivos ni se publica en GitHub. Las variaciones solo son fiables desde la primera captura registrada; no reconstruyen precios anteriores a la instalación/uso de esta versión.
