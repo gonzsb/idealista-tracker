@@ -109,18 +109,21 @@ function renderMarketInsights(){
 }
 
 const OFFER_KEY="idealista-offer-capture-v1";
-let offerInventory={schema:"idealista-offer-inventory-v1",items:[],captures:[],updatedAt:null};
+let offerInventory={schema:"idealista-offer-inventory-v1",items:[],captures:[],searches:[],updatedAt:null};
 async function readOfferInventory(){try{if(window.chrome?.storage?.local){const r=await chrome.storage.local.get(OFFER_KEY);if(r[OFFER_KEY])offerInventory=r[OFFER_KEY]}}catch{}renderOfferInventory()}
 function renderOfferInventory(){
  const root=$("offer-list");if(!root)return;
  const zone=$("offer-area").value,kind=$("offer-kind").value,max=Number($("offer-max-price").value)||Infinity,min=Number($("offer-min-size").value)||0;
- const rows=offerInventory.items.filter(x=>(!zone||x.zone===zone)&&(!kind||x.type===kind)&&(x.price==null||x.price<=max)&&(x.size==null||x.size>=min)).sort((a,b)=>(a.price??Infinity)-(b.price??Infinity));
+ const rows=offerInventory.items.filter(x=>(!zone||x.zone===zone)&&(!kind||x.type===kind)&&(max===Infinity||(x.price!=null&&x.price<=max))&&(min===0||(x.size!=null&&x.size>=min))).sort((a,b)=>(a.price??Infinity)-(b.price??Infinity));
  const priced=rows.filter(x=>x.price!=null).map(x=>x.price).sort((a,b)=>a-b),sizes=rows.filter(x=>x.size!=null).map(x=>x.size).sort((a,b)=>a-b);
  const median=a=>!a.length?null:a.length%2?a[(a.length-1)/2]:(a[a.length/2-1]+a[a.length/2])/2;
  const euro=n=>n==null?"—":fmt(n);
  $("offer-capture-status").textContent=offerInventory.items.length+" anuncios únicos · "+offerInventory.captures.length+" páginas capturadas";
  const declared=[...new Set(offerInventory.captures.map(x=>x.declaredTotal).filter(Number.isFinite))];
- $("offer-coverage").innerHTML="<b>Cobertura observada:</b> "+offerInventory.captures.length+" páginas guardadas · "+offerInventory.items.length+" anuncios únicos. "+(declared.length?"Total(es) declarados por Idealista detectados: "+declared.join(", ")+".":"Idealista no ha expuesto un total legible en las páginas capturadas.")+" <span>No equivale a cobertura completa del barrio ni del portal.</span>";
+ const completed=(offerInventory.searches||[]).filter(x=>x.status==="complete").length,partial=(offerInventory.searches||[]).filter(x=>x.status==="partial").length,errors=(offerInventory.searches||[]).filter(x=>x.status==="error").length;
+ $("offer-coverage").innerHTML="<b>Cobertura observada:</b> "+offerInventory.captures.length+" páginas guardadas · "+offerInventory.items.length+" anuncios únicos · "+completed+" búsquedas completas por recuento · "+partial+" parciales · "+errors+" con error. "+(declared.length?"Totales declarados detectados: "+declared.join(", ")+".":"Idealista no ha expuesto un total legible en todas las capturas.")+" <span>«Completa» significa que el recuento de IDs capturados alcanza el total declarado en esa búsqueda concreta; no demuestra que Idealista haya mostrado todo el mercado de la zona.</span>";
+ const searches=(offerInventory.searches||[]).slice().sort((a,b)=>(b.startedAt||"").localeCompare(a.startedAt||""));
+ $("offer-searches").innerHTML=searches.length?'<h3>Historial de cobertura por búsqueda</h3><div class="offer-table-wrap"><table class="offer-table"><thead><tr><th>Búsqueda</th><th>Páginas</th><th>Anuncios únicos</th><th>Total declarado</th><th>Cobertura</th><th>Estado</th></tr></thead><tbody>'+searches.map(s=>{const pct=s.declaredTotal>0?Math.min(100,Math.round((s.uniqueCaptured||0)/s.declaredTotal*100)):null;return '<tr><td>'+esc(s.searchKey||"Búsqueda")+'</td><td>'+(s.pagesCaptured??(s.pages||[]).length)+'</td><td>'+(s.uniqueCaptured??"—")+'</td><td>'+(s.declaredTotal??"No detectado")+'</td><td>'+(pct==null?"No calculable":pct+"%")+'</td><td>'+esc(s.status||"En curso")+'</td></tr>'}).join("")+'</tbody></table></div>':'<p class="muted">Todavía no hay búsquedas paginadas registradas. Usa «Capturar búsqueda completa» en Idealista.</p>';
  $("offer-summary").innerHTML=[["Anuncios únicos",rows.length],["Precio mediano",euro(median(priced))],["Superficie mediana",median(sizes)==null?"—":Math.round(median(sizes))+" m²"],["Última importación",offerInventory.updatedAt?date(offerInventory.updatedAt):"Sin fecha"]].map(([a,b])=>'<div><small>'+a+'</small><strong>'+b+'</strong></div>').join("");
  const zones=new Map();rows.forEach(x=>{const z=x.zone||"Zona sin clasificar";zones.set(z,(zones.get(z)||0)+1)});
  const maxZone=Math.max(1,...zones.values());
@@ -133,12 +136,12 @@ async function importOfferCapture(){
  if(!data||!Array.isArray(data.items)){alert("No hay capturas guardadas en Chrome. Abre una búsqueda de Idealista y pulsa «Guardar esta página» en la banda del conector.");return}
  const merged=new Map(offerInventory.items.map(x=>[x.id,x]));
  data.items.forEach(x=>{const old=merged.get(x.id);merged.set(x.id,old?{...old,...x,firstCapturedAt:old.firstCapturedAt||x.firstCapturedAt}:x)});
- offerInventory={schema:"idealista-offer-inventory-v1",items:[...merged.values()],captures:data.captures||[],updatedAt:data.updatedAt||new Date().toISOString()};
+ offerInventory={schema:"idealista-offer-inventory-v1",items:[...merged.values()],captures:data.captures||[],searches:data.searches||[],updatedAt:data.updatedAt||new Date().toISOString()};
  localStorage.setItem(OFFER_KEY,JSON.stringify(offerInventory));renderOfferInventory();
 }
 $("offer-import")?.addEventListener("click",importOfferCapture);
 $("offer-export")?.addEventListener("click",()=>{const blob=new Blob([JSON.stringify(offerInventory,null,2)],{type:"application/json"}),a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="idealista-oferta-capturada.json";a.click();URL.revokeObjectURL(a.href)});
-$("offer-clear")?.addEventListener("click",()=>{if(!confirm("¿Borrar el inventario de oferta guardado en este navegador? No afecta a tus favoritos ni a promociones."))return;offerInventory={schema:"idealista-offer-inventory-v1",items:[],captures:[],updatedAt:null};localStorage.removeItem(OFFER_KEY);renderOfferInventory()});
+$("offer-clear")?.addEventListener("click",()=>{if(!confirm("¿Borrar el inventario de oferta guardado en este navegador? No afecta a tus favoritos ni a promociones."))return;offerInventory={schema:"idealista-offer-inventory-v1",items:[],captures:[],searches:[],updatedAt:null};localStorage.removeItem(OFFER_KEY);renderOfferInventory()});
 ["offer-area","offer-kind","offer-max-price","offer-min-size"].forEach(id=>$(id)?.addEventListener("input",renderOfferInventory));
 
 function render(){
