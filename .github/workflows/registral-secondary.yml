@@ -7,7 +7,6 @@ on:
     paths:
       - ".github/workflows/registral-secondary.yml"
       - "scripts/update_registral_secondary.py"
-      - "VIVIENDA-RADAR.md"
 permissions:
   contents: write
 concurrency:
