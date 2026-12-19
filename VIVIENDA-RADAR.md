@@ -180,3 +180,8 @@ La vista de capturas Idealista calcula, sobre los anuncios visibles y tras aplic
 - Recuento de obra nueva frente a segunda mano y tamaño de muestra utilizado para €/m².
 
 Son estadísticas descriptivas de precios de oferta de la muestra capturada, no precios de cierre ni tasaciones. Los registros sin zona reconocida permanecen en «Zona sin clasificar». No se extrapolan los resultados a todo el stock de Idealista.
+
+
+### Segmentación de €/m² por tipología (19/12/2026)
+
+La tabla por zona separa ahora la mediana de €/m² entre segunda mano y obra nueva. Cada mediana se calcula exclusivamente con anuncios de su tipología que contienen precio y superficie positivos; la tabla muestra el tamaño de ambas muestras. No se comparan directamente precios «desde» con viviendas de segunda mano como si fueran observaciones homogéneas. Las muestras pequeñas se presentan como descriptivas y no representativas.
