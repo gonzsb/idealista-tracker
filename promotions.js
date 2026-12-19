@@ -147,6 +147,40 @@ function renderOfferInventory(){
   distRoot.innerHTML='<h3>Distribución de precios y superficies</h3><div class="offer-distribution-grid">'+renderBands("Precio de oferta","price",priceBands)+renderBands("Superficie anunciada","size",sizeBands)+'</div><h3>Matriz de oferta · zona × tipología</h3><div class="offer-table-wrap"><table class="offer-table"><thead><tr><th>Zona detectada</th><th>Segunda mano</th><th>Obra nueva</th><th>Total</th><th>Mix obra nueva</th></tr></thead><tbody>'+matrix.map(x=>'<tr><td>'+esc(x.z)+'</td><td>'+x.s+'</td><td>'+x.n+'</td><td>'+x.total+'</td><td>'+ (x.total?Math.round(x.n/x.total*100):0)+'%</td></tr>').join("")+'</tbody></table></div><small class="muted">Los porcentajes se calculan sobre los anuncios filtrados con dato válido para cada variable, no sobre el mercado total. Los anuncios sin precio o superficie no se asignan a esos tramos; la matriz conserva todos los anuncios con zona y tipología.</small>';
  }
 
+
+ // Señales exploratorias de precio frente a anuncios capturados equivalentes.
+ const opportunityRoot=$("offer-opportunities");
+ if(opportunityRoot){
+  const medianOf=a=>{const v=a.slice().sort((x,y)=>x-y),n=v.length;return n?(n%2?v[(n-1)/2]:(v[n/2-1]+v[n/2])/2):null};
+  const groups=new Map();
+  rows.forEach(x=>{
+   const price=Number(x.price),size=Number(x.size);
+   if(!(price>0&&size>0&&Number.isFinite(price)&&Number.isFinite(size)))return;
+   const zone=x.zone||"Zona sin clasificar",type=x.type||"desconocido",key=zone+"::"+type;
+   if(!groups.has(key))groups.set(key,{zone,type,items:[]});
+   groups.get(key).items.push({...x,unit:price/size});
+  });
+  const signals=[];
+  groups.forEach(g=>{
+   const vals=g.items.map(x=>x.unit),n=vals.length;
+   if(n<5)return;
+   const med=medianOf(vals),deviations=vals.map(v=>Math.abs(v-med)),mad=medianOf(deviations);
+   if(!(med>0&&mad>0))return;
+   const robustSigma=1.4826*mad;
+   g.items.forEach(x=>{
+    const discount=x.unit/med-1,z=(x.unit-med)/robustSigma;
+    if(discount<=-.08&&z<=-1.5)signals.push({...x,medianUnit:med,discount,z,sample:n,groupType:g.type});
+   });
+  });
+  signals.sort((a,b)=>a.discount-b.discount);
+  const pct=v=>new Intl.NumberFormat("es-ES",{style:"percent",signDisplay:"always",maximumFractionDigits:1}).format(v);
+  opportunityRoot.innerHTML=signals.length?
+   '<h3>Indicios de precio inferior a comparables capturados</h3><p class="muted">Solo aparecen grupos homogéneos de zona y tipología con al menos 5 anuncios y dispersión suficiente (MAD positivo). Umbral exploratorio: ≥8% por debajo de la mediana y z robusta ≤−1,5.</p><div class="offer-table-wrap"><table class="offer-table"><thead><tr><th>Anuncio</th><th>Zona / tipología</th><th>Precio</th><th>€/m² anuncio</th><th>Mediana grupo</th><th>Diferencia</th><th>Muestra</th></tr></thead><tbody>'+
+   signals.slice(0,12).map(x=>'<tr><td><a href="'+esc(x.url)+'" target="_blank" rel="noopener noreferrer">'+esc(x.title||("Anuncio "+x.id))+'</a><small>ID '+esc(x.id)+'</small></td><td>'+esc(x.zone||"Zona sin clasificar")+'<small>'+(x.type==="obra-nueva"?"Obra nueva":"Segunda mano")+'</small></td><td>'+fmt(x.price)+'</td><td>'+fmt(x.unit)+'</td><td>'+fmt(x.medianUnit)+'</td><td><b class="down">'+pct(x.discount)+'</b></td><td>n='+x.sample+'</td></tr>').join("")+
+   '</tbody></table></div><small class="muted">Cribado estadístico de precios de oferta de la muestra local, no tasación ni recomendación automática. No controla planta, estado, orientación, superficie útil, altura, anexos ni microzona. Verificar cada ficha y comparar características antes de considerar una visita u oferta.</small>':
+   '<h3>Indicios de precio inferior a comparables capturados</h3><p class="muted">Todavía no hay señales suficientemente robustas. Se necesitan al menos 5 anuncios con precio y superficie válidos por zona y tipología, y variación suficiente para calcular la desviación robusta. La ausencia de señales no significa que no existan oportunidades.</p>';
+ }
+
  const zones=new Map();rows.forEach(x=>{const z=x.zone||"Zona sin clasificar";zones.set(z,(zones.get(z)||0)+1)});
  const maxZone=Math.max(1,...zones.values());
  $("offer-map").innerHTML='<div id="offer-geo-map" class="offer-geo-map"></div>'+(zones.size?'<div class="zone-distribution">'+[...zones].sort((a,b)=>b[1]-a[1]).map(([z,n])=>'<div class="zone-row"><span>'+esc(z)+'</span><span class="zone-bar"><i style="width:'+Math.max(3,n/maxZone*100)+'%"></i></span><b>'+n+'</b></div>').join("")+'</div><small class="muted">Distribución por barrio detectado en el texto de la ficha; sin geocodificación ni precisión de portal.</small>':'<p class="muted">Aún no hay anuncios capturados.</p>') ;
