@@ -113,3 +113,18 @@ Fuentes consultadas:
 - Serie municipal de transacciones 4.2.1.1: https://servpub.madrid.es/CSEBD_WBINTER/seleccionSerie.html?numSerie=0504020100010
 - Descargas oficiales de compra-venta: https://www.madrid.es/portales/munimadrid/es/Inicio/El-Ayuntamiento/Estadistica/Areas-de-informacion-estadistica/Edificacion-y-vivienda/Mercado-de-la-vivienda/Compra-venta-de-viviendas/
 - Serie de precios de oferta Idealista hasta 2022 (distinta de registral): https://servpub.madrid.es/CSEBD_WBINTER/seleccionSerie.html?numSerie=0504030000202
+
+
+## Indicadores históricos derivados por barrio (19/12/2026)
+
+Se ha comprobado en GitHub Actions el esquema de los recursos públicos de PrecioBarrio. El CSV masivo `/data/preciobarrio-dataset.csv` ofrece un corte por zona con indicadores agregados, y el endpoint individual `/api/v1/barrio/{cod}.json` expone, entre otros, `growth_yoy`, `growth_5y`, `vs_peak`, `cagr_lr`, `cagr_lr_span`, `ventas_yoy` y `ventas_5y`. No contiene una matriz anual completa de observaciones; por tanto, son indicadores derivados de la serie histórica municipal, no una descarga de cada año.
+
+La ficha Mercado incorpora ahora, para los barrios objetivo:
+- Evolución del precio registral a 1 año y a 5 años (esta última acumulada).
+- Distancia frente al máximo histórico previo.
+- CAGR de largo plazo y periodo utilizado por el publicador.
+- Evolución de compraventas a 1 y 5 años.
+
+El actualizador conserva estos campos como métricas secundarias, sin incorporar score, previsiones, rentas ni otras métricas no necesarias. La capa sigue identificada como `secondary_republication_unverified`; no se usa en scoring, comparables automáticos, tasación ni oferta. El CAGR y las variaciones son cálculos del publicador basados en la serie municipal y requieren cotejo antes de considerarse referencia oficial directa.
+
+Prueba de esquema realizada en GitHub Actions: HTTP 200 para CSV masivo, endpoint individual y listado de barrios; 131 barrios en el endpoint de listado. El CSV contiene indicadores agregados por barrio, no una columna por año. La API y el dataset masivo se documentan en https://sukelly.com/api y https://sukelly.com/prensa.
