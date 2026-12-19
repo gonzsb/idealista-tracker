@@ -242,6 +242,20 @@ if(current==="Mercado"){
   table(["Barrio","Usada €/m²","Total €/m²","Obra nueva €/m²","Compraventas","Superficie media","Cuota obra nueva"],rows);
   add(registralBox,"p",registral.recordCount+" barrios incluidos · actualización "+humanDate(registral.fetchedAt.slice(0,10))+".","caption");
   add(registralBox,"p",registral.provenance.warning,"caption");
+  const pctCell=v=>v==null?"—":(Number(v)>0?"+":"")+Number(v).toLocaleString("es-ES",{maximumFractionDigits:1})+"%";
+  const priceTrends=registral.records.filter(row=>targetAreas.has(row.neighbourhood)).map(row=>[
+   row.neighbourhood,pctCell(row.priceYoYPct),pctCell(row.price5yPct),pctCell(row.priceVsPreviousPeakPct),
+   pctCell(row.priceLongRunCagrPct),row.priceLongRunSpan||"—"
+  ]);
+  const trendBox=add(registralBox,"section",null,"surface");
+  add(trendBox,"h3","Trayectoria registral del barrio · indicadores derivados");
+  table(["Barrio","Precio Δ 1 año","Precio Δ 5 años","Vs. máximo previo","CAGR largo plazo","Periodo CAGR"],priceTrends);
+  const transactionTrends=registral.records.filter(row=>targetAreas.has(row.neighbourhood)).map(row=>[
+   row.neighbourhood,pctCell(row.transactionsYoYPct),pctCell(row.transactions5yPct)
+  ]);
+  add(trendBox,"h3","Actividad registral · evolución de compraventas");
+  table(["Barrio","Compraventas Δ 1 año","Compraventas Δ 5 años"],transactionTrends);
+  add(trendBox,"p","Son indicadores calculados por el publicador a partir de series municipales registrales; no son la serie anual completa. El crecimiento a cinco años es acumulado, no anualizado. El CAGR largo plazo sí está anualizado y su periodo puede variar por barrio. «Vs. máximo previo» compara con el máximo histórico anterior. Se mantiene la procedencia secundaria sin cotejo fila a fila.","caption");
   const positioning=add(registralBox,"section",null,"surface");
   add(positioning,"h3","Posicionamiento exploratorio de anuncios frente al barrio");
   add(positioning,"p","Compara el €/m² anunciado de tus viviendas usadas con el precio medio registral de vivienda usada del barrio seleccionado. La zona debe estar guardada en la ficha; no se asigna automáticamente por dirección ni por título salvo las reglas explícitas ya existentes. No es una tasación ni una recomendación de oferta.","caption");
