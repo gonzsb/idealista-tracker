@@ -119,6 +119,8 @@ function renderOfferInventory(){
  const median=a=>!a.length?null:a.length%2?a[(a.length-1)/2]:(a[a.length/2-1]+a[a.length/2])/2;
  const euro=n=>n==null?"—":fmt(n);
  $("offer-capture-status").textContent=offerInventory.items.length+" anuncios únicos · "+offerInventory.captures.length+" páginas capturadas";
+ const declared=[...new Set(offerInventory.captures.map(x=>x.declaredTotal).filter(Number.isFinite))];
+ $("offer-coverage").innerHTML="<b>Cobertura observada:</b> "+offerInventory.captures.length+" páginas guardadas · "+offerInventory.items.length+" anuncios únicos. "+(declared.length?"Total(es) declarados por Idealista detectados: "+declared.join(", ")+".":"Idealista no ha expuesto un total legible en las páginas capturadas.")+" <span>No equivale a cobertura completa del barrio ni del portal.</span>";
  $("offer-summary").innerHTML=[["Anuncios únicos",rows.length],["Precio mediano",euro(median(priced))],["Superficie mediana",median(sizes)==null?"—":Math.round(median(sizes))+" m²"],["Última importación",offerInventory.updatedAt?date(offerInventory.updatedAt):"Sin fecha"]].map(([a,b])=>'<div><small>'+a+'</small><strong>'+b+'</strong></div>').join("");
  const zones=new Map();rows.forEach(x=>{const z=x.zone||"Zona sin clasificar";zones.set(z,(zones.get(z)||0)+1)});
  const maxZone=Math.max(1,...zones.values());
