@@ -1,0 +1,28 @@
+# Conector Chrome · Tracker Idealista 1.0.6
+
+## Instalar o actualizar
+
+1. Descarga el repositorio completo desde **Code → Download ZIP** o desde `https://github.com/gonzsb/idealista-tracker/archive/refs/heads/main.zip`.
+2. Descomprime el archivo.
+3. Abre `chrome://extensions` en Chrome y activa **Modo de desarrollador**.
+4. Si ya tenías el conector, pulsa **Actualizar** en la tarjeta de la extensión. Si Chrome no recoge los nuevos archivos, elimina la versión anterior y usa **Cargar descomprimida** seleccionando la carpeta `conector-chrome` de la descarga.
+5. Comprueba que aparece la versión 1.0.6.
+
+## Capturar oferta de Idealista
+
+1. Abre una búsqueda de venta en Idealista dentro de los barrios objetivo.
+2. En la esquina inferior derecha aparecerá «Vivienda Radar · Captura local».
+3. Pulsa **Guardar esta página**. La extensión guarda los anuncios visibles y deduplica por ID.
+4. Repite en cada página de resultados que quieras incorporar.
+5. Abre [Radar de obra nueva](https://gonzsb.github.io/idealista-tracker/promotions.html) y pulsa **Importar capturas de Chrome** en el panel «Mapa y distribución de oferta Idealista».
+
+La captura se guarda en el almacenamiento local de la extensión y el dashboard importa una copia en el almacenamiento local del navegador. No se envían anuncios capturados al repositorio público.
+
+## Alcance y limitaciones
+
+- Captura solo las tarjetas visibles de la página abierta; no recorre automáticamente la paginación.
+- El inventario refleja páginas visitadas, no todo el stock disponible en Idealista.
+- No se infiere que un anuncio haya desaparecido por no aparecer en una captura posterior.
+- La zona se clasifica solo cuando el texto de la ficha coincide con un barrio objetivo.
+- No se inventan coordenadas. La vista actual es una distribución por zona, no un mapa de puntos de cada inmueble.
+- La extracción puede necesitar mantenimiento si Idealista modifica su HTML.
