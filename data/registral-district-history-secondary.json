@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 1,
+  "fetchedAt": "2026-12-19T14:10:29.573732+00:00",
+  "records": [
+    {
+      "district": "Chamartín",
+      "series": [
+        {
+          "year": 2007,
+          "priceUsedEurM2": 5129.8
+        },
+        {
+          "year": 2008,
+          "priceUsedEurM2": 4961.05
+        },
+        {
+          "year": 2009,
+          "priceUsedEurM2": 4602.82
+        },
+        {
+          "year": 2010,
+          "priceUsedEurM2": 4408.87
+        },
+        {
+          "year": 2011,
+          "priceUsedEurM2": 4301.82
+        },
+        {
+          "year": 2012,
+          "priceUsedEurM2": 3778.99
+        },
+        {
+          "year": 2013,
+          "priceUsedEurM2": 3357.07
+        },
+        {
+          "year": 2014,
+          "priceUsedEurM2": 3258.91
+        },
+        {
+          "year": 2015,
+          "priceUsedEurM2": 3422.7
+        },
+        {
+          "year": 2016,
+          "priceUsedEurM2": 3745.91
+        },
+        {
+          "year": 2017,
+          "priceUsedEurM2": 4160.97
+        },
+        {
+          "year": 2018,
+          "priceUsedEurM2": 4776.8
+        },
+        {
+          "year": 2019,
+          "priceUsedEurM2": 5153.65
+        },
+        {
+          "year": 2020,
+          "priceUsedEurM2": 5139.7
+        },
+        {
+          "year": 2021,
+          "priceUsedEurM2": 5140.58
+        },
+        {
+          "year": 2022,
+          "priceUsedEurM2": 5497.12
+        },
+        {
+          "year": 2023,
+          "priceUsedEurM2": 5770.9
+        },
+        {
+          "year": 2024,
+          "priceUsedEurM2": 6385.6
+        },
+        {
+          "year": 2025,
+          "priceUsedEurM2": 7433.69
+        }
+      ],
+      "sourceUrl": "https://cerebroinversor.com/vivienda-madrid/chamartin"
+    },
+    {
+      "district": "Ciudad Lineal",
+      "series": [
+        {
+          "year": 2007,
+          "priceUsedEurM2": 3778.28
+        },
+        {
+          "year": 2008,
+          "priceUsedEurM2": 3627.91
+        },
+        {
+          "year": 2009,
+          "priceUsedEurM2": 3114.12
+        },
+        {
+          "year": 2010,
+          "priceUsedEurM2": 3056.1
+        },
+        {
+          "year": 2011,
+          "priceUsedEurM2": 2793.82
+        },
+        {
+          "year": 2012,
+          "priceUsedEurM2": 2535.43
+        },
+        {
+          "year": 2013,
+          "priceUsedEurM2": 2044.08
+        },
+        {
+          "year": 2014,
+          "priceUsedEurM2": 1965.28
+        },
+        {
+          "year": 2015,
+          "priceUsedEurM2": 2052.31
+        },
+        {
+          "year": 2016,
+          "priceUsedEurM2": 2212.05
+        },
+        {
+          "year": 2017,
+          "priceUsedEurM2": 2439.37
+        },
+        {
+          "year": 2018,
+          "priceUsedEurM2": 2848.2
+        },
+        {
+          "year": 2019,
+          "priceUsedEurM2": 3176.63
+        },
+        {
+          "year": 2020,
+          "priceUsedEurM2": 3129.4
+        },
+        {
+          "year": 2021,
+          "priceUsedEurM2": 3159.66
+        },
+        {
+          "year": 2022,
+          "priceUsedEurM2": 3466.9
+        },
+        {
+          "year": 2023,
+          "priceUsedEurM2": 3539.48
+        },
+        {
+          "year": 2024,
+          "priceUsedEurM2": 3886.63
+        },
+        {
+          "year": 2025,
+          "priceUsedEurM2": 4601.3
+        }
+      ],
+      "sourceUrl": "https://cerebroinversor.com/vivienda-madrid/ciudad-lineal"
+    },
+    {
+      "district": "Hortaleza",
+      "series": [
+        {
+          "year": 2007,
+          "priceUsedEurM2": 3912.41
+        },
+        {
+          "year": 2008,
+          "priceUsedEurM2": 3669.46
+        },
+        {
+          "year": 2009,
+          "priceUsedEurM2": 3270.47
+        },
+        {
+          "year": 2010,
+          "priceUsedEurM2": 3527.7
+        },
+        {
+          "year": 2011,
+          "priceUsedEurM2": 3409.0
+        },
+        {
+          "year": 2012,
+          "priceUsedEurM2": 2893.53
+        },
+        {
+          "year": 2013,
+          "priceUsedEurM2": 2585.53
+        },
+        {
+          "year": 2014,
+          "priceUsedEurM2": 2511.77
+        },
+        {
+          "year": 2015,
+          "priceUsedEurM2": 2611.63
+        },
+        {
+          "year": 2016,
+          "priceUsedEurM2": 2235.06
+        },
+        {
+          "year": 2017,
+          "priceUsedEurM2": 2972.88
+        },
+        {
+          "year": 2018,
+          "priceUsedEurM2": 3539.82
+        },
+        {
+          "year": 2019,
+          "priceUsedEurM2": 3318.3
+        },
+        {
+          "year": 2020,
+          "priceUsedEurM2": 3582.75
+        },
+        {
+          "year": 2021,
+          "priceUsedEurM2": 3651.1
+        },
+        {
+          "year": 2022,
+          "priceUsedEurM2": 3974.96
+        },
+        {
+          "year": 2023,
+          "priceUsedEurM2": 3957.52
+        },
+        {
+          "year": 2024,
+          "priceUsedEurM2": 4249.48
+        },
+        {
+          "year": 2025,
+          "priceUsedEurM2": 5073.77
+        }
+      ],
+      "sourceUrl": "https://cerebroinversor.com/vivienda-madrid/hortaleza"
+    }
+  ],
+  "provenance": {
+    "status": "secondary_transcription_unverified",
+    "publisher": "El Cerebro · Cerebro Inversor",
+    "publisherUrl": "https://cerebroinversor.com/",
+    "declaredOriginalSource": "Ayuntamiento de Madrid, Banco de Datos serie 0504020100060; fuente original Colegio de Registradores de España",
+    "officialSeriesUrl": "https://servpub.madrid.es/CSEBD_WBINTER/seleccionSerie.html?numSerie=0504020100060",
+    "definition": "Precio medio declarado en compraventas registradas de vivienda usada, €/m² construido, por distrito y año.",
+    "warning": "Transcripción secundaria publicada por un tercero. No es descarga directa del Ayuntamiento ni ha sido cotejada fila a fila. Se presenta separada de las referencias oficiales y no se utiliza para tasación ni scoring."
+  }
+}
