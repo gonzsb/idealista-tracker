@@ -192,3 +192,10 @@ La tabla por zona separa ahora la mediana de €/m² entre segunda mano y obra n
 La captura de oferta incluye ahora dos distribuciones independientes: precio de oferta (<250k, 250–300k, 300–350k, 350–400k, 400–450k, 450–500k, 500–600k, 600–700k, 700–800k y >800k) y superficie (<60, 60–80, 80–100, 100–120, 120–150 y >150 m²). Cada tabla muestra recuento y porcentaje sobre los anuncios filtrados que contienen el campo correspondiente; los registros sin precio/superficie no se imputan a ningún tramo.
 
 Se añade matriz zona detectada × tipología (segunda mano/obra nueva), con recuento y peso de obra nueva por zona. «Zona sin clasificar» permanece visible. Los resultados describen únicamente la muestra capturada y filtrada; no representan el inventario total del portal ni el mercado de Madrid.
+
+
+### Cribado exploratorio de posibles precios atípicamente bajos (19/12/2026)
+
+El panel de oportunidades de la captura Idealista compara cada anuncio con la mediana €/m² de los anuncios capturados de la misma zona detectada y tipología. Solo evalúa grupos con al menos cinco observaciones con precio y superficie válidos. Para evitar señales espurias exige simultáneamente un precio al menos un 8% inferior a la mediana y una puntuación z robusta ≤−1,5, calculada con MAD (desviación absoluta mediana). Los grupos con MAD cero no generan señales.
+
+El panel ordena hasta 12 candidatos por diferencial relativo y muestra el tamaño de muestra. Se trata de un filtro exploratorio de precios de oferta, no de una tasación ni de una estimación de valor razonable. No controla microzona, estado, planta, orientación, altura, superficie útil, anexos ni otras características físicas. La falta de señales no implica ausencia de oportunidades; depende de la cobertura y calidad de la captura local. Los precios «desde» y los anuncios de obra nueva solo se comparan dentro de su propia tipología.
