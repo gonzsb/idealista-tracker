@@ -26,3 +26,10 @@ La captura se guarda en el almacenamiento local de la extensión y el dashboard 
 - La zona se clasifica solo cuando el texto de la ficha coincide con un barrio objetivo.
 - No se inventan coordenadas. La vista actual es una distribución por zona, no un mapa de puntos de cada inmueble.
 - La extracción puede necesitar mantenimiento si Idealista modifica su HTML.
+
+
+## Captura paginada (versión 1.0.7)
+
+En una búsqueda de Idealista, pulsa **Capturar búsqueda completa**. El conector guarda los anuncios visibles y avanza por los enlaces de paginación detectados. La ejecución se detiene cuando alcanza el total declarado por Idealista, llega al final de las páginas, detecta un bucle, supera 60 páginas o encuentra un error. En el Radar, importa la captura para consultar el historial de cobertura.
+
+El estado **completa** solo indica que los IDs únicos capturados en esa ejecución alcanzan el total declarado que el portal mostraba para esa búsqueda. No garantiza cobertura de todos los barrios ni de todo el mercado. Si no se puede detectar el total o faltan anuncios, el estado será parcial.
