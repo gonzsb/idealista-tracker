@@ -1,0 +1,45 @@
+name: Actualizar histórico registral secundario por distrito
+on:
+  schedule:
+    - cron: "41 8 6 * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "scripts/update_registral_district_history.py"
+      - ".github/workflows/registral-district-history.yml"
+permissions:
+  contents: write
+concurrency:
+  group: vivienda-registral-district-history
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate updater
+        run: |
+          python -m py_compile scripts/update_registral_district_history.py
+          node --check intelligence.js
+          git diff --check
+      - name: Download district history
+        run: python scripts/update_registral_district_history.py
+      - name: Commit refreshed data
+        run: |
+          git add data/registral-district-history-secondary.json
+          if git diff --cached --quiet; then
+            echo "District history unchanged"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh secondary Madrid district registral history"
+          for attempt in 1 2 3; do
+            if git pull --rebase origin main && git push origin HEAD:main; then exit 0; fi
+            git rebase --abort || true
+            sleep $((attempt * 5))
+          done
+          exit 1
