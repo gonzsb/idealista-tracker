@@ -111,7 +111,7 @@ function renderMarketInsights(){
 const OFFER_KEY="idealista-offer-capture-v1";
 let offerInventory={schema:"idealista-offer-inventory-v1",items:[],captures:[],searches:[],updatedAt:null};
 let offerGeoMap=null;
-async function readOfferInventory(){try{if(window.chrome?.storage?.local){const r=await chrome.storage.local.get(OFFER_KEY);if(r[OFFER_KEY])offerInventory=r[OFFER_KEY]}}catch{}renderOfferInventory()}
+async function readOfferInventory(){try{const saved=localStorage.getItem(OFFER_KEY);if(saved)offerInventory=JSON.parse(saved)}catch{}renderOfferInventory()}
 function renderOfferInventory(){
  const root=$("offer-list");if(!root)return;
  const zone=$("offer-area").value,kind=$("offer-kind").value,max=Number($("offer-max-price").value)||Infinity,min=Number($("offer-min-size").value)||0;
@@ -156,9 +156,14 @@ function renderOfferGeoMap(rows){
 }
 
 async function importOfferCapture(){
- if(!window.chrome?.storage?.local){alert("No se detecta la extensión Chrome. Instala/actualiza el conector y vuelve a cargar esta página.");return}
- const data=(await chrome.storage.local.get(OFFER_KEY))[OFFER_KEY];
- if(!data||!Array.isArray(data.items)){alert("No hay capturas guardadas en Chrome. Abre una búsqueda de Idealista y pulsa «Guardar esta página» en la banda del conector.");return}
+ const data=await new Promise(resolve=>{
+  let done=false;const finish=value=>{if(done)return;done=true;clearTimeout(timer);document.removeEventListener("tracker-offer-data",handler);resolve(value)};
+  const handler=e=>{try{finish(JSON.parse(e.detail||"null"))}catch{finish(null)}};
+  const timer=setTimeout(()=>finish(null),2500);
+  document.addEventListener("tracker-offer-data",handler,{once:true});
+  document.dispatchEvent(new CustomEvent("tracker-offer-read"));
+ });
+ if(data?.error){alert("No se pudo leer el almacenamiento de la extensión: "+data.error);return}if(!data||!Array.isArray(data.items)){alert("No hay capturas guardadas en Chrome. Abre una búsqueda de Idealista y pulsa «Capturar búsqueda completa» en la banda del conector.");return}
  const merged=new Map(offerInventory.items.map(x=>[x.id,x]));
  data.items.forEach(x=>{const old=merged.get(x.id);merged.set(x.id,old?{...old,...x,firstCapturedAt:old.firstCapturedAt||x.firstCapturedAt}:x)});
  offerInventory={schema:"idealista-offer-inventory-v1",items:[...merged.values()],captures:data.captures||[],searches:data.searches||[],updatedAt:data.updatedAt||new Date().toISOString()};
@@ -166,7 +171,7 @@ async function importOfferCapture(){
 }
 $("offer-import")?.addEventListener("click",importOfferCapture);
 $("offer-export")?.addEventListener("click",()=>{const blob=new Blob([JSON.stringify(offerInventory,null,2)],{type:"application/json"}),a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="idealista-oferta-capturada.json";a.click();URL.revokeObjectURL(a.href)});
-$("offer-clear")?.addEventListener("click",()=>{if(!confirm("¿Borrar el inventario de oferta guardado en este navegador? No afecta a tus favoritos ni a promociones."))return;offerInventory={schema:"idealista-offer-inventory-v1",items:[],captures:[],searches:[],updatedAt:null};localStorage.removeItem(OFFER_KEY);renderOfferInventory()});
+$("offer-clear")?.addEventListener("click",()=>{if(!confirm("¿Borrar el inventario de oferta guardado en este navegador? No afecta a tus favoritos ni a promociones."))return;offerInventory={schema:"idealista-offer-inventory-v1",items:[],captures:[],searches:[],updatedAt:null};localStorage.removeItem(OFFER_KEY);document.dispatchEvent(new CustomEvent("tracker-offer-clear"));renderOfferInventory()});
 ["offer-area","offer-kind","offer-max-price","offer-min-size"].forEach(id=>$(id)?.addEventListener("input",renderOfferInventory));
 
 function render(){
