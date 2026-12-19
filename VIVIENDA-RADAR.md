@@ -169,3 +169,14 @@ La vista de oferta muestra un historial de cobertura por búsqueda con páginas,
 
 ### Geolocalización de anuncios capturados
 La extensión solo guarda coordenadas cuando encuentra pares latitud/longitud explícitos en atributos DOM de la tarjeta de Idealista. Se conserva la fuente y se marca `locationPrecision=portal_coordinate_unverified`. El mapa muestra estos puntos con una advertencia visible de precisión no verificada. Si no hay coordenadas, el sistema no geocodifica por su cuenta ni crea puntos por barrio; utiliza únicamente la distribución agregada de anuncios clasificados por texto.
+
+
+### Indicadores de distribución de oferta por zona (19/12/2026)
+
+La vista de capturas Idealista calcula, sobre los anuncios visibles y tras aplicar los filtros:
+- Número de anuncios por zona detectada.
+- Precio mediano y superficie mediana.
+- Mediana de €/m² solo para anuncios con precio y superficie disponibles.
+- Recuento de obra nueva frente a segunda mano y tamaño de muestra utilizado para €/m².
+
+Son estadísticas descriptivas de precios de oferta de la muestra capturada, no precios de cierre ni tasaciones. Los registros sin zona reconocida permanecen en «Zona sin clasificar». No se extrapolan los resultados a todo el stock de Idealista.
