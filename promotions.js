@@ -136,9 +136,9 @@ function renderOfferInventory(){
  // Distribuciones de precio/superficie y matriz zona × tipología.
  const distRoot=$("offer-distribution");
  if(distRoot){
-  const bands=(values,edges)=>edges.map((edge,i)=>({label:i===0?"< "+edge.toLocaleString("es-ES"):i===edges.length-1?"> "+edges[i-1].toLocaleString("es-ES"):edges[i-1].toLocaleString("es-ES")+"–"+edge.toLocaleString("es-ES"),min:i===0?-Infinity:edges[i-1],max:i===edges.length-1?Infinity:edge}));
-  const priceBands=bands([], [250000,300000,350000,400000,450000,500000,600000,700000,800000]);
-  const sizeBands=bands([], [60,80,100,120,150]);
+  const bands=edges=>[{label:"< "+edges[0].toLocaleString("es-ES"),min:-Infinity,max:edges[0]},...edges.slice(1).map((edge,i)=>({label:edges[i].toLocaleString("es-ES")+"–"+edge.toLocaleString("es-ES"),min:edges[i],max:edge})),{label:"> "+edges[edges.length-1].toLocaleString("es-ES"),min:edges[edges.length-1],max:Infinity}];
+  const priceBands=bands([250000,300000,350000,400000,450000,500000,600000,700000,800000]);
+  const sizeBands=bands([60,80,100,120,150]);
   const countBand=(arr,field,b)=>arr.filter(x=>x[field]!=null&&Number.isFinite(Number(x[field]))&&Number(x[field])>=b.min&&Number(x[field])<b.max).length;
   const pct=n=>rows.length?Math.round(n/rows.length*100):0;
   const renderBands=(title,field,bs)=>'<div class="offer-table-wrap"><h3>'+title+'</h3><table class="offer-table"><thead><tr><th>Tramo</th><th>Anuncios</th><th>% inventario filtrado</th></tr></thead><tbody>'+bs.map(b=>{const n=countBand(rows,field,b);return '<tr><td>'+b.label+(field==="price"?" €":" m²")+'</td><td>'+n+'</td><td>'+pct(n)+'%</td></tr>'}).join("")+'</tbody></table></div>';
