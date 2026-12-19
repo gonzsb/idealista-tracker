@@ -47,6 +47,15 @@ def main():
             "transactions": row.get("compraventas"),
             "meanBuiltAreaM2": row.get("superficie"),
             "newBuildSharePct": row.get("pct_nueva"),
+            "priceYoYPct": row.get("growth_yoy"),
+            "price5yPct": row.get("growth_5y"),
+            "priceVsPreviousPeakPct": row.get("vs_peak"),
+            "priceLongRunCagrPct": row.get("cagr_lr"),
+            "priceLongRunSpan": row.get("cagr_lr_span"),
+            "transactionsYoYPct": row.get("ventas_yoy"),
+            "transactions5yPct": row.get("ventas_5y"),
+            "newBuildPremiumPct": row.get("prima_nueva"),
+            "newBuildPremiumYear": row.get("prima_nueva_year"),
             "suppressed": bool(row.get("suppressed", False)),
         })
     names = {r["neighbourhood"] for r in records}
