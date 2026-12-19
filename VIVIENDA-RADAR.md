@@ -142,3 +142,19 @@ Se incorpora `data/registral-district-history-secondary.json` con 19 observacion
 - El dataset conserva URL individual por distrito, fecha de descarga y procedencia explícita.
 
 **Limitación:** no es una descarga directa del Ayuntamiento ni se ha cotejado fila a fila con el Excel municipal. Se muestra en un panel separado de los indicadores secundarios por barrio y no alimenta scoring, comparables, tasación ni cálculo de oferta. La serie de barrio anual sigue pendiente de obtener desde la exportación oficial.
+
+
+## Captura local de oferta Idealista (extensión Chrome 1.0.6)
+
+El módulo «Mapa y distribución de oferta Idealista» utiliza capturas voluntarias de páginas de resultados desde la sesión del navegador del usuario. La extensión añade una banda «Vivienda Radar · Captura local» en búsquedas de venta y páginas de obra nueva. El botón «Guardar esta página» lee las tarjetas visibles y almacena los anuncios en `chrome.storage.local`, deduplicados por ID de Idealista. En el Radar, «Importar capturas de Chrome» incorpora el inventario a `localStorage` del navegador donde se ejecuta el dashboard.
+
+- Hay que actualizar la extensión desde `conector-chrome/` en Chrome: abrir `chrome://extensions`, activar modo desarrollador, pulsar «Actualizar» o volver a cargar la carpeta de la extensión.
+- Para ampliar cobertura, realizar una búsqueda de cada barrio/tipo y pulsar «Guardar esta página» en cada página de resultados, incluidas las páginas siguientes. Después, pulsar «Importar capturas de Chrome» en el Radar.
+- El inventario se mantiene local en el navegador; no se publica en GitHub ni se mezcla con favoritos ni con el registro de promociones.
+- Se registran páginas visitadas, fecha, número de anuncios extraídos y total declarado cuando puede detectarse. La suma de anuncios capturados no se presenta como el total del mercado.
+- La zona solo se asigna cuando el texto de la tarjeta contiene uno de los barrios objetivo reconocidos. El resto queda como «Zona sin clasificar».
+- Las coordenadas individuales no se infieren ni se inventan. La primera versión presenta distribución por zona, no pines geográficos; la capa cartográfica individual queda pendiente de una fuente de coordenadas verificable.
+- La extracción depende del HTML que entregue Idealista y puede requerir ajustes si cambia su estructura. No evita captchas, bloqueos ni restricciones del portal. No se garantiza captura exhaustiva; se debe respetar el acceso y condiciones de Idealista.
+- Los anuncios observados se deduplican por ID, pero su ausencia en una captura posterior no se interpreta como baja, venta ni retirada.
+
+La extensión no navega automáticamente por las páginas siguientes en esta primera versión: cada página debe guardarse explícitamente. Esta decisión hace visible la cobertura realmente recorrida y evita declarar como completo un inventario parcial.
