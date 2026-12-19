@@ -256,6 +256,33 @@ if(current==="Mercado"){
   add(trendBox,"h3","Actividad registral · evolución de compraventas");
   table(["Barrio","Compraventas Δ 1 año","Compraventas Δ 5 años"],transactionTrends);
   add(trendBox,"p","Son indicadores calculados por el publicador a partir de series municipales registrales; no son la serie anual completa. El crecimiento a cinco años es acumulado, no anualizado. El CAGR largo plazo sí está anualizado y su periodo puede variar por barrio. «Vs. máximo previo» compara con el máximo histórico anterior. Se mantiene la procedencia secundaria sin cotejo fila a fila.","caption");
+  const districtHistoryBox=add(registralBox,"section",null,"surface");
+  add(districtHistoryBox,"h3","Histórico anual registral por distrito · 2007–2025");
+  add(districtHistoryBox,"p","Cargando transcripción secundaria del histórico anual por distrito…","caption");
+  fetch("data/registral-district-history-secondary.json?v=20261219-district-history1").then(response=>{if(!response.ok)throw new Error("HTTP "+response.status);return response.json()}).then(history=>{
+   districtHistoryBox.replaceChildren();
+   add(districtHistoryBox,"h3","Histórico anual registral por distrito · 2007–2025");
+   const fmtPrice=v=>Number(v).toLocaleString("es-ES",{minimumFractionDigits:2,maximumFractionDigits:2})+" €/m²";
+   history.records.forEach(record=>{
+    const series=record.series||[],first=series[0],last=series[series.length-1];
+    const change=first&&last?(last.priceUsedEurM2/first.priceUsedEurM2-1)*100:null;
+    const cagr=first&&last?((last.priceUsedEurM2/first.priceUsedEurM2)**(1/(last.year-first.year))-1)*100:null;
+    const details=add(districtHistoryBox,"details",null,"history-series");
+    add(details,"summary",record.district+" · "+(last?fmtPrice(last.priceUsedEurM2):"—")+" en "+(last?.year||"—")+(change==null?"":" · "+(change>0?"+":"")+change.toFixed(1)+"% desde "+first.year));
+    const rows=series.map((point,index)=>[
+     String(point.year),fmtPrice(point.priceUsedEurM2),
+     index===0?"—":((point.priceUsedEurM2/series[index-1].priceUsedEurM2-1)*100).toFixed(1)+"%"
+    ]);
+    const wrap=add(details,"div",null,"scroll"),tbl=add(wrap,"table"),head=add(tbl,"tr");
+    ["Año","Precio usado","Variación anual"].forEach(label=>add(head,"th",label));
+    rows.forEach(row=>{const tr=add(tbl,"tr");row.forEach(value=>add(tr,"td",value))});
+    add(details,"p","CAGR "+(cagr==null?"—":cagr.toFixed(2)+"% anual")+" · serie secundaria transcrita; no utilizar como tasación.","caption");
+   });
+   add(districtHistoryBox,"p",history.provenance.warning,"caption");
+   const sourceList=add(districtHistoryBox,"p",null,"caption");
+   add(sourceList,"a","Serie oficial Ayuntamiento de Madrid","").href=history.provenance.officialSeriesUrl;
+   add(sourceList,"span"," · Publicador: El Cerebro Inversor");
+  }).catch(error=>{districtHistoryBox.replaceChildren();add(districtHistoryBox,"h3","Histórico anual registral por distrito · 2007–2025");add(districtHistoryBox,"p","No se pudo cargar el histórico secundario ("+error.message+"). Se mantiene la referencia registral de barrio independiente.","caption")});
   const positioning=add(registralBox,"section",null,"surface");
   add(positioning,"h3","Posicionamiento exploratorio de anuncios frente al barrio");
   add(positioning,"p","Compara el €/m² anunciado de tus viviendas usadas con el precio medio registral de vivienda usada del barrio seleccionado. La zona debe estar guardada en la ficha; no se asigna automáticamente por dirección ni por título salvo las reglas explícitas ya existentes. No es una tasación ni una recomendación de oferta.","caption");
