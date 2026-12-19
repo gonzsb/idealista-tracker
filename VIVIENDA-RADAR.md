@@ -204,3 +204,6 @@ El panel ordena hasta 12 candidatos por diferencial relativo y muestra el tamañ
 ### Histórico de precios de anuncios capturados (19/12/2026)
 
 La extensión Chrome 1.0.8 conserva hasta 100 observaciones fechadas por ID de Idealista, incluyendo precio, superficie, habitaciones, zona, URL y referencia al crawl. El Radar puede importar estas observaciones al inventario local y mostrar cambios entre las dos últimas observaciones con precio válido. El histórico es prospectivo: no reconstruye precios anteriores a la primera captura y no equivale al histórico completo del portal. Se almacena localmente y no se envía al repositorio público.
+
+
+La tabla de inventario muestra el cambio entre las dos observaciones más recientes con precio válido, además del número de observaciones. Al importar varias veces, el dashboard fusiona el histórico por fecha/crawl sin duplicar la misma observación y mantiene hasta 100 registros por anuncio. La métrica de resumen cuenta anuncios con al menos dos precios observados.
