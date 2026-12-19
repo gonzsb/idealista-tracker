@@ -1,13 +1,13 @@
 {
   "schema": "vivienda-source-scan-v2",
-  "scannedAt": "2026-12-18T12:57:30.232275+00:00",
+  "scannedAt": "2026-12-19T12:25:59.149280+00:00",
   "policy": "Discovery evidence only. Human verification required; no availability, price or stock is inferred.",
   "results": [
     {
       "sourceId": "metrovacesa",
       "name": "Metrovacesa",
       "url": "https://metrovacesa.com/promociones/madrid",
-      "checkedAt": "2026-12-18T12:57:30.232275+00:00",
+      "checkedAt": "2026-12-19T12:25:59.149280+00:00",
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
@@ -19,7 +19,7 @@
         "La mejor selección de promociones de obra nueva en Madrid están en Metrovacesa. Ubicados en las mejores zonas de la ciudad. ¡Encuentra ya tu vivienda!",
         "Metrovacesa - Promociones en Madrid"
       ],
-      "contentSha256": "142ef68cc4f987d3a68683fd19d5c454e5d01c246d10fcb7a8443db5c400aa96",
+      "contentSha256": "4941e903b96cf37570997fdb24c0ed8427a71580a01d6232d88958a01f82157a",
       "candidateLinks": [
         {
           "title": "Español",
@@ -598,6 +598,18 @@
           "reviewRequired": true
         },
         {
+          "title": "Vélez-málaga",
+          "url": "https://metrovacesa.com/promociones/malaga/velez-malaga",
+          "evidenceType": "link",
+          "relevanceScore": 37,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
           "title": "Murcia",
           "url": "https://metrovacesa.com/promociones/murcia",
           "evidenceType": "link",
@@ -1053,7 +1065,7 @@
       "sourceId": "acciona",
       "name": "Acciona Inmobiliaria",
       "url": "https://inmobiliaria.acciona.com/promociones-viviendas/madrid/",
-      "checkedAt": "2026-12-18T12:57:30.232275+00:00",
+      "checkedAt": "2026-12-19T12:25:59.149280+00:00",
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
@@ -1065,7 +1077,7 @@
         "Promociones de obra nueva en Madrid con eficiencia energ&#xE9;tica, sello de sostenibilidad BREEAM y acabados de alta calidad. Promotora inmobiliaria en Madrid",
         "Promotora inmobiliaria Madrid. Promociones obra nueva"
       ],
-      "contentSha256": "29aaa1b6240f687c5c42af69c442806d2e0869faa2a7bb8583d5cfe4fe07be0c",
+      "contentSha256": "adcb933dd969beb9f5665f3595c379a9759ecba289229854e389e3e0cb4d2b95",
       "candidateLinks": [
         {
           "title": "Promociones viviendas",
@@ -1315,7 +1327,7 @@
       "sourceId": "impar",
       "name": "Impar Capital · Proyectos",
       "url": "https://www.imparcapital.com/proyectos",
-      "checkedAt": "2026-12-18T12:57:30.232275+00:00",
+      "checkedAt": "2026-12-19T12:25:59.149280+00:00",
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
@@ -1389,7 +1401,7 @@
       "sourceId": "aedas",
       "name": "AEDAS Homes",
       "url": "https://www.aedashomes.com/viviendas-obra-nueva/madrid",
-      "checkedAt": "2026-12-18T12:57:30.232275+00:00",
+      "checkedAt": "2026-12-19T12:25:59.149280+00:00",
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html;charset=UTF-8",
@@ -1398,7 +1410,7 @@
       "metaEvidence": [
         "Casas y pisos de obra nueva en Madrid, Las Rozas, Colmenar Viejo, Alcalá de Henares o Majadahonda. AEDAS Homes, casas de calidad en Madrid para vivir."
       ],
-      "contentSha256": "d837a6b56a906e426564e96dd136c81b07614143e822d4a4b7d65551f5369d2e",
+      "contentSha256": "283e4a2349994544ba084511b41c3076770c595e4263e71be0bec72be861ff07",
       "candidateLinks": [
         {
           "title": "Promociones",
@@ -2642,7 +2654,7 @@
       "sourceId": "pryconsa",
       "name": "Pryconsa",
       "url": "https://www.pryconsa.es/",
-      "checkedAt": "2026-12-18T12:57:30.232275+00:00",
+      "checkedAt": "2026-12-19T12:25:59.149280+00:00",
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=UTF-8",
@@ -2653,7 +2665,7 @@
         "Pryconsa: Constructora y promotora de obra nueva",
         "¿Buscas vivienda? Pryconsa, grupo inmobiliario nº 1 en venta y alquiler de viviendas en España, te ofrece pisos, casas y locales para comprar o alquilar ¡Infórmate!"
       ],
-      "contentSha256": "0204fe934571a1d361527bd2124a623ec0e9e0d320b34333c0363c69bebc8525",
+      "contentSha256": "095e7c41190c34fb952eeca5daeecb3f7718c21462cec8a1047c1d0a59f5a505",
       "candidateLinks": [
         {
           "title": "Venta de viviendas",
@@ -3428,8 +3440,8 @@
         }
       ],
       "keywordEvidence": [
-        "Pryconsa: Constructora y promotora de obra nueva window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)} gtag('consent','default',{'ad_storage':'denied','analytics_storage':",
-        "nimate_when_almost_visible{opacity:1} Trabaja con nosotros Clientes 91 514 03 00 Venta de viviendas Garajes Locales y lofts Empresa Historia Sala de Prensa Sostenibilidad Trabaja con nosotros Noticias Noticias Pryconsa Blog Área de clientes Venta de",
+        "Pryconsa: Constructora y promotora de obra nueva // DEFINE DATALAYER AND THE GTAG FUNCTION. window.dataLayer = window.dataLayer || []; function gtag() { dataLayer.push(arguments); } // DEFAULT vars ",
+        "e_when_almost_visible { opacity: 1; } Trabaja con nosotros Clientes 91 514 03 00 Venta de viviendas Garajes Locales y lofts Empresa Historia Sala de Prensa Sostenibilidad Trabaja con nosotros Noticias Noticias Pryconsa Blog Área de clientes Venta de",
         "enibilidad Trabaja con nosotros Noticias Noticias Pryconsa Blog Área de clientes Venta de viviendas Garajes Locales y lofts Empresa Historia Sala de Prensa Sostenibilidad Trabaja con nosotros Noticias Noticias Pryconsa Blog Área de clientes Hacemos ",
         "alencia Sevilla Valencia Valladolid Vizcaya Scroll PRYCONSA CUENTA CON LA MAYOR OFERTA DE VIVIENDAS DE OBRA NUEVA EN EL SURESTE DE MADRID VER PROMOCIONES DEL SURESTE TE AYUDAMOS A ENCONTRAR TU CASA IDEAL Venta de viviendas OBRA NUEVA EN MÁS DE 14 PR",
         "la Valencia Valladolid Vizcaya Scroll PRYCONSA CUENTA CON LA MAYOR OFERTA DE VIVIENDAS DE OBRA NUEVA EN EL SURESTE DE MADRID VER PROMOCIONES DEL SURESTE TE AYUDAMOS A ENCONTRAR TU CASA IDEAL Venta de viviendas OBRA NUEVA EN MÁS DE 14 PROVINCIAS Sures",
@@ -3449,7 +3461,7 @@
       "sourceId": "darya",
       "name": "Darya Homes",
       "url": "https://www.daryahomes.com/",
-      "checkedAt": "2026-12-18T12:57:30.232275+00:00",
+      "checkedAt": "2026-12-19T12:25:59.149280+00:00",
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=UTF-8",
@@ -3460,7 +3472,7 @@
         "Promotora Inmobiliaria de obra nueva | Darya Homes",
         "Exclusivas viviendas de obra nueva en las mejores ubicaciones de Madrid y Costa del Sol. ¡Contáctanos para encontrar tu hogar!"
       ],
-      "contentSha256": "96ee494d0d1d634df5e084589e62a87c2d52a39f99f94775ca993e728bb5605b",
+      "contentSha256": "4ff6b8c1818e3211f730f0312cbc36fdf370af639567e3b3c32ca2a8ac30ac99",
       "candidateLinks": [],
       "jsonLdEvidence": [],
       "keywordEvidence": [
@@ -3485,7 +3497,7 @@
       "sourceId": "habitat",
       "name": "Habitat Inmobiliaria",
       "url": "https://www.habitatinmobiliaria.com/promociones/",
-      "checkedAt": "2026-12-18T12:57:30.232275+00:00",
+      "checkedAt": "2026-12-19T12:25:59.149280+00:00",
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
@@ -3496,7 +3508,7 @@
         "▷Casas en venta | Promociones de Obra Nueva",
         "En Habitat contamos con las mejores promociones de Obra Nueva. ¡Encuentra tu vivienda de nueva construcción en las mejores zonas! 🏠"
       ],
-      "contentSha256": "1fca634d260225f1a4a73bf9e24b30f5dc7236ef388fde3ae93ca15c9c28197e",
+      "contentSha256": "02df14f15c7fc7ed5563b88e69e7248882d38baf13093e248bb0ad536e702ca6",
       "candidateLinks": [
         {
           "title": "Ver todas",
@@ -4050,7 +4062,7 @@
       "sourceId": "lucasfox-newbuild",
       "name": "Lucas Fox · Obra nueva Madrid",
       "url": "https://www.lucasfox.es/obra-nueva-en-madrid.html",
-      "checkedAt": "2026-12-18T12:57:30.232275+00:00",
+      "checkedAt": "2026-12-19T12:25:59.149280+00:00",
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html;charset=utf-8",
@@ -4059,7 +4071,7 @@
       "metaEvidence": [
         "Descubre promociones de obra nueva en Madrid con Dils Lucas Fox. Pisos y casas de lujo en zonas destacadas y asesoramiento durante todo el proceso."
       ],
-      "contentSha256": "25cd946a12fa014dafa768b24652b5eeb6d1269aaed567b7c06211622e0f65c0",
+      "contentSha256": "263ad3fdb4cd3cfada8059331402602d40420a199eb8158542c905b39f2105ff",
       "candidateLinks": [
         {
           "title": "Obra Nueva",
@@ -4370,7 +4382,7 @@
       "sourceId": "habitaclia-newbuild",
       "name": "Habitaclia · Obra nueva Ciudad Lineal",
       "url": "https://www.habitaclia.com/promociones-obra-nueva/comprar/pisos/madrid-provincia/madrid-capital/ciudad-lineal/s",
-      "checkedAt": "2026-12-18T12:57:30.232275+00:00",
+      "checkedAt": "2026-12-19T12:25:59.149280+00:00",
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
@@ -4381,7 +4393,7 @@
         "Descubre las 6 promociones de obra nueva en Ciudad Lineal. Pisos, chalets y más de promotoras.",
         "Descubre las 6 promociones de obra nueva en Ciudad Lineal. Pisos, chalets y más de promotoras."
       ],
-      "contentSha256": "4faf3a284eaf993132d95fd62f7943f833b7c84eb6b7b75dc39e48ea943e6437",
+      "contentSha256": "94a8da89feb9cfdf69594368a1d5e8ab010864300a75a96bf7126b6717ff12dc",
       "candidateLinks": [
         {
           "title": "Mapa",
@@ -4856,12 +4868,12 @@
       "keywordEvidence": [
         "6 promociones de obra nueva en Ciudad Lineal - habitaclia @font-face{font-family:Ubuntu;font-style:normal;src:url('https://frtassets.fotocasa.es/statics/font/ubu",
         "6 promociones de obra nueva en Ciudad Lineal - habitaclia @font-face{font-family:Ubuntu;font-style:normal;src:url('https://frtassets.fotocasa.es/statics/font/ubuntu-latin-400.wo",
-        "void 0}(); Buscar una ubicación 9 Filtros (9) Precio Superficie Habitaciones Baños Mapa 6 promociones de obra nueva en Ciudad Lineal Comprar (673) Alquilar (253) Obra nueva (6) Relevancia Relevancia Promoción obra nueva 7 viviendas disponibles Desde",
-        "ar una ubicación 9 Filtros (9) Precio Superficie Habitaciones Baños Mapa 6 promociones de obra nueva en Ciudad Lineal Comprar (673) Alquilar (253) Obra nueva (6) Relevancia Relevancia Promoción obra nueva 7 viviendas disponibles Desde 425.000 € hasta",
-        "ones Baños Mapa 6 promociones de obra nueva en Ciudad Lineal Comprar (673) Alquilar (253) Obra nueva (6) Relevancia Relevancia Promoción obra nueva 7 viviendas disponibles Desde 425.000 € hasta 680.000 € RESIDENCIAL LAGO CONSTANZA: 10 viviendas. Una ",
-        " nueva en Ciudad Lineal Comprar (673) Alquilar (253) Obra nueva (6) Relevancia Relevancia Promoción obra nueva 7 viviendas disponibles Desde 425.000 € hasta 680.000 € RESIDENCIAL LAGO CONSTANZA: 10 viviendas. Una manera más exclusiva de vivir. Ciuda",
-        "Ciudad Lineal Comprar (673) Alquilar (253) Obra nueva (6) Relevancia Relevancia Promoción obra nueva 7 viviendas disponibles Desde 425.000 € hasta 680.000 € RESIDENCIAL LAGO CONSTANZA: 10 viviendas. Una manera más exclusiva de vivir. Ciudad Lineal, M",
-        " Comprar (673) Alquilar (253) Obra nueva (6) Relevancia Relevancia Promoción obra nueva 7 viviendas disponibles Desde 425.000 € hasta 680.000 € RESIDENCIAL LAGO CONSTANZA: 10 viviendas. Una manera más exclusiva de vivir. Ciudad Lineal, Madrid Capita",
+        "void 0}(); Buscar una ubicación 9 Filtros (9) Precio Superficie Habitaciones Baños Mapa 6 promociones de obra nueva en Ciudad Lineal Comprar (672) Alquilar (255) Obra nueva (6) Relevancia Relevancia Promoción obra nueva 7 viviendas disponibles Desde",
+        "ar una ubicación 9 Filtros (9) Precio Superficie Habitaciones Baños Mapa 6 promociones de obra nueva en Ciudad Lineal Comprar (672) Alquilar (255) Obra nueva (6) Relevancia Relevancia Promoción obra nueva 7 viviendas disponibles Desde 425.000 € hasta",
+        "ones Baños Mapa 6 promociones de obra nueva en Ciudad Lineal Comprar (672) Alquilar (255) Obra nueva (6) Relevancia Relevancia Promoción obra nueva 7 viviendas disponibles Desde 425.000 € hasta 680.000 € RESIDENCIAL LAGO CONSTANZA: 10 viviendas. Una ",
+        " nueva en Ciudad Lineal Comprar (672) Alquilar (255) Obra nueva (6) Relevancia Relevancia Promoción obra nueva 7 viviendas disponibles Desde 425.000 € hasta 680.000 € RESIDENCIAL LAGO CONSTANZA: 10 viviendas. Una manera más exclusiva de vivir. Ciuda",
+        "Ciudad Lineal Comprar (672) Alquilar (255) Obra nueva (6) Relevancia Relevancia Promoción obra nueva 7 viviendas disponibles Desde 425.000 € hasta 680.000 € RESIDENCIAL LAGO CONSTANZA: 10 viviendas. Una manera más exclusiva de vivir. Ciudad Lineal, M",
+        " Comprar (672) Alquilar (255) Obra nueva (6) Relevancia Relevancia Promoción obra nueva 7 viviendas disponibles Desde 425.000 € hasta 680.000 € RESIDENCIAL LAGO CONSTANZA: 10 viviendas. Una manera más exclusiva de vivir. Ciudad Lineal, Madrid Capita",
         "a Relevancia Promoción obra nueva 7 viviendas disponibles Desde 425.000 € hasta 680.000 € RESIDENCIAL LAGO CONSTANZA: 10 viviendas. Una manera más exclusiva de vivir. Ciudad Lineal, Madrid Capital 64 – 89 m² 1 – 2 hab. Promoción obra nueva 2 viviendas",
         "va 7 viviendas disponibles Desde 425.000 € hasta 680.000 € RESIDENCIAL LAGO CONSTANZA: 10 viviendas. Una manera más exclusiva de vivir. Ciudad Lineal, Madrid Capital 64 – 89 m² 1 – 2 hab. Promoción obra nueva 2 viviendas disponibles Desde 499.000 € ",
         "s. Una manera más exclusiva de vivir. Ciudad Lineal, Madrid Capital 64 – 89 m² 1 – 2 hab. Promoción obra nueva 2 viviendas disponibles Desde 499.000 € hasta 559.000 € ALMA GPC40 Ciudad Lineal, Madrid Capital 72 – 92 m² 2 hab. Promoción obra nueva 5 ",
@@ -4875,7 +4887,7 @@
       "sourceId": "fotocasa-ciudad-lineal",
       "name": "Fotocasa · Obra nueva Ciudad Lineal",
       "url": "https://www.fotocasa.es/es/promociones-obra-nueva/comprar/viviendas/madrid-capital/ciudad-lineal/l",
-      "checkedAt": "2026-12-18T12:57:30.232275+00:00",
+      "checkedAt": "2026-12-19T12:25:59.149280+00:00",
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
@@ -4884,7 +4896,7 @@
       "metaEvidence": [
         "6 anuncios de Promociones de obra nueva en Venta en Ciudad Lineal, Madrid con fotos. Compara GRATIS los precios de particulares y agencias. ¡Encuentra tu casa ideal!"
       ],
-      "contentSha256": "547740f60043c91c46b92984f4c2afbfc7faf5cdb27d42e19e40bb01187fd8fe",
+      "contentSha256": "ad30b4bd8ef1c93cd2bced6fa8cdbec5b014c5652eb894f81aa8a95586e4d427",
       "candidateLinks": [
         {
           "title": "Gilmar Obra Nueva",
@@ -5099,7 +5111,7 @@
           "reviewRequired": true
         },
         {
-          "title": "Casas y pisos para comprar en Ciudad Lineal",
+          "title": "Comprar casas y pisos en Ciudad Lineal",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/ciudad-lineal/l",
           "evidenceType": "link",
           "relevanceScore": 47,
@@ -5113,7 +5125,7 @@
           "reviewRequired": true
         },
         {
-          "title": "Terrenos residenciales en venta en Ciudad Lineal",
+          "title": "Comprar terrenos residenciales en Ciudad Lineal",
           "url": "https://www.fotocasa.es/es/comprar/terrenos-residenciales/madrid-capital/ciudad-lineal/l",
           "evidenceType": "link",
           "relevanceScore": 47,
@@ -5127,7 +5139,7 @@
           "reviewRequired": true
         },
         {
-          "title": "Venta de casas y pisos en Pueblo Nuevo",
+          "title": "Casas y pisos en venta en Pueblo Nuevo",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/pueblo-nuevo/l",
           "evidenceType": "link",
           "relevanceScore": 47,
@@ -5141,7 +5153,7 @@
           "reviewRequired": true
         },
         {
-          "title": "Casas y pisos de compra en Ventas",
+          "title": "Comprar casas y pisos en Ventas",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/ventas/l",
           "evidenceType": "link",
           "relevanceScore": 47,
@@ -5155,7 +5167,7 @@
           "reviewRequired": true
         },
         {
-          "title": "Comprar casas y pisos en Quintana",
+          "title": "Casas y pisos de compra en Quintana",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/quintana/l",
           "evidenceType": "link",
           "relevanceScore": 67,
@@ -5170,7 +5182,7 @@
           "reviewRequired": true
         },
         {
-          "title": "Casas y pisos para comprar en San Pascual",
+          "title": "Casas y pisos en venta en San Pascual",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/san-pascual/l",
           "evidenceType": "link",
           "relevanceScore": 67,
@@ -5185,7 +5197,7 @@
           "reviewRequired": true
         },
         {
-          "title": "Comprar casas y pisos en Concepción",
+          "title": "Casas y pisos de compra en Concepción",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/concepcion/l",
           "evidenceType": "link",
           "relevanceScore": 67,
@@ -5200,7 +5212,7 @@
           "reviewRequired": true
         },
         {
-          "title": "Venta de casas y pisos en San Juan Bautista",
+          "title": "Comprar casas y pisos en San Juan Bautista",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/san-juan-bautista/l",
           "evidenceType": "link",
           "relevanceScore": 67,
@@ -5215,7 +5227,7 @@
           "reviewRequired": true
         },
         {
-          "title": "Casas y pisos de compra en Colina",
+          "title": "Comprar casas y pisos en Colina",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/colina/l",
           "evidenceType": "link",
           "relevanceScore": 67,
@@ -5230,7 +5242,7 @@
           "reviewRequired": true
         },
         {
-          "title": "Comprar casas y pisos en Costillares",
+          "title": "Casas y pisos para comprar en Costillares",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/costillares/l",
           "evidenceType": "link",
           "relevanceScore": 47,
@@ -5244,7 +5256,7 @@
           "reviewRequired": true
         },
         {
-          "title": "Casas y pisos para comprar en Atalaya",
+          "title": "Casas y pisos en venta en Atalaya",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/atalaya/l",
           "evidenceType": "link",
           "relevanceScore": 47,
@@ -5272,7 +5284,7 @@
           "reviewRequired": true
         },
         {
-          "title": "Casas y pisos para comprar en Alcalá de Henares",
+          "title": "Casas y pisos en venta en Alcalá de Henares",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/alcala-de-henares/todas-las-zonas/l",
           "evidenceType": "link",
           "relevanceScore": 47,
@@ -5286,7 +5298,7 @@
           "reviewRequired": true
         },
         {
-          "title": "Venta de casas y pisos en Móstoles",
+          "title": "Casas y pisos en venta en Móstoles",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/mostoles/todas-las-zonas/l",
           "evidenceType": "link",
           "relevanceScore": 47,
@@ -5300,7 +5312,7 @@
           "reviewRequired": true
         },
         {
-          "title": "Casas y pisos de compra en Parla",
+          "title": "Comprar casas y pisos en Parla",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/parla/todas-las-zonas/l",
           "evidenceType": "link",
           "relevanceScore": 47,
@@ -5370,7 +5382,7 @@
           "reviewRequired": true
         },
         {
-          "title": "Casas y pisos en venta en Alcorcón",
+          "title": "Venta de casas y pisos en Alcorcón",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/alcorcon/todas-las-zonas/l",
           "evidenceType": "link",
           "relevanceScore": 47,
@@ -5384,7 +5396,7 @@
           "reviewRequired": true
         },
         {
-          "title": "Comprar casas y pisos en Pozuelo de Alarcón",
+          "title": "Venta de casas y pisos en Pozuelo de Alarcón",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/pozuelo-de-alarcon/todas-las-zonas/l",
           "evidenceType": "link",
           "relevanceScore": 47,
@@ -5412,7 +5424,7 @@
           "reviewRequired": true
         },
         {
-          "title": "Casas y pisos en venta en Boadilla del Monte",
+          "title": "Casas y pisos de compra en Boadilla del Monte",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/boadilla-del-monte/todas-las-zonas/l",
           "evidenceType": "link",
           "relevanceScore": 47,
@@ -5426,7 +5438,7 @@
           "reviewRequired": true
         },
         {
-          "title": "Comprar casas y pisos en Valdemoro",
+          "title": "Casas y pisos para comprar en Valdemoro",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/valdemoro/todas-las-zonas/l",
           "evidenceType": "link",
           "relevanceScore": 47,
@@ -5440,7 +5452,7 @@
           "reviewRequired": true
         },
         {
-          "title": "Venta de casas y pisos en San Sebastián de los Reyes",
+          "title": "Casas y pisos de compra en San Sebastián de los Reyes",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/san-sebastian-de-los-reyes/todas-las-zonas/l",
           "evidenceType": "link",
           "relevanceScore": 47,
@@ -5482,7 +5494,7 @@
           "reviewRequired": true
         },
         {
-          "title": "Casas y pisos en venta en Majadahonda",
+          "title": "Casas y pisos para comprar en Majadahonda",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/majadahonda/todas-las-zonas/l",
           "evidenceType": "link",
           "relevanceScore": 47,
@@ -5496,7 +5508,7 @@
           "reviewRequired": true
         },
         {
-          "title": "Casas y pisos de compra en Arganda del Rey",
+          "title": "Comprar casas y pisos en Arganda del Rey",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/arganda-del-rey/todas-las-zonas/l",
           "evidenceType": "link",
           "relevanceScore": 47,
@@ -5510,7 +5522,7 @@
           "reviewRequired": true
         },
         {
-          "title": "Comprar casas y pisos en Pinto",
+          "title": "Casas y pisos para comprar en Pinto",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/pinto/todas-las-zonas/l",
           "evidenceType": "link",
           "relevanceScore": 47,
@@ -5524,7 +5536,7 @@
           "reviewRequired": true
         },
         {
-          "title": "Alquilar casas y pisos en Ciudad Lineal",
+          "title": "Casas y pisos para alquilar en Ciudad Lineal",
           "url": "https://www.fotocasa.es/es/alquiler/viviendas/madrid-capital/ciudad-lineal/l",
           "evidenceType": "link",
           "relevanceScore": 47,
@@ -5804,8 +5816,8 @@
           "reviewRequired": true
         },
         {
-          "title": "Casas y pisos cerca de Metro La Almudena, Madrid",
-          "url": "https://www.fotocasa.es/es/comprar/viviendas/poi/metro-la-almudena-madrid/l",
+          "title": "Casas y pisos cerca de Metro Pueblo Nuevo, Madrid",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/poi/metro-pueblo-nuevo-madrid/l",
           "evidenceType": "link",
           "relevanceScore": 47,
           "signals": [
@@ -5861,20 +5873,6 @@
           "reviewRequired": true
         },
         {
-          "title": "Casas y pisos cerca de Metro Avenida de la Paz, Madrid",
-          "url": "https://www.fotocasa.es/es/comprar/viviendas/poi/metro-avenida-de-la-paz-madrid/l",
-          "evidenceType": "link",
-          "relevanceScore": 47,
-          "signals": [
-            "new_build"
-          ],
-          "matchedAreas": [
-            "Ciudad Lineal"
-          ],
-          "confidence": "lead",
-          "reviewRequired": true
-        },
-        {
           "title": "Casas y pisos cerca de Metro La Elipa, Madrid",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/poi/metro-la-elipa-madrid/l",
           "evidenceType": "link",
@@ -5889,16 +5887,15 @@
           "reviewRequired": true
         },
         {
-          "title": "Casas y pisos cerca de Metro Barrio de la Concepción, Madrid",
-          "url": "https://www.fotocasa.es/es/comprar/viviendas/poi/metro-barrio-de-la-concepcion-madrid/l",
+          "title": "Casas y pisos cerca de Metro Ciudad Lineal, Madrid",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/poi/metro-ciudad-lineal-madrid/l",
           "evidenceType": "link",
-          "relevanceScore": 67,
+          "relevanceScore": 47,
           "signals": [
             "new_build"
           ],
           "matchedAreas": [
-            "Ciudad Lineal",
-            "Concepción"
+            "Ciudad Lineal"
           ],
           "confidence": "lead",
           "reviewRequired": true
@@ -5914,6 +5911,20 @@
           "matchedAreas": [
             "Ciudad Lineal",
             "Arturo Soria"
+          ],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Casas y pisos cerca de Metro García Noblejas, Madrid",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/poi/metro-garcia-noblejas-madrid/l",
+          "evidenceType": "link",
+          "relevanceScore": 47,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [
+            "Ciudad Lineal"
           ],
           "confidence": "lead",
           "reviewRequired": true
@@ -6053,17 +6064,17 @@
         "l; dispondrá en su parte trasera de una zona ajardinada y una piscina exterior. Todas las viviendas tendrán incluida en el precio una plaza de garaje. Entrega: verano 2.027. Contactar Llamar Llamar Contactar Inmuebles de la promoción 499.000 € 2 hab",
         "plaza de garaje. Entrega: verano 2.027. Contactar Llamar Llamar Contactar Inmuebles de la promoción 499.000 € 2 habs 72 m² 2 baños 559.000 € 2 habs 92 m² 1 baño Obra Nueva 1 / 13 Video del inmueble Design Quality Group · Tu partner inmobiliario Prom",
         "ar Inmuebles de la promoción 499.000 € 2 habs 72 m² 2 baños 559.000 € 2 habs 92 m² 1 baño Obra Nueva 1 / 13 Video del inmueble Design Quality Group · Tu partner inmobiliario Promoción RESIDENCIAL LAGO CONSTANZA: 10 viviendas. Una manera más exclusiva",
-        " baño Obra Nueva 1 / 13 Video del inmueble Design Quality Group · Tu partner inmobiliario Promoción RESIDENCIAL LAGO CONSTANZA: 10 viviendas. Una manera más exclusiva de vivir. Hace 86 días Desde 425.000 € Obra Nueva · en Calle del Lago Constanza, 1",
-        " Nueva 1 / 13 Video del inmueble Design Quality Group · Tu partner inmobiliario Promoción RESIDENCIAL LAGO CONSTANZA: 10 viviendas. Una manera más exclusiva de vivir. Hace 86 días Desde 425.000 € Obra Nueva · en Calle del Lago Constanza, 12, Ventas Ve",
-        "e Design Quality Group · Tu partner inmobiliario Promoción RESIDENCIAL LAGO CONSTANZA: 10 viviendas. Una manera más exclusiva de vivir. Hace 86 días Desde 425.000 € Obra Nueva · en Calle del Lago Constanza, 12, Ventas Ventas, Madrid Capital 1 - 2 ha",
-        " CONSTANZA: 10 viviendas. Una manera más exclusiva de vivir. Hace 86 días Desde 425.000 € Obra Nueva · en Calle del Lago Constanza, 12, Ventas Ventas, Madrid Capital 1 - 2 habs · 1 - 2 baños · 64 - 89 m² Hace 86 días Más detalles Residencial Lago Con"
+        " baño Obra Nueva 1 / 13 Video del inmueble Design Quality Group · Tu partner inmobiliario Promoción RESIDENCIAL LAGO CONSTANZA: 10 viviendas. Una manera más exclusiva de vivir. Hace 87 días Desde 425.000 € Obra Nueva · en Calle del Lago Constanza, 1",
+        " Nueva 1 / 13 Video del inmueble Design Quality Group · Tu partner inmobiliario Promoción RESIDENCIAL LAGO CONSTANZA: 10 viviendas. Una manera más exclusiva de vivir. Hace 87 días Desde 425.000 € Obra Nueva · en Calle del Lago Constanza, 12, Ventas Ve",
+        "e Design Quality Group · Tu partner inmobiliario Promoción RESIDENCIAL LAGO CONSTANZA: 10 viviendas. Una manera más exclusiva de vivir. Hace 87 días Desde 425.000 € Obra Nueva · en Calle del Lago Constanza, 12, Ventas Ventas, Madrid Capital 1 - 2 ha",
+        " CONSTANZA: 10 viviendas. Una manera más exclusiva de vivir. Hace 87 días Desde 425.000 € Obra Nueva · en Calle del Lago Constanza, 12, Ventas Ventas, Madrid Capital 1 - 2 habs · 1 - 2 baños · 64 - 89 m² Hace 87 días Más detalles Residencial Lago Con"
       ]
     },
     {
       "sourceId": "estate-near-me",
       "name": "EstateNearMe · Ciudad Lineal",
       "url": "https://spain.estatenearme.com/madrid/madrid/dis-ciudad-lineal/obra-nueva",
-      "checkedAt": "2026-12-18T12:57:30.232275+00:00",
+      "checkedAt": "2026-12-19T12:25:59.149280+00:00",
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
@@ -7428,7 +7439,7 @@
       "sourceId": "brainsre-newbuild",
       "name": "Brains RE · Obra nueva",
       "url": "https://brainsre.news/category/obra-nueva/",
-      "checkedAt": "2026-12-18T12:57:30.232275+00:00",
+      "checkedAt": "2026-12-19T12:25:59.149280+00:00",
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=UTF-8",
@@ -7440,7 +7451,7 @@
         "Todas las promociones de obra nueva en España en 2026: promotora, ubicación, viviendas, tipología y estado, con su evolución mes a mes y rankings. Actualizado cada semana.",
         "Obra nueva en España 2026: tracker de promociones | Brains RE"
       ],
-      "contentSha256": "989381a0b301849907635a4a8255664c6b59cdfb6f8029352e15e657e0359509",
+      "contentSha256": "fcde04724f3721b22b7319a44e09e5622c3b7872b7e59b6106a9d8d57ba44554",
       "candidateLinks": [
         {
           "title": "Residencial",
@@ -8683,13 +8694,13 @@
         "\"post_id\":0,\"path\":\"\\/category\\/obra-nueva\\/\",\"method\":\"fingerprint\",\"use_cookie\":false}; Obra nueva en España 2026: tracker de promociones | Brains RE window.advanced_ads_ready=function(e,a){a=a||\"complete\";var d=function(e){return\"interactive\"===a?",
         "ueva\\/\",\"method\":\"fingerprint\",\"use_cookie\":false}; Obra nueva en España 2026: tracker de promociones | Brains RE window.advanced_ads_ready=function(e,a){a=a||\"complete\";var d=function(e){return\"interactive\"===a?\"loading\"!==e:\"complete\"===e};d(docum",
         "break-inside:avoid;-webkit-column-break-inside:avoid;} /* Portada · banner del partner de Residencial al ancho de la rejilla (13/11/2026) */ .elementor-element-89d3f4a a{max-width:none!important;width:100%!important;} /* Noticias · ocultar el banner d",
-        " @media (max-width:600px){#bre-enc .bre-enc-grid td:first-child{color:#007a76!important}} Residencial Mercado residencial Obra nueva Vivienda de lujo Alquiler Alquiler de viviendas Alquiler vacacional Hoteles Terciario Oficinas Industrial y logística ",
-        "00px){#bre-enc .bre-enc-grid td:first-child{color:#007a76!important}} Residencial Mercado residencial Obra nueva Vivienda de lujo Alquiler Alquiler de viviendas Alquiler vacacional Hoteles Terciario Oficinas Industrial y logística Retail Living Flex l",
-        "nc .bre-enc-grid td:first-child{color:#007a76!important}} Residencial Mercado residencial Obra nueva Vivienda de lujo Alquiler Alquiler de viviendas Alquiler vacacional Hoteles Terciario Oficinas Industrial y logística Retail Living Flex living Resid",
-        "ortant}} Residencial Mercado residencial Obra nueva Vivienda de lujo Alquiler Alquiler de viviendas Alquiler vacacional Hoteles Terciario Oficinas Industrial y logística Retail Living Flex living Residencias de estudiantes Residencias de mayores Tra",
-        "trevistas Opinión Podcast Encuentros Buscar viernes, 18 diciembre, 2026 Buscar NEWSLETTER Residencial Mercado residencial Obra nueva Vivienda de lujo Alquiler Alquiler de viviendas Alquiler vacacional Hoteles Terciario Oficinas Industrial y logística ",
-        "dcast Encuentros Buscar viernes, 18 diciembre, 2026 Buscar NEWSLETTER Residencial Mercado residencial Obra nueva Vivienda de lujo Alquiler Alquiler de viviendas Alquiler vacacional Hoteles Terciario Oficinas Industrial y logística Retail Living Flex l",
-        "tros Buscar viernes, 18 diciembre, 2026 Buscar NEWSLETTER Residencial Mercado residencial Obra nueva Vivienda de lujo Alquiler Alquiler de viviendas Alquiler vacacional Hoteles Terciario Oficinas Industrial y logística Retail Living Flex living Resid",
+        "ma para que se lea como parte de ella */ .home .bre-ps-sello{margin:14px 0 4px!important} Residencial Mercado residencial Obra nueva Vivienda de lujo Alquiler Alquiler de viviendas Alquiler vacacional Hoteles Terciario Oficinas Industrial y logística ",
+        "omo parte de ella */ .home .bre-ps-sello{margin:14px 0 4px!important} Residencial Mercado residencial Obra nueva Vivienda de lujo Alquiler Alquiler de viviendas Alquiler vacacional Hoteles Terciario Oficinas Industrial y logística Retail Living Flex l",
+        " ella */ .home .bre-ps-sello{margin:14px 0 4px!important} Residencial Mercado residencial Obra nueva Vivienda de lujo Alquiler Alquiler de viviendas Alquiler vacacional Hoteles Terciario Oficinas Industrial y logística Retail Living Flex living Resid",
+        "portant} Residencial Mercado residencial Obra nueva Vivienda de lujo Alquiler Alquiler de viviendas Alquiler vacacional Hoteles Terciario Oficinas Industrial y logística Retail Living Flex living Residencias de estudiantes Residencias de mayores Tra",
+        "ntrevistas Opinión Podcast Encuentros Buscar sábado, 19 diciembre, 2026 Buscar NEWSLETTER Residencial Mercado residencial Obra nueva Vivienda de lujo Alquiler Alquiler de viviendas Alquiler vacacional Hoteles Terciario Oficinas Industrial y logística ",
+        "odcast Encuentros Buscar sábado, 19 diciembre, 2026 Buscar NEWSLETTER Residencial Mercado residencial Obra nueva Vivienda de lujo Alquiler Alquiler de viviendas Alquiler vacacional Hoteles Terciario Oficinas Industrial y logística Retail Living Flex l",
+        "ntros Buscar sábado, 19 diciembre, 2026 Buscar NEWSLETTER Residencial Mercado residencial Obra nueva Vivienda de lujo Alquiler Alquiler de viviendas Alquiler vacacional Hoteles Terciario Oficinas Industrial y logística Retail Living Flex living Resid",
         "WSLETTER Residencial Mercado residencial Obra nueva Vivienda de lujo Alquiler Alquiler de viviendas Alquiler vacacional Hoteles Terciario Oficinas Industrial y logística Retail Living Flex living Residencias de estudiantes Residencias de mayores Tra",
         "atos e informes En Brains Exclusivas Entrevistas Opinión Podcast Encuentros Buscar Buscar Residencial Mercado residencial Obra nueva Vivienda de lujo Alquiler Alquiler de viviendas Alquiler vacacional Hoteles Terciario Oficinas Industrial y logística ",
         "rains Exclusivas Entrevistas Opinión Podcast Encuentros Buscar Buscar Residencial Mercado residencial Obra nueva Vivienda de lujo Alquiler Alquiler de viviendas Alquiler vacacional Hoteles Terciario Oficinas Industrial y logística Retail Living Flex l",
