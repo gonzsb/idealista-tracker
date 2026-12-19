@@ -33,3 +33,5 @@
 .offer-geo-map{height:310px;min-height:240px;border-radius:8px;overflow:hidden;border:1px solid var(--line);margin-bottom:12px}.geo-map-note{font-size:10px;line-height:1.45;color:var(--muted);padding:7px 2px}.offer-map{padding:10px}
 
 .offer-breakdown{margin:14px 0 20px}.offer-breakdown h3{font-size:13px;margin:12px 0}.offer-mix{display:flex;gap:18px;flex-wrap:wrap;margin:8px 0 12px;color:var(--muted);font-size:11px}.offer-mix b{color:var(--ink)}.offer-zone-table{max-height:360px}.offer-breakdown>.muted{display:block;margin-top:8px;font-size:10px;line-height:1.5}
+
+.offer-distribution-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.offer-opportunities{margin:16px 0}.offer-opportunities .muted{font-size:11px;line-height:1.5}.offer-opportunities .down{color:#267b58}@media(max-width:850px){.offer-distribution-grid{grid-template-columns:1fr}}
