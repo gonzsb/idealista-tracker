@@ -49,7 +49,7 @@ function addBanner(){
   const rows=extract(),total=declaredTotal(),page=pageNo(),url=location.href;
   if(!rows.length)throw Error("No se detectaron anuncios en esta página; la captura se detiene sin marcarla como completa.");
   const old=(await chrome.storage.local.get(KEY))[KEY]||{items:[],captures:[],searches:[]},map=new Map((old.items||[]).map(x=>[x.id,x]));
-  rows.forEach(x=>{const prev=map.get(x.id);map.set(x.id,prev?{...prev,...x,firstCapturedAt:prev.firstCapturedAt||x.capturedAt}:{...x,firstCapturedAt:x.capturedAt})});
+  rows.forEach(x=>{const item={...x,searchKey:searchKey(),crawlId:run?.id||null};const prev=map.get(x.id);map.set(x.id,prev?{...prev,...item,firstCapturedAt:prev.firstCapturedAt||x.capturedAt}:{...item,firstCapturedAt:x.capturedAt})});
   const capture={url,page,searchKey:searchKey(),declaredTotal:total,capturedCount:rows.length,capturedAt:new Date().toISOString(),crawlId:run?.id||null};
   const captures=[...(old.captures||[]).filter(x=>x.url!==url),capture];
   const searches=[...(old.searches||[])];
@@ -65,7 +65,7 @@ function addBanner(){
  async function finishRun(run,status,reason){
   const data=(await chrome.storage.local.get(KEY))[KEY]||{items:[],captures:[],searches:[]};
   const searches=data.searches||[],s=searches.find(x=>x.id===run.id);
-  if(s){s.status=status;s.finishedAt=new Date().toISOString();s.reason=reason||null;s.pagesCaptured=s.pages.length;s.uniqueCaptured=new Set((data.items||[]).filter(x=>x.searchKey===run.searchKey).map(x=>x.id)).size;}
+  if(s){s.status=status;s.finishedAt=new Date().toISOString();s.reason=reason||null;s.pagesCaptured=s.pages.length;s.uniqueCaptured=new Set((data.items||[]).filter(x=>x.crawlId===run.id).map(x=>x.id)).size;}
   await chrome.storage.local.set({[KEY]:{...data,searches,updatedAt:new Date().toISOString()}});
   await chrome.storage.local.remove(RUN_KEY);
   msg.textContent=reason||("Captura finalizada: "+(s?.pages.length||0)+" páginas. Estado: "+status+".");
@@ -82,7 +82,7 @@ function addBanner(){
    if(result.total!=null)state.declaredTotal=result.total;
    const data=(await chrome.storage.local.get(KEY))[KEY]||{items:[],searches:[]};
    const search=(data.searches||[]).find(x=>x.id===state.id);
-   const uniqueForSearch=new Set((search?.pages||[]).flatMap(p=>(data.items||[]).filter(x=>x.capturedAt===p.capturedAt).map(x=>x.id))).size;
+   const uniqueForSearch=new Set((data.items||[]).filter(x=>x.crawlId===state.id).map(x=>x.id)).size;
    const total=state.declaredTotal;
    if(total!=null&&uniqueForSearch>=total){await finishRun(state,"complete","Cobertura por recuento: "+uniqueForSearch+" anuncios únicos frente a "+total+" declarados por Idealista.");return}
    if(state.pagesDone>=MAX_PAGES){await finishRun(state,"partial","Límite de seguridad alcanzado ("+MAX_PAGES+" páginas).");return}
