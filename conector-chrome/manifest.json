@@ -1,9 +1,9 @@
 {
   "manifest_version": 3,
-  "name": "Tracker Idealista · Favoritos",
-  "version": "1.0.5",
+  "name": "Tracker Idealista · Favoritos y oferta",
+  "version": "1.0.6",
   "minimum_chrome_version": "102",
-  "description": "Actualiza el tracker desde tu sesión de Idealista al pulsar Actualizar favoritos.",
+  "description": "Sincroniza favoritos y permite capturar páginas de resultados de Idealista para un inventario local de oferta.",
   "permissions": [
     "storage"
   ],
@@ -28,7 +28,16 @@
         "reader.js",
         "favorites.js"
       ]
+    },
+    {
+      "matches": [
+        "https://www.idealista.com/venta-viviendas/*",
+        "https://www.idealista.com/obra-nueva/*"
+      ],
+      "js": [
+        "search-reader.js"
+      ],
+      "run_at": "document_idle"
     }
   ]
 }
-
