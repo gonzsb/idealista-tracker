@@ -246,15 +246,18 @@ if(current==="Mercado"){
   add(positioning,"h3","Posicionamiento exploratorio de anuncios frente al barrio");
   add(positioning,"p","Compara el €/m² anunciado de tus viviendas usadas con el precio medio registral de vivienda usada del barrio seleccionado. La zona debe estar guardada en la ficha; no se asigna automáticamente por dirección ni por título salvo las reglas explícitas ya existentes. No es una tasación ni una recomendación de oferta.","caption");
   const registryByArea=new Map(registral.records.map(row=>[String(row.neighbourhood).normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLowerCase(),row]));
-  const positioned=active().filter(r=>r.type==="inmueble"&&!r.from&&!data(r).newBuild&&!/obra nueva|promocion|promoción/i.test(r.title||"")).map(r=>{
+  const positioned=active().filter(r=>{
+   const d=data(r),title=String(r.title||"");
+   return r.type==="inmueble"&&!r.from&&d.newBuild!==true&&!/obra nueva|promocion|promoción/i.test(title)&&Number(r.price)>0&&Number(r.size)>0;
+  }).map(r=>{
    const area=zone(r),key=String(area||"").normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLowerCase(),reference=registryByArea.get(key),asking=unit(r);
    if(!area||!reference||!(asking>0)||!(reference.priceSecondHandEurM2>0))return null;
    const delta=asking/reference.priceSecondHandEurM2-1;
-   return [button(r.title,()=>{chosen=Tracker.key(r);current="Analista";draw()}),area,fmt(asking),fmt(reference.priceSecondHandEurM2),(delta>0?"+":"")+(delta*100).toFixed(1)+"%",fmt((asking-reference.priceSecondHandEurM2)*r.size)];
+   return [button(r.title,()=>{chosen=Tracker.key(r);current="Analista";draw()}),area,fmt(asking),fmt(reference.priceSecondHandEurM2),(delta>0?"+":"")+(delta*100).toFixed(1)+"%"];
   }).filter(Boolean);
-  if(positioned.length)table(["Vivienda","Barrio","Anuncio €/m²","Registro usado €/m²","Diferencial","Diferencia indicativa total"],positioned);
+  if(positioned.length)table(["Vivienda","Barrio","Anuncio €/m²","Registro usado €/m²","Diferencial indicativo"],positioned);
   else add(positioning,"p","Aún no hay viviendas usadas con barrio identificado y precio/superficie suficientes para este contraste. Asigna el barrio en Radar para habilitarlo.","caption");
-  add(positioning,"p","El diferencial es una comparación descriptiva entre precio de oferta y promedio de transacciones registradas en 2025. No homogeneiza antigüedad, estado, planta, microzona ni calidad; la superficie puede no tener la misma definición. La cifra total es una extrapolación aritmética, no el ahorro potencial ni el valor de mercado.","caption");
+  add(positioning,"p","El diferencial es una señal de cribado, no una comparación homogénea: enfrenta €/m² de anuncio con un promedio registral secundario de 2025. No se conoce con certeza la equivalencia entre superficies anunciadas y registrales, ni se homogeneizan antigüedad, estado, planta o microzona. Se elimina la extrapolación a diferencia total porque podría inducir a error. No representa ahorro potencial, descuento negociable ni valor de mercado.","caption");
   const links=add(registralBox,"p");
   links.append(external("Publicador y descarga de datos abiertos",registral.provenance.publisherUrl)," · ");
   links.append(external("Serie oficial Ayuntamiento de Madrid",registral.provenance.officialSeriesUrl));
