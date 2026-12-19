@@ -158,3 +158,10 @@ El módulo «Mapa y distribución de oferta Idealista» utiliza capturas volunta
 - Los anuncios observados se deduplican por ID, pero su ausencia en una captura posterior no se interpreta como baja, venta ni retirada.
 
 La extensión no navega automáticamente por las páginas siguientes en esta primera versión: cada página debe guardarse explícitamente. Esta decisión hace visible la cobertura realmente recorrida y evita declarar como completo un inventario parcial.
+
+
+### Captura paginada (extensión 1.0.7)
+
+La extensión ofrece «Capturar búsqueda completa». El flujo guarda cada página, avanza mediante el enlace de paginación detectado y deduplica por ID. Se detiene al alcanzar el total declarado, al terminar la paginación, al detectar un bucle, al superar 60 páginas o ante un error de extracción. El resultado de cada búsqueda queda marcado como `complete`, `partial` o `error`. `complete` solo significa que el número de IDs únicos capturados en esa ejecución alcanza el total declarado por Idealista para esa búsqueda; no garantiza que el portal haya mostrado todo el mercado potencial ni que la clasificación de barrio sea exhaustiva.
+
+La vista de oferta muestra un historial de cobertura por búsqueda con páginas, IDs únicos, total declarado, porcentaje y estado. Los filtros de precio y superficie excluyen registros cuyo dato correspondiente no se haya podido extraer.
