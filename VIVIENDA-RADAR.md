@@ -128,3 +128,17 @@ La ficha Mercado incorpora ahora, para los barrios objetivo:
 El actualizador conserva estos campos como métricas secundarias, sin incorporar score, previsiones, rentas ni otras métricas no necesarias. La capa sigue identificada como `secondary_republication_unverified`; no se usa en scoring, comparables automáticos, tasación ni oferta. El CAGR y las variaciones son cálculos del publicador basados en la serie municipal y requieren cotejo antes de considerarse referencia oficial directa.
 
 Prueba de esquema realizada en GitHub Actions: HTTP 200 para CSV masivo, endpoint individual y listado de barrios; 131 barrios en el endpoint de listado. El CSV contiene indicadores agregados por barrio, no una columna por año. La API y el dataset masivo se documentan en https://sukelly.com/api y https://sukelly.com/prensa.
+
+## Histórico registral anual por distrito · transcripción secundaria
+
+Actualización: 19/12/2026.
+
+Se incorpora `data/registral-district-history-secondary.json` con 19 observaciones anuales (2007–2025) para Chamartín, Ciudad Lineal y Hortaleza. La extracción automatizada lee las tablas públicas de El Cerebro Inversor y valida que estén presentes todos los años esperados antes de actualizar el dataset.
+
+- Script: `scripts/update_registral_district_history.py`.
+- Workflow mensual: `.github/workflows/registral-district-history.yml`.
+- Publicador secundario: El Cerebro Inversor.
+- Fuente original declarada: Ayuntamiento de Madrid, serie 0504020100060; Colegio de Registradores de España.
+- El dataset conserva URL individual por distrito, fecha de descarga y procedencia explícita.
+
+**Limitación:** no es una descarga directa del Ayuntamiento ni se ha cotejado fila a fila con el Excel municipal. Se muestra en un panel separado de los indicadores secundarios por barrio y no alimenta scoring, comparables, tasación ni cálculo de oferta. La serie de barrio anual sigue pendiente de obtener desde la exportación oficial.
