@@ -154,22 +154,22 @@ function renderOfferInventory(){
   const medianOf=a=>{const v=a.slice().sort((x,y)=>x-y),n=v.length;return n?(n%2?v[(n-1)/2]:(v[n/2-1]+v[n/2])/2):null};
   const groups=new Map();
   rows.forEach(x=>{
-   const price=Number(x.price),size=Number(x.size);
-   if(!(price>0&&size>0&&Number.isFinite(price)&&Number.isFinite(size)))return;
-   const zone=x.zone||"Zona sin clasificar",type=x.type||"desconocido",key=zone+"::"+type;
+   const price=Number(x.price),size=Number(x.size),zone=x.zone||"Zona sin clasificar";
+   if(zone==="Zona sin clasificar"||!(price>0&&size>0&&Number.isFinite(price)&&Number.isFinite(size)))return;
+   const type=x.type||"desconocido",key=zone+"::"+type;
    if(!groups.has(key))groups.set(key,{zone,type,items:[]});
    groups.get(key).items.push({...x,unit:price/size});
   });
   const signals=[];
   groups.forEach(g=>{
-   const vals=g.items.map(x=>x.unit),n=vals.length;
-   if(n<5)return;
-   const med=medianOf(vals),deviations=vals.map(v=>Math.abs(v-med)),mad=medianOf(deviations);
-   if(!(med>0&&mad>0))return;
-   const robustSigma=1.4826*mad;
-   g.items.forEach(x=>{
-    const discount=x.unit/med-1,z=(x.unit-med)/robustSigma;
-    if(discount<=-.08&&z<=-1.5)signals.push({...x,medianUnit:med,discount,z,sample:n,groupType:g.type});
+   if(g.items.length<6)return;
+   g.items.forEach(candidate=>{
+    const peers=g.items.filter(x=>x.id!==candidate.id),vals=peers.map(x=>x.unit),n=vals.length;
+    if(n<5)return;
+    const med=medianOf(vals),mad=medianOf(vals.map(v=>Math.abs(v-med)));
+    if(!(med>0&&mad>0))return;
+    const discount=candidate.unit/med-1,z=(candidate.unit-med)/(1.4826*mad);
+    if(discount<=-.08&&z<=-1.5)signals.push({...candidate,medianUnit:med,discount,z,sample:n,groupType:g.type});
    });
   });
   signals.sort((a,b)=>a.discount-b.discount);
