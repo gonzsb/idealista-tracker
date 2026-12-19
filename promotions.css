@@ -29,3 +29,5 @@
 .offer-coverage{padding:10px 12px;background:#f7f9f7;border:1px solid var(--line);border-radius:8px;color:#405b52;font-size:11px;line-height:1.5}.offer-coverage span{color:var(--muted);display:block;margin-top:3px}
 
 .offer-searches{margin-top:16px}.offer-searches h3{font-size:13px;margin:10px 0}
+
+.offer-geo-map{height:310px;min-height:240px;border-radius:8px;overflow:hidden;border:1px solid var(--line);margin-bottom:12px}.geo-map-note{font-size:10px;line-height:1.45;color:var(--muted);padding:7px 2px}.offer-map{padding:10px}
