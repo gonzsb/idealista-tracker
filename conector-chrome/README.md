@@ -1,4 +1,4 @@
-# Conector Chrome · Tracker Idealista 1.0.6
+# Conector Chrome · Tracker Idealista 1.0.7
 
 ## Instalar o actualizar
 
@@ -33,3 +33,7 @@ La captura se guarda en el almacenamiento local de la extensión y el dashboard 
 En una búsqueda de Idealista, pulsa **Capturar búsqueda completa**. El conector guarda los anuncios visibles y avanza por los enlaces de paginación detectados. La ejecución se detiene cuando alcanza el total declarado por Idealista, llega al final de las páginas, detecta un bucle, supera 60 páginas o encuentra un error. En el Radar, importa la captura para consultar el historial de cobertura.
 
 El estado **completa** solo indica que los IDs únicos capturados en esa ejecución alcanzan el total declarado que el portal mostraba para esa búsqueda. No garantiza cobertura de todos los barrios ni de todo el mercado. Si no se puede detectar el total o faltan anuncios, el estado será parcial.
+
+
+### Coordenadas cartográficas
+Si una tarjeta de resultados expone atributos DOM explícitos de latitud y longitud, se guardan junto al anuncio y se muestran como círculos en el mapa. Su precisión se etiqueta como no verificada: no se asume que corresponda al portal o edificio exacto. Si no existen coordenadas explícitas, no se genera un pin y se mantiene la distribución por zona.
