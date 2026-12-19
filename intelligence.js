@@ -245,7 +245,7 @@ if(current==="Mercado"){
   const pctCell=v=>v==null?"—":(Number(v)>0?"+":"")+Number(v).toLocaleString("es-ES",{maximumFractionDigits:1})+"%";
   const priceTrends=registral.records.filter(row=>targetAreas.has(row.neighbourhood)).map(row=>[
    row.neighbourhood,pctCell(row.priceYoYPct),pctCell(row.price5yPct),pctCell(row.priceVsPreviousPeakPct),
-   pctCell(row.priceLongRunCagrPct),row.priceLongRunSpan||"—"
+   pctCell(row.priceLongRunCagrPct),row.priceLongRunSpan==null?"—":Number(row.priceLongRunSpan)+" años"
   ]);
   const trendBox=add(registralBox,"section",null,"surface");
   add(trendBox,"h3","Trayectoria registral del barrio · indicadores derivados");
