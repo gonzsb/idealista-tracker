@@ -110,6 +110,7 @@ function renderMarketInsights(){
 
 const OFFER_KEY="idealista-offer-capture-v1";
 let offerInventory={schema:"idealista-offer-inventory-v1",items:[],captures:[],searches:[],updatedAt:null};
+let offerGeoMap=null;
 async function readOfferInventory(){try{if(window.chrome?.storage?.local){const r=await chrome.storage.local.get(OFFER_KEY);if(r[OFFER_KEY])offerInventory=r[OFFER_KEY]}}catch{}renderOfferInventory()}
 function renderOfferInventory(){
  const root=$("offer-list");if(!root)return;
@@ -127,9 +128,33 @@ function renderOfferInventory(){
  $("offer-summary").innerHTML=[["Anuncios únicos",rows.length],["Precio mediano",euro(median(priced))],["Superficie mediana",median(sizes)==null?"—":Math.round(median(sizes))+" m²"],["Última importación",offerInventory.updatedAt?date(offerInventory.updatedAt):"Sin fecha"]].map(([a,b])=>'<div><small>'+a+'</small><strong>'+b+'</strong></div>').join("");
  const zones=new Map();rows.forEach(x=>{const z=x.zone||"Zona sin clasificar";zones.set(z,(zones.get(z)||0)+1)});
  const maxZone=Math.max(1,...zones.values());
- $("offer-map").innerHTML=zones.size?'<div class="zone-distribution">'+[...zones].sort((a,b)=>b[1]-a[1]).map(([z,n])=>'<div class="zone-row"><span>'+esc(z)+'</span><span class="zone-bar"><i style="width:'+Math.max(3,n/maxZone*100)+'%"></i></span><b>'+n+'</b></div>').join("")+'</div><small class="muted">Distribución por barrio detectado en el texto de la ficha; sin geocodificación ni precisión de portal.</small>':'<p class="muted">Aún no hay anuncios capturados.</p>';
+ $("offer-map").innerHTML='<div id="offer-geo-map" class="offer-geo-map"></div>'+(zones.size?'<div class="zone-distribution">'+[...zones].sort((a,b)=>b[1]-a[1]).map(([z,n])=>'<div class="zone-row"><span>'+esc(z)+'</span><span class="zone-bar"><i style="width:'+Math.max(3,n/maxZone*100)+'%"></i></span><b>'+n+'</b></div>').join("")+'</div><small class="muted">Distribución por barrio detectado en el texto de la ficha; sin geocodificación ni precisión de portal.</small>':'<p class="muted">Aún no hay anuncios capturados.</p>') ;
+ renderOfferGeoMap(rows);
  $("offer-list").innerHTML=rows.length?'<div class="offer-table-wrap"><table class="offer-table"><thead><tr><th>Anuncio</th><th>Precio</th><th>m²</th><th>€/m²</th><th>Zona detectada</th><th>Captura</th></tr></thead><tbody>'+rows.map(x=>'<tr><td><a href="'+esc(x.url)+'" target="_blank" rel="noopener noreferrer">'+esc(x.title||("Anuncio "+x.id))+'</a><small>'+(x.type==="obra-nueva"?"Obra nueva":"Segunda mano")+' · ID '+esc(x.id)+'</small></td><td>'+euro(x.price)+'</td><td>'+(x.size??"—")+'</td><td>'+(x.price&&x.size?euro(x.price/x.size):"—")+'</td><td>'+esc(x.zone||"Sin clasificar")+'</td><td>'+date(x.capturedAt)+'</td></tr>').join("")+'</tbody></table></div>':'<p class="muted">No hay anuncios que cumplan los filtros.</p>';
 }
+
+function renderOfferGeoMap(rows){
+ const el=$("offer-geo-map");if(!el)return;
+ if(offerGeoMap){offerGeoMap.remove();offerGeoMap=null}
+ const points=rows.filter(x=>Number.isFinite(x.lat)&&Number.isFinite(x.lng)&&x.locationPrecision==="portal_coordinate_unverified");
+ if(!window.L){el.innerHTML='<p class="muted">No se ha podido cargar el motor cartográfico.</p>';return}
+ offerGeoMap=L.map(el,{scrollWheelZoom:false}).setView([40.43,-3.68],11);
+ L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:"© OpenStreetMap"}).addTo(offerGeoMap);
+ if(points.length){
+  const layer=L.layerGroup().addTo(offerGeoMap);
+  points.forEach(x=>{
+   const marker=L.circleMarker([x.lat,x.lng],{radius:6,weight:1,fillOpacity:.65}).addTo(layer);
+   const title=esc(x.title||("Anuncio "+x.id)),price=x.price==null?"Precio no detectado":fmt(x.price);
+   marker.bindPopup('<b>'+title+'</b><br>'+price+'<br>'+esc(x.zone||"Zona sin clasificar")+'<br><small>Coordenada expuesta por Idealista; precisión no verificada.</small><br><a href="'+esc(x.url)+'" target="_blank" rel="noopener">Abrir anuncio</a>');
+  });
+  const bounds=layer.getBounds();if(bounds.isValid())offerGeoMap.fitBounds(bounds.pad(.12));
+  el.insertAdjacentHTML("beforeend",'<div class="geo-map-note">'+points.length+' anuncios con coordenadas expuestas por Idealista. Precisión no verificada; no equivale necesariamente al portal o edificio exacto.</div>');
+ }else{
+  el.insertAdjacentHTML("beforeend",'<div class="geo-map-note">No hay coordenadas explícitas en las tarjetas capturadas. Se muestra la distribución por barrio detectado, sin asignar puntos artificiales.</div>');
+ }
+ setTimeout(()=>offerGeoMap?.invalidateSize(),80);
+}
+
 async function importOfferCapture(){
  if(!window.chrome?.storage?.local){alert("No se detecta la extensión Chrome. Instala/actualiza el conector y vuelve a cargar esta página.");return}
  const data=(await chrome.storage.local.get(OFFER_KEY))[OFFER_KEY];
