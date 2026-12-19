@@ -1,9 +1,9 @@
 {
   "manifest_version": 3,
   "name": "Tracker Idealista · Favoritos y oferta",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "minimum_chrome_version": "102",
-  "description": "Sincroniza favoritos y permite capturar páginas de resultados de Idealista para un inventario local de oferta.",
+  "description": "Sincroniza favoritos y captura búsquedas paginadas de Idealista con métricas de cobertura y mapa de coordenadas expuestas por el portal.",
   "permissions": [
     "storage"
   ],
