@@ -1,10 +1,19 @@
 (()=>{
 "use strict";
 if(window.__idealistaOfferCaptureInstalled)return;window.__idealistaOfferCaptureInstalled=true;
-const KEY="idealista-offer-capture-v1";
+const KEY="idealista-offer-capture-v1",RUN_KEY="idealista-offer-crawl-v1",MAX_PAGES=60;
 const clean=s=>String(s||"").replace(/\s+/g," ").trim();
 const num=s=>{if(!s)return null;const m=String(s).replace(/\./g,"").replace(",",".").match(/\d+(?:\.\d+)?/);return m?Number(m[0]):null};
 const zones=["Nueva España","Hispanoamérica","Ciudad Lineal","Arturo Soria","Ciudad Jardín","Chamartín","Concepción","San Pascual","San Juan Bautista","Prosperidad","El Viso","Colina","Quintana"];
+const pageNo=()=>Number(location.pathname.match(/pagina-(\d+)/)?.[1]||1);
+const basePath=()=>location.pathname.replace(/pagina-\d+\/?$/,"").replace(/\/?$/,"/");
+const searchKey=()=>location.origin+basePath()+location.search.replace(/([?&])(?:ordenado-por|orden|pag|pagina)=[^&]*/g,"$1").replace(/[?&]$/,"");
+function declaredTotal(){
+ const text=document.body.innerText||"";
+ const patterns=[/([\d.]+)\s+(?:viviendas|inmuebles|anuncios|pisos)\s+(?:en\s+)?(?:venta|obra nueva)/i,/([\d.]+)\s+resultados/i,/Mostrando\s+\d+\s*-\s*\d+\s+de\s+([\d.]+)/i];
+ for(const re of patterns){const m=text.match(re);if(m)return num(m[1])}
+ return null;
+}
 function extract(){
  const rows=[],seen=new Set(),cards=[...document.querySelectorAll("article, .item")];
  for(const card of cards){
@@ -15,31 +24,83 @@ function extract(){
   const details=[...card.querySelectorAll(".item-detail,[class*=detail]")].map(x=>clean(x.innerText));
   const size=num(details.find(x=>/m[²2]/i.test(x))?.match(/[\d.,]+/)?.[0]);
   const rooms=num(details.find(x=>/hab/i.test(x))?.match(/[\d.,]+/)?.[0]);
-  const loc=clean(card.querySelector(".item-link,[class*=location],.item-info-container")?.innerText||txt.slice(0,180));
+  const loc=clean(card.querySelector(".item-link,[class*=location],.item-info-container")?.innerText||txt.slice(0,220));
   const lower=loc.toLocaleLowerCase("es"),zone=zones.find(z=>lower.includes(z.toLocaleLowerCase("es")))||null;
   rows.push({id:m[2],type:m[1],title,price:num(priceText),size,rooms,zone,locationText:loc,url:"https://www.idealista.com/"+m[1]+"/"+m[2]+"/",capturedAt:new Date().toISOString(),locationPrecision:"unverified"});
  }
- const pm=location.pathname.match(/pagina-(\d+)/),page=pm?Number(pm[1]):1;
- const totalMatch=(document.body.innerText||"").match(/([\d.]+)\s*(?:viviendas|inmuebles|anuncios)\s+(?:en\s+)?(?:venta|alquiler)/i);
- return {items:rows,page,url:location.href,declaredTotal:totalMatch?num(totalMatch[1]):null,capturedAt:new Date().toISOString()};
+ return rows;
+}
+function nextPageUrl(){
+ const anchors=[...document.querySelectorAll("a[href]")];
+ const next=anchors.find(a=>a.rel==="next"||/siguiente|página siguiente|pagina siguiente/i.test((a.getAttribute("aria-label")||"")+" "+a.textContent));
+ if(next){const u=new URL(next.href);if(u.origin===location.origin&&u.pathname.startsWith(basePath()))return u.href}
+ const target=pageNo()+1;
+ const numbered=anchors.find(a=>{try{const u=new URL(a.href);return u.origin===location.origin&&new RegExp("/pagina-"+target+"/?$").test(u.pathname)}catch{return false}});
+ return numbered?.href||null;
 }
 function addBanner(){
  if(document.getElementById("idealista-offer-capture"))return;
  const box=document.createElement("div");box.id="idealista-offer-capture";
- box.style.cssText="position:fixed;z-index:2147483647;right:16px;bottom:18px;background:#123c3b;color:white;padding:12px 14px;border-radius:10px;box-shadow:0 4px 24px #0004;font:13px system-ui;max-width:290px";
- box.innerHTML='<b>Vivienda Radar · Captura local</b><div style="font-size:11px;margin:5px 0 9px">Guarda los anuncios visibles de esta página. Repite en las páginas siguientes.</div><button id="idealista-offer-save" style="background:white;color:#123c3b;border:0;border-radius:6px;padding:8px 11px;font-weight:700;cursor:pointer">Guardar esta página</button><span style="display:block;font-size:11px;margin-top:6px"></span>';
+ box.style.cssText="position:fixed;z-index:2147483647;right:16px;bottom:18px;background:#123c3b;color:white;padding:12px 14px;border-radius:10px;box-shadow:0 4px 24px #0004;font:13px system-ui;max-width:310px";
+ box.innerHTML='<b>Vivienda Radar · Captura local</b><div style="font-size:11px;margin:5px 0 9px">Captura las páginas de esta búsqueda y verifica la cobertura observada.</div><button id="idealista-offer-crawl" style="background:white;color:#123c3b;border:0;border-radius:6px;padding:8px 11px;font-weight:700;cursor:pointer">Capturar búsqueda completa</button><button id="idealista-offer-save-page" style="background:#dce9e4;color:#123c3b;border:0;border-radius:6px;padding:8px 11px;font-weight:700;cursor:pointer;margin-left:5px">Solo esta página</button><span id="idealista-offer-msg" style="display:block;font-size:11px;margin-top:6px"></span>';
  document.body.appendChild(box);
- box.querySelector("button").addEventListener("click",async()=>{
-  const b=box.querySelector("button"),msg=box.querySelector("span");b.disabled=true;msg.textContent="Leyendo anuncios…";
+ const msg=box.querySelector("#idealista-offer-msg"),crawl=box.querySelector("#idealista-offer-crawl");
+ async function saveCurrent(run){
+  const rows=extract(),total=declaredTotal(),page=pageNo(),url=location.href;
+  if(!rows.length)throw Error("No se detectaron anuncios en esta página; la captura se detiene sin marcarla como completa.");
+  const old=(await chrome.storage.local.get(KEY))[KEY]||{items:[],captures:[],searches:[]},map=new Map((old.items||[]).map(x=>[x.id,x]));
+  rows.forEach(x=>{const prev=map.get(x.id);map.set(x.id,prev?{...prev,...x,firstCapturedAt:prev.firstCapturedAt||x.capturedAt}:{...x,firstCapturedAt:x.capturedAt})});
+  const capture={url,page,searchKey:searchKey(),declaredTotal:total,capturedCount:rows.length,capturedAt:new Date().toISOString(),crawlId:run?.id||null};
+  const captures=[...(old.captures||[]).filter(x=>x.url!==url),capture];
+  const searches=[...(old.searches||[])];
+  if(run){
+   let s=searches.find(x=>x.id===run.id);
+   if(!s){s={id:run.id,searchKey:run.searchKey,startedAt:run.startedAt,pages:[],declaredTotal:total,status:"running"};searches.push(s)}
+   s.pages=[...s.pages.filter(x=>x.url!==url),{url,page,capturedCount:rows.length,declaredTotal:total,capturedAt:capture.capturedAt}];
+   if(total!=null)s.declaredTotal=total;
+  }
+  await chrome.storage.local.set({[KEY]:{schema:"idealista-offer-capture-v1",items:[...map.values()],captures,searches,updatedAt:new Date().toISOString()}});
+  return {count:rows.length,unique:map.size,total};
+ }
+ async function finishRun(run,status,reason){
+  const data=(await chrome.storage.local.get(KEY))[KEY]||{items:[],captures:[],searches:[]};
+  const searches=data.searches||[],s=searches.find(x=>x.id===run.id);
+  if(s){s.status=status;s.finishedAt=new Date().toISOString();s.reason=reason||null;s.pagesCaptured=s.pages.length;s.uniqueCaptured=new Set((data.items||[]).filter(x=>x.searchKey===run.searchKey).map(x=>x.id)).size;}
+  await chrome.storage.local.set({[KEY]:{...data,searches,updatedAt:new Date().toISOString()}});
+  await chrome.storage.local.remove(RUN_KEY);
+  msg.textContent=reason||("Captura finalizada: "+(s?.pages.length||0)+" páginas. Estado: "+status+".");
+  crawl.disabled=false;
+ }
+ async function processRun(){
+  const state=(await chrome.storage.local.get(RUN_KEY))[RUN_KEY];
+  if(!state?.active||state.searchKey!==searchKey())return;
+  crawl.disabled=true;msg.textContent="Capturando página "+pageNo()+"…";
   try{
-   const page=extract();if(!page.items.length)throw Error("No se detectaron tarjetas de anuncios en esta página.");
-   const old=(await chrome.storage.local.get(KEY))[KEY]||{items:[],captures:[]},map=new Map((old.items||[]).map(x=>[x.id,x]));
-   page.items.forEach(x=>{const prev=map.get(x.id);map.set(x.id,prev?{...prev,...x,firstCapturedAt:prev.firstCapturedAt||x.capturedAt}:{...x,firstCapturedAt:x.capturedAt})});
-   const captures=[...(old.captures||[]).filter(x=>x.url!==page.url),{url:page.url,page:page.page,declaredTotal:page.declaredTotal,capturedCount:page.items.length,capturedAt:page.capturedAt}];
-   await chrome.storage.local.set({[KEY]:{schema:"idealista-offer-capture-v1",items:[...map.values()],captures,updatedAt:new Date().toISOString()}});
-   msg.textContent=page.items.length+" anuncios guardados · "+map.size+" únicos en "+captures.length+" páginas";
-  }catch(e){msg.textContent=e.message}finally{b.disabled=false}
+   if(state.visited.includes(location.href)){await finishRun(state,"partial","Se detectó un bucle de paginación; captura detenida.");return}
+   const result=await saveCurrent(state);
+   state.visited.push(location.href);state.pagesDone++;
+   if(result.total!=null)state.declaredTotal=result.total;
+   const data=(await chrome.storage.local.get(KEY))[KEY]||{items:[],searches:[]};
+   const search=(data.searches||[]).find(x=>x.id===state.id);
+   const uniqueForSearch=new Set((search?.pages||[]).flatMap(p=>(data.items||[]).filter(x=>x.capturedAt===p.capturedAt).map(x=>x.id))).size;
+   const total=state.declaredTotal;
+   if(total!=null&&uniqueForSearch>=total){await finishRun(state,"complete","Cobertura por recuento: "+uniqueForSearch+" anuncios únicos frente a "+total+" declarados por Idealista.");return}
+   if(state.pagesDone>=MAX_PAGES){await finishRun(state,"partial","Límite de seguridad alcanzado ("+MAX_PAGES+" páginas).");return}
+   const next=nextPageUrl();
+   if(!next){await finishRun(state,"partial",total==null?"Fin de paginación sin total declarado verificable.":"Fin de paginación: "+uniqueForSearch+" anuncios observados frente a "+total+" declarados.");return}
+   const u=new URL(next);if(u.origin!==location.origin||!u.pathname.startsWith(basePath())){await finishRun(state,"partial","La siguiente página no pertenece a la misma búsqueda; se detuvo la captura.");return}
+   state.nextUrl=next;await chrome.storage.local.set({[RUN_KEY]:state});msg.textContent="Página "+pageNo()+" guardada ("+result.count+"). Pasando a la siguiente…";location.href=next;
+  }catch(e){await finishRun(state,"error",e.message)}
+ }
+ crawl.addEventListener("click",async()=>{
+  crawl.disabled=true;msg.textContent="Iniciando captura…";
+  const state={id:"crawl-"+Date.now(),active:true,searchKey:searchKey(),startedAt:new Date().toISOString(),visited:[],pagesDone:0,declaredTotal:null};
+  await chrome.storage.local.set({[RUN_KEY]:state});await processRun();
  });
+ box.querySelector("#idealista-offer-save-page").addEventListener("click",async()=>{
+  try{const r=await saveCurrent(null);msg.textContent=r.count+" anuncios guardados en esta página · "+r.unique+" únicos en inventario."}catch(e){msg.textContent=e.message}
+ });
+ processRun();
 }
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",addBanner,{once:true});else addBanner();
 })();
