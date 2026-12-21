@@ -6,7 +6,7 @@
   "sourceUrl": "https://iestadis.edatos.io/statistical-visualizer/visualizer/data.html?agencyId=IECM&resourceId=307_000013&resourceType=dataset&version=~latest",
   "apiUrl": "https://iestadis.edatos.io/statistical-resources/v1.0/datasets/IECM/307_000013/1.0.csv",
   "license": "Consultar aviso legal del IECM",
-  "fetchedAt": "2026-12-18T16:31:06.305890+00:00",
+  "fetchedAt": "2026-12-21T17:14:00.078444+00:00",
   "sourceRecordCount": 988,
   "recordCount": 399,
   "districtCount": 21,
