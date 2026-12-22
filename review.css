@@ -1,0 +1,7 @@
+.review-summary{margin:18px 0;background:#edf5ef;border:1px solid #dfe9e2}
+.review-summary progress{display:block;width:100%;height:9px;accent-color:#287b75}
+.review-item{display:grid;grid-template-columns:minmax(230px,1.3fr) minmax(180px,1fr);gap:14px;align-items:start;padding:13px 0;border-bottom:1px solid var(--line)}
+.review-item strong{display:block;max-width:62ch;line-height:1.4;margin:2px 0 9px}
+.review-item select,.review-item textarea{width:100%;max-width:100%}
+.review-item textarea{resize:vertical;min-height:44px}
+@media(max-width:650px){.review-item{grid-template-columns:1fr;gap:8px}}
