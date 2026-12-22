@@ -24,8 +24,8 @@
   const path=document.createElementNS(icon.namespaceURI,"path");path.setAttribute("d","M7 4h10v17H7z M9 4V2h6v2 M10 9h4m-4 4h4m-4 4h3");icon.append(path);button.prepend(icon);
 
   function read(){try{return JSON.parse(localStorage.getItem(preferenceKey)||"{}")}catch{return {}}}
-  function write(r,key,value){const cfg=read();cfg.rows=cfg.rows||{};cfg.rows[key]={...(cfg.rows[key]||{}),reviewChecklist:value};localStorage.setItem(preferenceKey,JSON.stringify(cfg))}
-  function activeRows(){return (window.state?.items||[]).filter(r=>r.active)}
+  function write(key,value){const cfg=read();cfg.rows=cfg.rows||{};cfg.rows[key]={...(cfg.rows[key]||{}),reviewChecklist:value,reviewUpdatedAt:new Date().toISOString()};localStorage.setItem(preferenceKey,JSON.stringify(cfg))}
+  function activeRows(){return state.items.filter(r=>r.active)}
   function show(){
     reviewOpen=true;button.className="primary";button.setAttribute("aria-current","page");
     root.dataset.view="Revisión";document.querySelector(".workspace").hidden=true;
