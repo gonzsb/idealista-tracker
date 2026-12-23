@@ -5,3 +5,11 @@
 .review-item select,.review-item textarea{width:100%;max-width:100%}
 .review-item textarea{resize:vertical;min-height:44px}
 @media(max-width:650px){.review-item{grid-template-columns:1fr;gap:8px}}
+
+.review-overview{margin:12px 0 20px;padding:13px 15px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.review-overview>summary{cursor:pointer;font-weight:650;color:#234747}
+.review-overview .scroll{margin-top:10px;max-height:360px;overflow:auto}
+.review-overview table{width:100%;margin:0}
+.review-overview td:first-child{min-width:190px}
+.review-overview td:last-child{white-space:nowrap}
+.review-overview button{padding:5px 9px}
