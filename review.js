@@ -38,6 +38,25 @@
     const picker=make("label","Vivienda");picker.append(select);body.append(picker);
     select.onchange=()=>{selectedKey=select.value;show()};
     const r=rows.find(x=>Tracker.key(x)===selectedKey), cfg=read(), saved=cfg.rows?.[selectedKey]?.reviewChecklist||{};
+    const overview=make("details",null,"review-overview");
+    overview.append(make("summary","Resumen de "+rows.length+" viviendas"));
+    const overviewRows=rows.map(home=>{
+      const key=Tracker.key(home),items=cfg.rows?.[key]?.reviewChecklist||{};
+      const tally={done:0,issue:0,pending:0,na:0};
+      for(const check of checks){const status=items[check.id]?.status||"pending";tally[status]=(tally[status]||0)+1}
+      return {home,key,tally};
+    }).sort((a,b)=>b.tally.issue-a.tally.issue||b.tally.pending-a.tally.pending||a.home.title.localeCompare(b.home.title,"es"));
+    const issueTotal=overviewRows.reduce((n,x)=>n+x.tally.issue,0),pendingTotal=overviewRows.reduce((n,x)=>n+x.tally.pending,0);
+    overview.append(make("p",issueTotal+" incidencias registradas · "+pendingTotal+" comprobaciones pendientes en la selección","caption"));
+    const wrap=make("div",null,"scroll"),table=make("table"),head=make("tr");
+    for(const label of ["Vivienda","Verificadas","Incidencias","Pendientes",""])head.append(make("th",label));
+    table.append(head);
+    for(const item of overviewRows){
+      const tr=make("tr");
+      tr.append(make("td",item.home.title),make("td",String(item.tally.done)),make("td",String(item.tally.issue)),make("td",String(item.tally.pending)));
+      const action=make("td"),open=make("button","Abrir","quiet");open.type="button";open.onclick=()=>{selectedKey=item.key;show()};action.append(open);tr.append(action);table.append(tr);
+    }
+    wrap.append(table);overview.append(wrap);body.append(picker,overview);
     const summary=make("section",null,"review-summary surface"), counts={done:0,issue:0,pending:0,na:0};
     for(const c of checks){const s=saved[c.id]?.status||"pending";counts[s]=(counts[s]||0)+1}
     const applicable=checks.length-counts.na, progress=applicable?Math.round(counts.done/applicable*100):0;
