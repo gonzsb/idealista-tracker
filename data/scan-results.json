@@ -1,13 +1,13 @@
 {
   "schema": "vivienda-source-scan-v2",
-  "scannedAt": "2026-12-25T13:58:53.664067+00:00",
+  "scannedAt": "2026-12-26T13:21:40.526881+00:00",
   "policy": "Discovery evidence only. Human verification required; no availability, price or stock is inferred.",
   "results": [
     {
       "sourceId": "metrovacesa",
       "name": "Metrovacesa",
       "url": "https://metrovacesa.com/promociones/madrid",
-      "checkedAt": "2026-12-25T13:58:53.664067+00:00",
+      "checkedAt": "2026-12-26T13:21:40.526881+00:00",
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
@@ -19,7 +19,7 @@
         "La mejor selección de promociones de obra nueva en Madrid están en Metrovacesa. Ubicados en las mejores zonas de la ciudad. ¡Encuentra ya tu vivienda!",
         "Metrovacesa - Promociones en Madrid"
       ],
-      "contentSha256": "ad282c3532e871fcf655b9f6ed055fad3944893274278399c450884813c6e324",
+      "contentSha256": "6b8e587ea746a855a1deff47e14f5cf911244431e1df568dc9fc7a8a4148b153",
       "candidateLinks": [
         {
           "title": "Español",
@@ -1053,7 +1053,7 @@
       "sourceId": "acciona",
       "name": "Acciona Inmobiliaria",
       "url": "https://inmobiliaria.acciona.com/promociones-viviendas/madrid/",
-      "checkedAt": "2026-12-25T13:58:53.664067+00:00",
+      "checkedAt": "2026-12-26T13:21:40.526881+00:00",
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
@@ -1065,7 +1065,7 @@
         "Promociones de obra nueva en Madrid con eficiencia energ&#xE9;tica, sello de sostenibilidad BREEAM y acabados de alta calidad. Promotora inmobiliaria en Madrid",
         "Promotora inmobiliaria Madrid. Promociones obra nueva"
       ],
-      "contentSha256": "b501ee59ca4d16ec6ae713260567572487eb959443aca1b48e3c0abc4383527b",
+      "contentSha256": "eba8d0f1541ae91dfb8d5eee054975b42bb0ed70a09b5b2b4b3b9fc4ed4ee6ac",
       "candidateLinks": [
         {
           "title": "Promociones viviendas",
@@ -1315,7 +1315,7 @@
       "sourceId": "impar",
       "name": "Impar Capital · Proyectos",
       "url": "https://www.imparcapital.com/proyectos",
-      "checkedAt": "2026-12-25T13:58:53.664067+00:00",
+      "checkedAt": "2026-12-26T13:21:40.526881+00:00",
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
@@ -1389,7 +1389,7 @@
       "sourceId": "aedas",
       "name": "AEDAS Homes",
       "url": "https://www.aedashomes.com/viviendas-obra-nueva/madrid",
-      "checkedAt": "2026-12-25T13:58:53.664067+00:00",
+      "checkedAt": "2026-12-26T13:21:40.526881+00:00",
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html;charset=UTF-8",
@@ -2642,7 +2642,7 @@
       "sourceId": "pryconsa",
       "name": "Pryconsa",
       "url": "https://www.pryconsa.es/",
-      "checkedAt": "2026-12-25T13:58:53.664067+00:00",
+      "checkedAt": "2026-12-26T13:21:40.526881+00:00",
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=UTF-8",
@@ -2653,7 +2653,7 @@
         "Pryconsa: Constructora y promotora de obra nueva",
         "¿Buscas vivienda? Pryconsa, grupo inmobiliario nº 1 en venta y alquiler de viviendas en España, te ofrece pisos, casas y locales para comprar o alquilar ¡Infórmate!"
       ],
-      "contentSha256": "782d41ff309b798653a2c57fd593917eac9403f5153b37ad12dba60307742165",
+      "contentSha256": "d7abea58bbe0955aa0bee2916bde18ea0f579850f2f394a34a223f3288ce48f4",
       "candidateLinks": [
         {
           "title": "Venta de viviendas",
@@ -3449,23 +3449,43 @@
       "sourceId": "darya",
       "name": "Darya Homes",
       "url": "https://www.daryahomes.com/",
-      "checkedAt": "2026-12-25T13:58:53.664067+00:00",
+      "checkedAt": "2026-12-26T13:21:40.526881+00:00",
       "status": "ok",
       "httpStatus": 200,
-      "contentType": "text/html; charset=utf-8",
+      "contentType": "text/html; charset=UTF-8",
       "finalUrl": "https://www.daryahomes.com/",
-      "pageTitle": "One moment, please...",
-      "metaEvidence": [],
-      "contentSha256": "0d9507ec73105a08f015fd7f9fae0d881145a0b989ed53bce9977d5974eea1d3",
+      "pageTitle": "Promotora Inmobiliaria de obra nueva | Darya Homes",
+      "metaEvidence": [
+        "Exclusivas viviendas de obra nueva en las mejores ubicaciones de Madrid y Costa del Sol. ¡Contáctanos para encontrar tu hogar!",
+        "Promotora Inmobiliaria de obra nueva | Darya Homes",
+        "Exclusivas viviendas de obra nueva en las mejores ubicaciones de Madrid y Costa del Sol. ¡Contáctanos para encontrar tu hogar!"
+      ],
+      "contentSha256": "e0036a20238f8c3628f215f76edc88d5e9c2fabde95577851c15527eedc14570",
       "candidateLinks": [],
       "jsonLdEvidence": [],
-      "keywordEvidence": []
+      "keywordEvidence": [
+        "Promotora Inmobiliaria de obra nueva | Darya Homes var sitio=\"\"; var sitio=\"\"; $(function(){ $(\"h1\").each(function(){ $(this).append(\"<div></div>\"); }); $(\"h2\").each(function(){ $(this).",
+        ":\\\\\\u0022\\\\\\u0022,\\\\\\u0022seodescription\\\\\\u0022:\\\\\\u0022Darya Homes | Perchel Exclusivas viviendas de obra nueva en Perchel Málaga\\\\\\u0022,\\\\\\u0022seoh1\\\\\\u0022:\\\\\\u0022Darya Homes | Promotora inmobiliaria de obra nueva\\\\\\u0022,\\\\\\u0022seoname\\\\\\u0",
+        "0022,\\\\\\u0022seodescription\\\\\\u0022:\\\\\\u0022Darya Homes | Perchel Exclusivas viviendas de obra nueva en Perchel Málaga\\\\\\u0022,\\\\\\u0022seoh1\\\\\\u0022:\\\\\\u0022Darya Homes | Promotora inmobiliaria de obra nueva\\\\\\u0022,\\\\\\u0022seoname\\\\\\u0022:\\\\\\u0022Da",
+        "chel Málaga\\\\\\u0022,\\\\\\u0022seoh1\\\\\\u0022:\\\\\\u0022Darya Homes | Promotora inmobiliaria de obra nueva\\\\\\u0022,\\\\\\u0022seoname\\\\\\u0022:\\\\\\u0022Darya Homes | Promotora inmobiliaria de obra nueva\\\\\\u0022},{\\\\\\u0022visible\\\\\\u0022:0,\\\\\\u0022language\\\\\\u00",
+        "bra nueva\\\\\\u0022,\\\\\\u0022seoname\\\\\\u0022:\\\\\\u0022Darya Homes | Promotora inmobiliaria de obra nueva\\\\\\u0022},{\\\\\\u0022visible\\\\\\u0022:0,\\\\\\u0022language\\\\\\u0022:\\\\\\u0022EN\\\\\\u0022,\\\\\\u0022name\\\\\\u0022:\\\\\\u0022\\\\\\u0022,\\\\\\u0022description\\\\\\u0022:\\\\\\",
+        "el nuevo pulso de M%26aacute%3Blaga.%3C%2Fp%3E%0A%0A%3Cp%3ECinco plantas que albergan 138 viviendas de diferentes tipolog%26iacute%3Bas%2C desde estudios hasta d%26uacute%3Bplex de 4 dormitorios%2C todas con terraza y pensadas para adaptarse a cada ",
+        "null,\\u0022pos\\u0022:null,\\u0022seoh1\\u0022:\\u0022Darya Homes | Promotora inmobiliaria de obra nueva\\u0022,\\u0022user\\u0022:\\u0022inesturegano\\u0022,\\u0022user_create\\u0022:null,\\u0022seoname\\u0022:\\u0022Darya Homes | Promotora inmobiliaria de obra n",
+        "2user_create\\u0022:null,\\u0022seoname\\u0022:\\u0022Darya Homes | Promotora inmobiliaria de obra nueva\\u0022,\\u0022seodescription\\u0022:\\u0022Darya Homes | Perchel Exclusivas viviendas de obra nueva en Perchel Málaga\\u0022,\\u0022isurl\\u0022:1,\\u0022url",
+        "ria de obra nueva\\u0022,\\u0022seodescription\\u0022:\\u0022Darya Homes | Perchel Exclusivas viviendas de obra nueva en Perchel Málaga\\u0022,\\u0022isurl\\u0022:1,\\u0022url_cont\\u0022:\\u0022proyectos\\u0022,\\u0022url_lang\\u0022:\\u0022[\\\\n {\\\\n \\\\\\u0022lan",
+        "ueva\\u0022,\\u0022seodescription\\u0022:\\u0022Darya Homes | Perchel Exclusivas viviendas de obra nueva en Perchel Málaga\\u0022,\\u0022isurl\\u0022:1,\\u0022url_cont\\u0022:\\u0022proyectos\\u0022,\\u0022url_lang\\u0022:\\u0022[\\\\n {\\\\n \\\\\\u0022language\\\\\\u0022:",
+        "\\\\\\u0022:\\\\\\u0022\\\\\\u0022,\\\\\\u0022seodescription\\\\\\u0022:\\\\\\u0022Darya Homes | Exclusivas viviendas de obra nueva en Madrid \\\\\\u0022,\\\\\\u0022date_publish\\\\\\u0022:\\\\\\u00222024-12-22\\\\\\u0022,\\\\\\u0022seoname\\\\\\u0022:\\\\\\u0022San Enrique - Darya Homes\\\\\\",
+        "0022\\\\\\u0022,\\\\\\u0022seodescription\\\\\\u0022:\\\\\\u0022Darya Homes | Exclusivas viviendas de obra nueva en Madrid \\\\\\u0022,\\\\\\u0022date_publish\\\\\\u0022:\\\\\\u00222024-12-22\\\\\\u0022,\\\\\\u0022seoname\\\\\\u0022:\\\\\\u0022San Enrique - Darya Homes\\\\\\u0022},{\\\\\\u00",
+        "San Enrique - Darya Homes\\u0022,\\u0022seodescription\\u0022:\\u0022Darya Homes | Exclusivas viviendas de obra nueva en Madrid \\u0022,\\u0022isurl\\u0022:1,\\u0022url_cont\\u0022:\\u0022proyectos\\u0022,\\u0022url_lang\\u0022:\\u0022[\\\\n {\\\\n \\\\\\u0022language\\\\",
+        " Darya Homes\\u0022,\\u0022seodescription\\u0022:\\u0022Darya Homes | Exclusivas viviendas de obra nueva en Madrid \\u0022,\\u0022isurl\\u0022:1,\\u0022url_cont\\u0022:\\u0022proyectos\\u0022,\\u0022url_lang\\u0022:\\u0022[\\\\n {\\\\n \\\\\\u0022language\\\\\\u0022: \\\\\\u00",
+        "0022,\\\\\\u0022hiddenh1\\\\\\u0022:\\\\\\u0022\\\\\\u0022,\\\\\\u0022seodescription\\\\\\u0022:\\\\\\u0022165 viviendas de obra nueva de 1 a 3 dormitorios con garaje y trastero en Los Berrocales, Madrid. Piscinas, gimnasio, sauna, cine y terraza en azotea con vistas al"
+      ]
     },
     {
       "sourceId": "habitat",
       "name": "Habitat Inmobiliaria",
       "url": "https://www.habitatinmobiliaria.com/promociones/",
-      "checkedAt": "2026-12-25T13:58:53.664067+00:00",
+      "checkedAt": "2026-12-26T13:21:40.526881+00:00",
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
@@ -3476,7 +3496,7 @@
         "▷Casas en venta | Promociones de Obra Nueva",
         "En Habitat contamos con las mejores promociones de Obra Nueva. ¡Encuentra tu vivienda de nueva construcción en las mejores zonas! 🏠"
       ],
-      "contentSha256": "8ebd9c0323c93588c813f55e306b26b1593893e01015c40c443e59fb3101f000",
+      "contentSha256": "d0de1a663e66bf1ac9bb45b1fe0fa7b612bd8b26c34ec22463d065e0a11df198",
       "candidateLinks": [
         {
           "title": "Ver todas",
@@ -4030,7 +4050,7 @@
       "sourceId": "lucasfox-newbuild",
       "name": "Lucas Fox · Obra nueva Madrid",
       "url": "https://www.lucasfox.es/obra-nueva-en-madrid.html",
-      "checkedAt": "2026-12-25T13:58:53.664067+00:00",
+      "checkedAt": "2026-12-26T13:21:40.526881+00:00",
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html;charset=utf-8",
@@ -4039,7 +4059,7 @@
       "metaEvidence": [
         "Descubre promociones de obra nueva en Madrid con Dils Lucas Fox. Pisos y casas de lujo en zonas destacadas y asesoramiento durante todo el proceso."
       ],
-      "contentSha256": "e1568abdd1def8165fc6b7b68e680b83a822a7d5afff7f262bec7ec2c1f46e06",
+      "contentSha256": "d94af6e6cd5c88f58be7a57ab79874a5272a3ddcec4e990b4a901b4cd525c675",
       "candidateLinks": [
         {
           "title": "Obra Nueva",
@@ -4350,7 +4370,7 @@
       "sourceId": "habitaclia-newbuild",
       "name": "Habitaclia · Obra nueva Ciudad Lineal",
       "url": "https://www.habitaclia.com/promociones-obra-nueva/comprar/pisos/madrid-provincia/madrid-capital/ciudad-lineal/s",
-      "checkedAt": "2026-12-25T13:58:53.664067+00:00",
+      "checkedAt": "2026-12-26T13:21:40.526881+00:00",
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
@@ -4361,7 +4381,7 @@
         "Descubre las 6 promociones de obra nueva en Ciudad Lineal. Pisos, chalets y más de promotoras.",
         "Descubre las 6 promociones de obra nueva en Ciudad Lineal. Pisos, chalets y más de promotoras."
       ],
-      "contentSha256": "8ce3936328b16a0d13f7508b2157b79562f657cfd93bed7e095b33c1a91b7c94",
+      "contentSha256": "d0bccc9fddebf7cebb69c19c27b7337559ca5ed50cedd114f3225279e5b4ff03",
       "candidateLinks": [
         {
           "title": "Mapa",
@@ -4822,12 +4842,12 @@
       "keywordEvidence": [
         "6 promociones de obra nueva en Ciudad Lineal - habitaclia @font-face{font-family:Ubuntu;font-style:normal;src:url('https://frtassets.fotocasa.es/statics/font/ubu",
         "6 promociones de obra nueva en Ciudad Lineal - habitaclia @font-face{font-family:Ubuntu;font-style:normal;src:url('https://frtassets.fotocasa.es/statics/font/ubuntu-latin-400.wo",
-        "void 0}(); Buscar una ubicación 9 Filtros (9) Precio Superficie Habitaciones Baños Mapa 6 promociones de obra nueva en Ciudad Lineal Comprar (660) Alquilar (254) Obra nueva (6) Relevancia Relevancia Promoción obra nueva 7 viviendas disponibles Desde",
-        "ar una ubicación 9 Filtros (9) Precio Superficie Habitaciones Baños Mapa 6 promociones de obra nueva en Ciudad Lineal Comprar (660) Alquilar (254) Obra nueva (6) Relevancia Relevancia Promoción obra nueva 7 viviendas disponibles Desde 425.000 € hasta",
-        "ones Baños Mapa 6 promociones de obra nueva en Ciudad Lineal Comprar (660) Alquilar (254) Obra nueva (6) Relevancia Relevancia Promoción obra nueva 7 viviendas disponibles Desde 425.000 € hasta 680.000 € RESIDENCIAL LAGO CONSTANZA: 10 viviendas. Una ",
-        " nueva en Ciudad Lineal Comprar (660) Alquilar (254) Obra nueva (6) Relevancia Relevancia Promoción obra nueva 7 viviendas disponibles Desde 425.000 € hasta 680.000 € RESIDENCIAL LAGO CONSTANZA: 10 viviendas. Una manera más exclusiva de vivir. Ciuda",
-        "Ciudad Lineal Comprar (660) Alquilar (254) Obra nueva (6) Relevancia Relevancia Promoción obra nueva 7 viviendas disponibles Desde 425.000 € hasta 680.000 € RESIDENCIAL LAGO CONSTANZA: 10 viviendas. Una manera más exclusiva de vivir. Ciudad Lineal, M",
-        " Comprar (660) Alquilar (254) Obra nueva (6) Relevancia Relevancia Promoción obra nueva 7 viviendas disponibles Desde 425.000 € hasta 680.000 € RESIDENCIAL LAGO CONSTANZA: 10 viviendas. Una manera más exclusiva de vivir. Ciudad Lineal, Madrid Capita",
+        "void 0}(); Buscar una ubicación 9 Filtros (9) Precio Superficie Habitaciones Baños Mapa 6 promociones de obra nueva en Ciudad Lineal Comprar (656) Alquilar (254) Obra nueva (6) Relevancia Relevancia Promoción obra nueva 7 viviendas disponibles Desde",
+        "ar una ubicación 9 Filtros (9) Precio Superficie Habitaciones Baños Mapa 6 promociones de obra nueva en Ciudad Lineal Comprar (656) Alquilar (254) Obra nueva (6) Relevancia Relevancia Promoción obra nueva 7 viviendas disponibles Desde 425.000 € hasta",
+        "ones Baños Mapa 6 promociones de obra nueva en Ciudad Lineal Comprar (656) Alquilar (254) Obra nueva (6) Relevancia Relevancia Promoción obra nueva 7 viviendas disponibles Desde 425.000 € hasta 680.000 € RESIDENCIAL LAGO CONSTANZA: 10 viviendas. Una ",
+        " nueva en Ciudad Lineal Comprar (656) Alquilar (254) Obra nueva (6) Relevancia Relevancia Promoción obra nueva 7 viviendas disponibles Desde 425.000 € hasta 680.000 € RESIDENCIAL LAGO CONSTANZA: 10 viviendas. Una manera más exclusiva de vivir. Ciuda",
+        "Ciudad Lineal Comprar (656) Alquilar (254) Obra nueva (6) Relevancia Relevancia Promoción obra nueva 7 viviendas disponibles Desde 425.000 € hasta 680.000 € RESIDENCIAL LAGO CONSTANZA: 10 viviendas. Una manera más exclusiva de vivir. Ciudad Lineal, M",
+        " Comprar (656) Alquilar (254) Obra nueva (6) Relevancia Relevancia Promoción obra nueva 7 viviendas disponibles Desde 425.000 € hasta 680.000 € RESIDENCIAL LAGO CONSTANZA: 10 viviendas. Una manera más exclusiva de vivir. Ciudad Lineal, Madrid Capita",
         "a Relevancia Promoción obra nueva 7 viviendas disponibles Desde 425.000 € hasta 680.000 € RESIDENCIAL LAGO CONSTANZA: 10 viviendas. Una manera más exclusiva de vivir. Ciudad Lineal, Madrid Capital 64 – 89 m² 1 – 2 hab. Promoción obra nueva 2 viviendas",
         "va 7 viviendas disponibles Desde 425.000 € hasta 680.000 € RESIDENCIAL LAGO CONSTANZA: 10 viviendas. Una manera más exclusiva de vivir. Ciudad Lineal, Madrid Capital 64 – 89 m² 1 – 2 hab. Promoción obra nueva 2 viviendas disponibles Desde 499.000 € ",
         "s. Una manera más exclusiva de vivir. Ciudad Lineal, Madrid Capital 64 – 89 m² 1 – 2 hab. Promoción obra nueva 2 viviendas disponibles Desde 499.000 € hasta 559.000 € ALMA GPC40 Ciudad Lineal, Madrid Capital 72 – 92 m² 2 hab. Promoción obra nueva 5 ",
@@ -4841,7 +4861,7 @@
       "sourceId": "fotocasa-ciudad-lineal",
       "name": "Fotocasa · Obra nueva Ciudad Lineal",
       "url": "https://www.fotocasa.es/es/promociones-obra-nueva/comprar/viviendas/madrid-capital/ciudad-lineal/l",
-      "checkedAt": "2026-12-25T13:58:53.664067+00:00",
+      "checkedAt": "2026-12-26T13:21:40.526881+00:00",
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
@@ -4850,7 +4870,7 @@
       "metaEvidence": [
         "6 anuncios de Promociones de obra nueva en Venta en Ciudad Lineal, Madrid con fotos. Compara GRATIS los precios de particulares y agencias. ¡Encuentra tu casa ideal!"
       ],
-      "contentSha256": "f65ec8760c4504ff47a55ba3de8e41f8ceb2efee636bda5eb2bacc3057041fe0",
+      "contentSha256": "3197970bfc070c3d1596509ae7aee2fa4c4697a1e073d0e78df8bde10f141755",
       "candidateLinks": [
         {
           "title": "Gilmar Obra Nueva",
@@ -5051,7 +5071,7 @@
           "reviewRequired": true
         },
         {
-          "title": "Casas y pisos en venta en Ciudad Lineal",
+          "title": "Casas y pisos de compra en Ciudad Lineal",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/ciudad-lineal/l",
           "evidenceType": "link",
           "relevanceScore": 47,
@@ -5065,7 +5085,7 @@
           "reviewRequired": true
         },
         {
-          "title": "Terrenos residenciales en venta en Ciudad Lineal",
+          "title": "Terrenos residenciales de compra en Ciudad Lineal",
           "url": "https://www.fotocasa.es/es/comprar/terrenos-residenciales/madrid-capital/ciudad-lineal/l",
           "evidenceType": "link",
           "relevanceScore": 47,
@@ -5079,7 +5099,7 @@
           "reviewRequired": true
         },
         {
-          "title": "Casas y pisos de compra en Pueblo Nuevo",
+          "title": "Casas y pisos en venta en Pueblo Nuevo",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/pueblo-nuevo/l",
           "evidenceType": "link",
           "relevanceScore": 47,
@@ -5093,7 +5113,7 @@
           "reviewRequired": true
         },
         {
-          "title": "Casas y pisos para comprar en Ventas",
+          "title": "Casas y pisos de compra en Ventas",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/ventas/l",
           "evidenceType": "link",
           "relevanceScore": 47,
@@ -5107,7 +5127,7 @@
           "reviewRequired": true
         },
         {
-          "title": "Casas y pisos de compra en Quintana",
+          "title": "Casas y pisos en venta en Quintana",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/quintana/l",
           "evidenceType": "link",
           "relevanceScore": 67,
@@ -5122,7 +5142,7 @@
           "reviewRequired": true
         },
         {
-          "title": "Casas y pisos de compra en San Pascual",
+          "title": "Casas y pisos en venta en San Pascual",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/san-pascual/l",
           "evidenceType": "link",
           "relevanceScore": 67,
@@ -5137,7 +5157,7 @@
           "reviewRequired": true
         },
         {
-          "title": "Casas y pisos para comprar en Concepción",
+          "title": "Venta de casas y pisos en Concepción",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/concepcion/l",
           "evidenceType": "link",
           "relevanceScore": 67,
@@ -5152,7 +5172,7 @@
           "reviewRequired": true
         },
         {
-          "title": "Casas y pisos de compra en San Juan Bautista",
+          "title": "Comprar casas y pisos en San Juan Bautista",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/san-juan-bautista/l",
           "evidenceType": "link",
           "relevanceScore": 67,
@@ -5167,7 +5187,7 @@
           "reviewRequired": true
         },
         {
-          "title": "Venta de casas y pisos en Colina",
+          "title": "Casas y pisos para comprar en Colina",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/colina/l",
           "evidenceType": "link",
           "relevanceScore": 67,
@@ -5182,7 +5202,7 @@
           "reviewRequired": true
         },
         {
-          "title": "Comprar casas y pisos en Costillares",
+          "title": "Casas y pisos para comprar en Costillares",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/costillares/l",
           "evidenceType": "link",
           "relevanceScore": 47,
@@ -5196,7 +5216,7 @@
           "reviewRequired": true
         },
         {
-          "title": "Casas y pisos para comprar en Atalaya",
+          "title": "Comprar casas y pisos en Atalaya",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/atalaya/l",
           "evidenceType": "link",
           "relevanceScore": 47,
@@ -5210,7 +5230,7 @@
           "reviewRequired": true
         },
         {
-          "title": "Casas y pisos en venta en Alcalá de Henares",
+          "title": "Venta de casas y pisos en Alcalá de Henares",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/alcala-de-henares/todas-las-zonas/l",
           "evidenceType": "link",
           "relevanceScore": 47,
@@ -5224,7 +5244,7 @@
           "reviewRequired": true
         },
         {
-          "title": "Comprar casas y pisos en Fuenlabrada",
+          "title": "Casas y pisos en venta en Fuenlabrada",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/fuenlabrada/todas-las-zonas/l",
           "evidenceType": "link",
           "relevanceScore": 47,
@@ -5238,7 +5258,7 @@
           "reviewRequired": true
         },
         {
-          "title": "Venta de casas y pisos en Móstoles",
+          "title": "Comprar casas y pisos en Móstoles",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/mostoles/todas-las-zonas/l",
           "evidenceType": "link",
           "relevanceScore": 47,
@@ -5266,7 +5286,7 @@
           "reviewRequired": true
         },
         {
-          "title": "Comprar casas y pisos en Getafe",
+          "title": "Casas y pisos de compra en Getafe",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/getafe/todas-las-zonas/l",
           "evidenceType": "link",
           "relevanceScore": 47,
@@ -5280,7 +5300,7 @@
           "reviewRequired": true
         },
         {
-          "title": "Comprar casas y pisos en Torrejón de Ardoz",
+          "title": "Casas y pisos en venta en Torrejón de Ardoz",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/torrejon-de-ardoz/todas-las-zonas/l",
           "evidenceType": "link",
           "relevanceScore": 47,
@@ -5294,7 +5314,7 @@
           "reviewRequired": true
         },
         {
-          "title": "Comprar casas y pisos en Las Rozas de Madrid",
+          "title": "Venta de casas y pisos en Las Rozas de Madrid",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/las-rozas-de-madrid/todas-las-zonas/l",
           "evidenceType": "link",
           "relevanceScore": 47,
@@ -5322,7 +5342,7 @@
           "reviewRequired": true
         },
         {
-          "title": "Casas y pisos para comprar en Alcorcón",
+          "title": "Casas y pisos en venta en Alcorcón",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/alcorcon/todas-las-zonas/l",
           "evidenceType": "link",
           "relevanceScore": 47,
@@ -5336,7 +5356,7 @@
           "reviewRequired": true
         },
         {
-          "title": "Casas y pisos de compra en Pozuelo de Alarcón",
+          "title": "Casas y pisos para comprar en Pozuelo de Alarcón",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/pozuelo-de-alarcon/todas-las-zonas/l",
           "evidenceType": "link",
           "relevanceScore": 47,
@@ -5350,7 +5370,7 @@
           "reviewRequired": true
         },
         {
-          "title": "Casas y pisos para comprar en Aranjuez",
+          "title": "Venta de casas y pisos en Aranjuez",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/aranjuez/todas-las-zonas/l",
           "evidenceType": "link",
           "relevanceScore": 47,
@@ -5364,7 +5384,7 @@
           "reviewRequired": true
         },
         {
-          "title": "Comprar casas y pisos en Boadilla del Monte",
+          "title": "Venta de casas y pisos en Boadilla del Monte",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/boadilla-del-monte/todas-las-zonas/l",
           "evidenceType": "link",
           "relevanceScore": 47,
@@ -5378,7 +5398,7 @@
           "reviewRequired": true
         },
         {
-          "title": "Comprar casas y pisos en Valdemoro",
+          "title": "Casas y pisos en venta en Valdemoro",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/valdemoro/todas-las-zonas/l",
           "evidenceType": "link",
           "relevanceScore": 47,
@@ -5406,7 +5426,7 @@
           "reviewRequired": true
         },
         {
-          "title": "Casas y pisos de compra en San Sebastián de los Reyes",
+          "title": "Venta de casas y pisos en San Sebastián de los Reyes",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/san-sebastian-de-los-reyes/todas-las-zonas/l",
           "evidenceType": "link",
           "relevanceScore": 47,
@@ -5462,7 +5482,7 @@
           "reviewRequired": true
         },
         {
-          "title": "Casas y pisos para comprar en Pinto",
+          "title": "Casas y pisos de compra en Pinto",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/pinto/todas-las-zonas/l",
           "evidenceType": "link",
           "relevanceScore": 47,
@@ -5476,7 +5496,7 @@
           "reviewRequired": true
         },
         {
-          "title": "Casas y pisos para alquilar en Ciudad Lineal",
+          "title": "Alquilar casas y pisos en Ciudad Lineal",
           "url": "https://www.fotocasa.es/es/alquiler/viviendas/madrid-capital/ciudad-lineal/l",
           "evidenceType": "link",
           "relevanceScore": 47,
@@ -5770,36 +5790,37 @@
           "reviewRequired": true
         },
         {
+          "title": "Casas y pisos cerca de Metro La Almudena, Madrid",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/poi/metro-la-almudena-madrid/l",
+          "evidenceType": "link",
+          "relevanceScore": 47,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [
+            "Ciudad Lineal"
+          ],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Casas y pisos cerca de Metro Quintana, Madrid",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/poi/metro-quintana-madrid/l",
+          "evidenceType": "link",
+          "relevanceScore": 67,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [
+            "Ciudad Lineal",
+            "Quintana"
+          ],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
           "title": "Casas y pisos cerca de Metro El Carmen, Madrid",
           "url": "https://www.fotocasa.es/es/comprar/viviendas/poi/metro-el-carmen-madrid/l",
-          "evidenceType": "link",
-          "relevanceScore": 47,
-          "signals": [
-            "new_build"
-          ],
-          "matchedAreas": [
-            "Ciudad Lineal"
-          ],
-          "confidence": "lead",
-          "reviewRequired": true
-        },
-        {
-          "title": "Casas y pisos cerca de Metro Ascao, Madrid",
-          "url": "https://www.fotocasa.es/es/comprar/viviendas/poi/metro-ascao-madrid/l",
-          "evidenceType": "link",
-          "relevanceScore": 47,
-          "signals": [
-            "new_build"
-          ],
-          "matchedAreas": [
-            "Ciudad Lineal"
-          ],
-          "confidence": "lead",
-          "reviewRequired": true
-        },
-        {
-          "title": "Casas y pisos cerca de Metro Avenida de la Paz, Madrid",
-          "url": "https://www.fotocasa.es/es/comprar/viviendas/poi/metro-avenida-de-la-paz-madrid/l",
           "evidenceType": "link",
           "relevanceScore": 47,
           "signals": [
@@ -5840,8 +5861,8 @@
           "reviewRequired": true
         },
         {
-          "title": "Casas y pisos cerca de Metro Arturo Soria, Madrid",
-          "url": "https://www.fotocasa.es/es/comprar/viviendas/poi/metro-arturo-soria-madrid/l",
+          "title": "Casas y pisos cerca de Metro Barrio de la Concepción, Madrid",
+          "url": "https://www.fotocasa.es/es/comprar/viviendas/poi/metro-barrio-de-la-concepcion-madrid/l",
           "evidenceType": "link",
           "relevanceScore": 67,
           "signals": [
@@ -5849,7 +5870,7 @@
           ],
           "matchedAreas": [
             "Ciudad Lineal",
-            "Arturo Soria"
+            "Concepción"
           ],
           "confidence": "lead",
           "reviewRequired": true
@@ -6181,10 +6202,10 @@
         "', experimentalPageDataMiddleware: true } } var SCM = { globalVars: {} } 6 Promociones de obra nueva en Ciudad Lineal, Madrid Buscar Publica Mis búsquedas Publicar anuncio gratis Acceder Búsqueda IA Filtros (0) Ciudad Lineal Tipo de vivienda Precio H",
         "ad Lineal Tipo de vivienda Precio Habitaciones Baños Extras Superficie Guardar búsqueda 6 Promociones de obra nueva en Ciudad Lineal, Madrid Consulta precios y datos de mercado de la zona en Fotocasa Maps Ordenar: Relevancia Relevancia Más recientes",
         "de vivienda Precio Habitaciones Baños Extras Superficie Guardar búsqueda 6 Promociones de obra nueva en Ciudad Lineal, Madrid Consulta precios y datos de mercado de la zona en Fotocasa Maps Ordenar: Relevancia Relevancia Más recientes Más baratos Más",
-        " Relevancia Más recientes Más baratos Más caros Más grandes Más pequeños Más baratos €/m² Obra Nueva 1 / 5 PRYGESA · Tu partner inmobiliario Promoción LAS ROSAS PLAZA Hace 28 días Desde 382.500 € Obra Nueva · en Calle de Villaescusa, 62, Pueblo Nuevo",
-        " grandes Más pequeños Más baratos €/m² Obra Nueva 1 / 5 PRYGESA · Tu partner inmobiliario Promoción LAS ROSAS PLAZA Hace 28 días Desde 382.500 € Obra Nueva · en Calle de Villaescusa, 62, Pueblo Nuevo Pueblo Nuevo, Madrid Capital 1 - 3 habs · 1 - 2 b",
-        " PRYGESA · Tu partner inmobiliario Promoción LAS ROSAS PLAZA Hace 28 días Desde 382.500 € Obra Nueva · en Calle de Villaescusa, 62, Pueblo Nuevo Pueblo Nuevo, Madrid Capital 1 - 3 habs · 1 - 2 baños · 72 - 176 m² Hace 28 días Más detalles PRYGESA Gru",
-        "e 28 días Más detalles PRYGESA Grupo Pryconsa comercializa LAS ROSAS PLAZA, una exclusiva promoción de 24 viviendas de obra nueva en Calle Villaescusa, situada en una de las zonas más consolidadas y demandadas de Madrid. La promoción ofrece vivienda",
+        " Relevancia Más recientes Más baratos Más caros Más grandes Más pequeños Más baratos €/m² Obra Nueva 1 / 5 PRYGESA · Tu partner inmobiliario Promoción LAS ROSAS PLAZA Hace 29 días Desde 382.500 € Obra Nueva · en Calle de Villaescusa, 62, Pueblo Nuevo",
+        " grandes Más pequeños Más baratos €/m² Obra Nueva 1 / 5 PRYGESA · Tu partner inmobiliario Promoción LAS ROSAS PLAZA Hace 29 días Desde 382.500 € Obra Nueva · en Calle de Villaescusa, 62, Pueblo Nuevo Pueblo Nuevo, Madrid Capital 1 - 3 habs · 1 - 2 b",
+        " PRYGESA · Tu partner inmobiliario Promoción LAS ROSAS PLAZA Hace 29 días Desde 382.500 € Obra Nueva · en Calle de Villaescusa, 62, Pueblo Nuevo Pueblo Nuevo, Madrid Capital 1 - 3 habs · 1 - 2 baños · 72 - 176 m² Hace 29 días Más detalles PRYGESA Gru",
+        "e 29 días Más detalles PRYGESA Grupo Pryconsa comercializa LAS ROSAS PLAZA, una exclusiva promoción de 24 viviendas de obra nueva en Calle Villaescusa, situada en una de las zonas más consolidadas y demandadas de Madrid. La promoción ofrece vivienda",
         "talles PRYGESA Grupo Pryconsa comercializa LAS ROSAS PLAZA, una exclusiva promoción de 24 viviendas de obra nueva en Calle Villaescusa, situada en una de las zonas más consolidadas y demandadas de Madrid. La promoción ofrece viviendas de 1, 2 y 3 do",
         "A Grupo Pryconsa comercializa LAS ROSAS PLAZA, una exclusiva promoción de 24 viviendas de obra nueva en Calle Villaescusa, situada en una de las zonas más consolidadas y demandadas de Madrid. La promoción ofrece viviendas de 1, 2 y 3 dormitorios, dis",
         "alle Villaescusa, situada en una de las zonas más consolidadas y demandadas de Madrid. La promoción ofrece viviendas de 1, 2 y 3 dormitorios, diseñadas para proporcionar el máximo confort, funcionalidad y eficiencia, adaptándose a las necesidades de",
@@ -6198,7 +6219,7 @@
       "sourceId": "estate-near-me",
       "name": "EstateNearMe · Ciudad Lineal",
       "url": "https://spain.estatenearme.com/madrid/madrid/dis-ciudad-lineal/obra-nueva",
-      "checkedAt": "2026-12-25T13:58:53.664067+00:00",
+      "checkedAt": "2026-12-26T13:21:40.526881+00:00",
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
@@ -7563,9 +7584,1274 @@
       "sourceId": "brainsre-newbuild",
       "name": "Brains RE · Obra nueva",
       "url": "https://brainsre.news/category/obra-nueva/",
-      "checkedAt": "2026-12-25T13:58:53.664067+00:00",
-      "status": "error",
-      "error": "<urlopen error timed out>"
+      "checkedAt": "2026-12-26T13:21:40.526881+00:00",
+      "status": "ok",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "finalUrl": "https://brainsre.news/category/obra-nueva/",
+      "pageTitle": "Obra nueva en España 2026: tracker de promociones | Brains RE",
+      "metaEvidence": [
+        "Todas las promociones de obra nueva en España en 2026: promotora, ubicación, viviendas, tipología y estado, con su evolución mes a mes y rankings. Actualizado cada semana.",
+        "Obra nueva en España 2026: tracker de promociones | Brains RE",
+        "Todas las promociones de obra nueva en España en 2026: promotora, ubicación, viviendas, tipología y estado, con su evolución mes a mes y rankings. Actualizado cada semana.",
+        "Obra nueva en España 2026: tracker de promociones | Brains RE"
+      ],
+      "contentSha256": "23cee901444db492a950a1ba40b8d6497029776b97914ce7289be50ff1975b6e",
+      "candidateLinks": [
+        {
+          "title": "Residencial",
+          "url": "https://brainsre.news/category/mercado-residencial/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Obra nueva",
+          "url": "https://brainsre.news/category/obra-nueva/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Alquiler",
+          "url": "https://brainsre.news/category/alquiler-de-viviendas/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Mayores promociones",
+          "url": "https://brainsre.news/category/obra-nueva/#mayores",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Ranking anual Ranking de promotoras 2026: quién inicia más viviendas en España El ranking basado en licencias y visados de obra, complementario a este tracker de anuncios. Ver el r",
+          "url": "https://brainsre.news/ranking-promotoras-residenciales-espana-2026/",
+          "evidenceType": "link",
+          "relevanceScore": 39,
+          "signals": [
+            "planning_or_permit",
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Así es Ermita del Santo, el proyecto urbanístico en Latina (Madrid) con 530 viviendas 28 may 2026",
+          "url": "https://brainsre.news/ermita-del-santo-proyecto-urbanistico-latina-madrid/",
+          "evidenceType": "link",
+          "relevanceScore": 39,
+          "signals": [
+            "planning_or_permit",
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "ARPO (Pozuelo de Alarcón): viviendas, fases y plazos (2026) 22 nov 2026",
+          "url": "https://brainsre.news/arpo-pozuelo/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Nuevo Barrio Campamento: viviendas, fases, precios y plazos (2026) 16 nov 2026",
+          "url": "https://brainsre.news/campamento-madrid/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Valene",
+          "url": "https://brainsre.news/pryconsa-dos-nuevas-promociones-residenciales-madrid/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "316 VPO alquiler asequible",
+          "url": "https://brainsre.news/ico-financia-316-viviendas-alquiler-asequible-toledo/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "85 VPO Barriada de Andalucía",
+          "url": "https://brainsre.news/osuna-construira-85-viviendas-protegidas/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Viviendas bonificadas Tudela de Duero",
+          "url": "https://www.europapress.es/castilla-y-leon/noticia-junta-entrega-17-viviendas-bonificadas-tudela-duero-valladolid-inversion-28-millones-20260904135714.html",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Viviendas de promoción pública en Lugo",
+          "url": "https://gcdiario.com/economia/601912-consello-la-xunta-licita-la-obra-de-construccion-de-24-nuevas-viviendas-de-promocion-publica-en-lugo/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Viviendas públicas de alquiler en Marratxí",
+          "url": "https://www.europapress.es/illes-balears/noticia-ibavi-proyecta-promocion-60-viviendas-publicas-marratxi-comenzaran-construirse-principios-2027-20260908110617.html",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "The Arch (antigua fábrica Cacaolat)",
+          "url": "https://brainsre.news/ibosa-fabrica-cacaolat-barcelona-residencial/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Propea La Sella",
+          "url": "https://brainsre.news/maslow-capital-financia-131-viviendas-denia/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Arroyo de la Vega / Espino del Cuquillo",
+          "url": "https://brainsre.news/avintia-859-viviendas-asequibles-alquiler-madrid/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Miravern",
+          "url": "https://brainsre.news/daga-grifols-250-millones-586-viviendas-barcelona/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Canelia",
+          "url": "https://brainsre.news/pryconsa-kanaloa-residencial-450-viviendas-cartagena/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Nuevo Brunete",
+          "url": "https://brainsre.news/aurora-homes-87-millones-329-viviendas-brunete/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Sunrise Canet by TM",
+          "url": "https://brainsre.news/tm-grupo-inmobiliario-252-viviendas-valencia/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Isla Natura (Sevilla)",
+          "url": "https://brainsre.news/metrovacesa-250-viviendas-isla-natura-sevilla/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Argis Nova Marina",
+          "url": "https://brainsre.news/argis-living-184-viviendas-marina-del-port-barcelona/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Vera",
+          "url": "https://brainsre.news/proyecto-residencial-neinor-valencia-157-viviendas/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Campus",
+          "url": "https://brainsre.news/pryconsa-residencial-campus-valdebernardo-vallecas/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Abora",
+          "url": "https://brainsre.news/metrovacesa-construccion-abora-138-viviendas-adeje/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Puerto de Sagunto (Valencia)",
+          "url": "https://brainsre.news/talvion-135-viviendas-puerto-sagunto-valencia/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Proyecto de 109 viviendas",
+          "url": "https://brainsre.news/viviendea-12-millones-promocion-109-casas-valencia/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Bali",
+          "url": "https://brainsre.news/kronos-homes-costa-sol-102-viviendas-rincon-victoria/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Proyecto de 91 viviendas",
+          "url": "https://brainsre.news/culmia-valencia-promocion-91-viviendas-alquiler/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "AQ Lumiria",
+          "url": "https://brainsre.news/aq-acentor-sevilla-aq-lumiria-79-viviendas/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Sierra Nevada",
+          "url": "https://brainsre.news/metrovacesa-finaliza-70-viviendas-isla-natura/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Proyecto de 65 viviendas",
+          "url": "https://brainsre.news/via-agora-adjudica-parcela-malaga-65-viviendas/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Residencial Juan de Austria",
+          "url": "https://brainsre.news/libra-gestion-proyectos-61-viviendas-libres-leganes/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Valencia 1",
+          "url": "https://brainsre.news/hausera-siete-millones-52-viviendas-alzira-valencia/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "El Ensanche de Vallecas",
+          "url": "https://brainsre.news/via-agora-alquiler-asequible-46-viviendas-vallecas/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Isidora Living Las Mesas",
+          "url": "https://brainsre.news/exxacon-17-millones-promocion-estepona-43-viviendas/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Residencial Tacora",
+          "url": "https://brainsre.news/metrovacesa-dos-promociones-125-viviendas-sevilla/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Residencial INBISA Pineda",
+          "url": "https://brainsre.news/inbisa-obras-residencial-pineda-de-mar-viviendas/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Talaïa Residences",
+          "url": "https://brainsre.news/avantespacia-talaia-residences-residencial-adeje/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Olivara Living",
+          "url": "https://brainsre.news/exxacon-20-5-millones-olivara-residencial-alhaurin/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Los Príncipes",
+          "url": "https://brainsre.news/aedas-homes-sevilla-proyecto-residencial-espana/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "El Prat de Llobregat",
+          "url": "https://brainsre.news/prat-llobregat-cov-101-viviendas-alquiler-asequible/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Santa Cruz de Tenerife",
+          "url": "https://brainsre.news/inversion-115-millones-santa-cruz-263-viviendas/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Illescas (Toledo)",
+          "url": "https://brainsre.news/ico-159-viviendas-alquiler-asequible-illescas-toledo/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Cornisa del Zacatín (84 alquiler) y Avenida Mar Mediterráneo (107 venta)",
+          "url": "https://brainsre.news/alcala-guadaira-desarrollo-191-viviendas-asequibles/",
+          "evidenceType": "link",
+          "relevanceScore": 39,
+          "signals": [
+            "planning_or_permit",
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Esplugues de Llobregat",
+          "url": "https://brainsre.news/metropolitan-house-324-viviendas-alquiler-esplugues/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Málaga y Costa del Sol",
+          "url": "https://brainsre.news/overview-malaga-costa-del-sol-1000-nuevas-viviendas/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Cohousing intergeneracional",
+          "url": "https://brainsre.news/valencia-cohousing-intergeneracional-viviendas/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Viviendas Batea",
+          "url": "https://brainsre.news/casa-47-22-viviendas-alquiler-asequible-batea/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Greenity",
+          "url": "https://brainsre.news/aklea-greenity-195-viviendas-mijas-costa-bysales/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Residencial Sagunto",
+          "url": "https://brainsre.news/neobricks-suelo-110-viviendas-proteccion-sagunto/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Las Terrazas del Prado II",
+          "url": "https://brainsre.news/la-promotora-caralca-nueva-fase-residencial-gines/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Residencial Tossal",
+          "url": "https://brainsre.news/metrovacesa-primera-promocion-castellon-64-viviendas/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Residencial L'Hospitalet",
+          "url": "https://brainsre.news/premier-suelo-hospitalet-llobregat-89-viviendas/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Llevant Viladecans",
+          "url": "https://brainsre.news/binarq-70-viviendas-protegidas-llevant-viladecans/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Residencial Terrassa",
+          "url": "https://brainsre.news/servihabitat-vende-suelo-terrassa-residencial-226/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Alemanya 60",
+          "url": "https://brainsre.news/metrovacesa-26-millones-residencial-sabadell/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Viviendas La Milagrosa",
+          "url": "https://brainsre.news/jerez-luz-verde-construccion-de-150-nuevas-viviendas/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Parque Goya Zaragoza",
+          "url": "https://brainsre.news/genivs-543-viviendas-asequibles-en-zaragoza/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Residencial Paterna",
+          "url": "https://brainsre.news/grupo-insur-compra-parcela-paterna-130-viviendas/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Los Berrocales",
+          "url": "https://brainsre.news/jarama-desarrollos-inmobiliarios-suelos-berrocales/",
+          "evidenceType": "link",
+          "relevanceScore": 39,
+          "signals": [
+            "planning_or_permit",
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Los Cerros",
+          "url": "https://brainsre.news/barings-70-millones-305-viviendas-los-cerros-madrid/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Viviendas alquiler asequible",
+          "url": "https://brainsre.news/tectum-350-millones-viviendas-alquiler-asequible/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Ensanche de Torrealquería (SURO UR-TQ-01)",
+          "url": "https://brainsre.news/alhaurin-torre-compra-suelo-400-viviendas-protegidas/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Les Oliveres",
+          "url": "https://brainsre.news/gobierno-192-viviendas-alquiler-asequible-tarragona/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "El Cañaveral",
+          "url": "https://brainsre.news/emvs-madrid-entrega-86-viviendas-el-canaveral-18-millones/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Residencial Gijón",
+          "url": "https://brainsre.news/urbanitae-proyecto-asturias-132-viviendas-gijon/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Cantarranas Ciempozuelos",
+          "url": "https://brainsre.news/cooperativa-laestacion-compra-suelo-391-ciempozuelos/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Residencial Marbella",
+          "url": "https://brainsre.news/neinor-stoneshield-150-millones-residencial-marbella/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Plan viviendas asequibles Cataluña",
+          "url": "https://brainsre.news/cataluna-construccion-566-viviendas-31-municipios/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Viviendas públicas de Vilalonga (Sanxenxo)",
+          "url": "https://brainsre.news/sanxenxo-350-viviendas-acuerdo-xunta-galicia/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Dornas de Sanxenxo",
+          "url": "https://brainsre.news/avantespacia-dornas-sanxenxo-promocion-43-viviendas/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Cañaveral 13",
+          "url": "https://brainsre.news/emvs-madrid-canaveral-13-164-viviendas-alquiler/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Los Ahijones",
+          "url": "https://brainsre.news/pryconsa-viviendas-protegidas-alquiler-los-ahijones/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Les Naus (Alicante)",
+          "url": "https://brainsre.news/dos-adjudicatarios-viviendas-publicas-alicante/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Ca n'Escandell (Ibiza)",
+          "url": "https://brainsre.news/gobierno-532-viviendas-ca-escandell-listas-2027/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Leblich",
+          "url": "https://brainsre.news/aedas-homes-240-viviendas-tres-promociones-cataluna/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Colonia de Los Olivos",
+          "url": "https://brainsre.news/madrid-207-viviendas-alquiler-colonia-olivos/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Gandía Marina Beach & Garden",
+          "url": "https://brainsre.news/prygesa-152-viviendas-cooperativa-el-grao-gandia/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Costa Galera III",
+          "url": "https://brainsre.news/culmia-costa-galera-iii-54-viviendas/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Visesa Vitoria-Gasteiz",
+          "url": "https://brainsre.news/acr-225-viviendas-protegidas-alquiler-visesa-vitoria/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Morasol",
+          "url": "https://brainsre.news/grupo-jamsa-morasol-manilva-promocion-151-viviendas/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Residencial Colmenar Viejo",
+          "url": "https://brainsre.news/pryconsa-110-viviendas-alquiler-asequible-colmenar-viejo-madrid/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Siena",
+          "url": "https://brainsre.news/taylor-wimpey-espana-murcia-siena-residencial/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Retamar (10 promociones)",
+          "url": "https://brainsre.news/culmia-10-promociones-333-viviendas-retamar/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Almare",
+          "url": "https://brainsre.news/metrovacesa-15-millones-almare-48-viviendas-malaga/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Entorno del Fòrum",
+          "url": "https://brainsre.news/rtv-grupo-inmobiliario-29-millones-dos-residenciales/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Proyectos Cádiz (10 operaciones)",
+          "url": "https://brainsre.news/civislend-350-viviendas-residencia-estudiantes-cadiz/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Los Cerros",
+          "url": "https://brainsre.news/niceurban-compra-parcela-los-cerros-viviendas/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "GS Cala Gració",
+          "url": "https://brainsre.news/grupo-gs-48-millones-suelo-cala-gracio-residencial/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "DUNE",
+          "url": "https://brainsre.news/kronos-homes-30-millones-83-viviendas-barcelona/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Los Ahijones VPPL",
+          "url": "https://brainsre.news/ag-gestilar-288-viviendas-alquiler-ahijones/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Afrodita (Bellavista)",
+          "url": "https://brainsre.news/grupo-insur-f-grupo-mas-192-viviendas-sevilla/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Lunara",
+          "url": "https://brainsre.news/aedas-homes-lunara-promocion-98-viviendas-cadiz/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Estela (San Agustín V)",
+          "url": "https://brainsre.news/aedas-homes-100-viviendas-promocion-san-agustin/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Torre del Mar",
+          "url": "https://brainsre.news/azure-living-49-viviendas-torre-del-mar-20-millones/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Pinto, Aranjuez y Seseña",
+          "url": "https://brainsre.news/grupo-egido-232-viviendas-pinto-aranjuez-sesena/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Las Huesas (Telde)",
+          "url": "https://brainsre.news/wecity-gran-canaria-financiacion-342-viviendas-telde/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        },
+        {
+          "title": "Miralbueno y Rosales del Canal",
+          "url": "https://brainsre.news/1136-viviendas-publicas-alquiler-asequible-zaragoza/",
+          "evidenceType": "link",
+          "relevanceScore": 27,
+          "signals": [
+            "new_build"
+          ],
+          "matchedAreas": [],
+          "confidence": "lead",
+          "reviewRequired": true
+        }
+      ],
+      "jsonLdEvidence": [
+        {
+          "type": "Organization",
+          "name": "Brains Real Estate News",
+          "url": "https://brainsre.news/#organization"
+        },
+        {
+          "type": "WebSite",
+          "name": "Brains Real Estate News",
+          "url": "https://brainsre.news"
+        },
+        {
+          "type": "BreadcrumbList",
+          "url": "https://brainsre.news/category/obra-nueva/#breadcrumb"
+        },
+        {
+          "type": "ListItem"
+        },
+        {
+          "name": "Inicio",
+          "url": "https://brainsre.news"
+        },
+        {
+          "name": "Obra Nueva",
+          "url": "https://brainsre.news/category/obra-nueva/"
+        },
+        {
+          "type": "CollectionPage",
+          "name": "Obra nueva en España 2026: tracker de promociones | Brains RE",
+          "url": "https://brainsre.news/category/obra-nueva/"
+        }
+      ],
+      "keywordEvidence": [
+        "\"post_id\":0,\"path\":\"\\/category\\/obra-nueva\\/\",\"method\":\"fingerprint\",\"use_cookie\":false}; Obra nueva en España 2026: tracker de promociones | Brains RE window.advanced_ads_ready=function(e,a){a=a||\"complete\";var d=function(e){return\"interactive\"===a?",
+        "ueva\\/\",\"method\":\"fingerprint\",\"use_cookie\":false}; Obra nueva en España 2026: tracker de promociones | Brains RE window.advanced_ads_ready=function(e,a){a=a||\"complete\";var d=function(e){return\"interactive\"===a?\"loading\"!==e:\"complete\"===e};d(docum",
+        "break-inside:avoid;-webkit-column-break-inside:avoid;} /* Portada · banner del partner de Residencial al ancho de la rejilla (13/11/2026) */ .elementor-element-89d3f4a a{max-width:none!important;width:100%!important;} /* Noticias · ocultar el banner d",
+        "ma para que se lea como parte de ella */ .home .bre-ps-sello{margin:14px 0 4px!important} Residencial Mercado residencial Obra nueva Vivienda de lujo Alquiler Alquiler de viviendas Alquiler vacacional Hoteles Terciario Oficinas Industrial y logística ",
+        "omo parte de ella */ .home .bre-ps-sello{margin:14px 0 4px!important} Residencial Mercado residencial Obra nueva Vivienda de lujo Alquiler Alquiler de viviendas Alquiler vacacional Hoteles Terciario Oficinas Industrial y logística Retail Living Flex l",
+        " ella */ .home .bre-ps-sello{margin:14px 0 4px!important} Residencial Mercado residencial Obra nueva Vivienda de lujo Alquiler Alquiler de viviendas Alquiler vacacional Hoteles Terciario Oficinas Industrial y logística Retail Living Flex living Resid",
+        "portant} Residencial Mercado residencial Obra nueva Vivienda de lujo Alquiler Alquiler de viviendas Alquiler vacacional Hoteles Terciario Oficinas Industrial y logística Retail Living Flex living Residencias de estudiantes Residencias de mayores Tra",
+        "ntrevistas Opinión Podcast Encuentros Buscar sábado, 26 diciembre, 2026 Buscar NEWSLETTER Residencial Mercado residencial Obra nueva Vivienda de lujo Alquiler Alquiler de viviendas Alquiler vacacional Hoteles Terciario Oficinas Industrial y logística ",
+        "odcast Encuentros Buscar sábado, 26 diciembre, 2026 Buscar NEWSLETTER Residencial Mercado residencial Obra nueva Vivienda de lujo Alquiler Alquiler de viviendas Alquiler vacacional Hoteles Terciario Oficinas Industrial y logística Retail Living Flex l",
+        "ntros Buscar sábado, 26 diciembre, 2026 Buscar NEWSLETTER Residencial Mercado residencial Obra nueva Vivienda de lujo Alquiler Alquiler de viviendas Alquiler vacacional Hoteles Terciario Oficinas Industrial y logística Retail Living Flex living Resid",
+        "WSLETTER Residencial Mercado residencial Obra nueva Vivienda de lujo Alquiler Alquiler de viviendas Alquiler vacacional Hoteles Terciario Oficinas Industrial y logística Retail Living Flex living Residencias de estudiantes Residencias de mayores Tra",
+        "atos e informes En Brains Exclusivas Entrevistas Opinión Podcast Encuentros Buscar Buscar Residencial Mercado residencial Obra nueva Vivienda de lujo Alquiler Alquiler de viviendas Alquiler vacacional Hoteles Terciario Oficinas Industrial y logística ",
+        "rains Exclusivas Entrevistas Opinión Podcast Encuentros Buscar Buscar Residencial Mercado residencial Obra nueva Vivienda de lujo Alquiler Alquiler de viviendas Alquiler vacacional Hoteles Terciario Oficinas Industrial y logística Retail Living Flex l",
+        "ivas Entrevistas Opinión Podcast Encuentros Buscar Buscar Residencial Mercado residencial Obra nueva Vivienda de lujo Alquiler Alquiler de viviendas Alquiler vacacional Hoteles Terciario Oficinas Industrial y logística Retail Living Flex living Resid",
+        "r Buscar Residencial Mercado residencial Obra nueva Vivienda de lujo Alquiler Alquiler de viviendas Alquiler vacacional Hoteles Terciario Oficinas Industrial y logística Retail Living Flex living Residencias de estudiantes Residencias de mayores Tra"
+      ]
     }
   ]
 }
