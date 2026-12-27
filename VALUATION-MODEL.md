@@ -61,3 +61,29 @@ El motor estima costes orientativos a partir de superficie intervenida, alcance,
 La fórmula para cada banda es: superficie intervenida × tarifa €/m² × multiplicador de calidad × (1 + contingencia) × (1 + gastos indirectos) × (1 + impuestos configurados). Contingencia inicial 10%, gastos indirectos 12% e impuestos 0% por defecto. El 0% fiscal evita asumir un tipo de IVA uniforme: el usuario debe introducir el aplicable según el alcance y las condiciones de la obra, con verificación profesional. Las partidas de desglose distribuyen el coste directo central y no son mediciones de obra.
 
 El alcance sugerido a partir del estado es una ayuda editable: «a reformar» sugiere integral; «para actualizar», parcial; buen estado, reformado u obra nueva, puesta a punto. La superficie a reformar se inicializa con los m² construidos del anuncio si existen, pero debe sustituirse por la superficie realmente intervenida. No se estiman patologías ocultas, cambios estructurales, amianto, mobiliario suelto ni partidas no declaradas. El usuario puede trasladar la estimación central al campo de coste de reforma del analizador de oportunidades; la cifra se guarda solo en LocalStorage.
+
+ 
+## Contraste de bandas con referencias públicas de Madrid (consulta: 27-12-2026)
+
+Se han contrastado las bandas integrales con seis páginas públicas de empresas/estudios del sector. Son precios orientativos publicados por proveedores, no presupuestos emitidos para una misma vivienda ni una muestra auditada de operaciones. Hay diferencias de alcance, calidades, honorarios y tratamiento del IVA; por ello no se promedian mecánicamente.
+
+- Cathedral Group publica 650–950 €/m² estándar, 950–1.250 €/m² premium y 1.250–1.900 €/m² alto standing, sin IVA: https://cathedralgroup.es/blog/precio-reforma-integral-madrid-2026
+- Capital Reformas publica 450–650 €/m² básico, 700–900 €/m² medio y 1.000–1.500 €/m² alto, sin IVA: https://capitalreformas.es/presupuestos-reformas/
+- Grupo Conerys publica 520–650 €/m² económico, 700–950 €/m² medio y 1.000–1.400 €/m² alto, antes de IVA: https://grupoconerys.es/antes-despues-reformas-madrid/
+- GTI Arquitectos publica reformas de calidades medias desde 750 €/m² sin IVA, con proyecto y tasas aparte: https://gtiarquitectos.com/precio-arquitectura/precio-reforma-integral/
+- Reformadísimo publica 900–1.200 €/m² sin IVA y detalla doce capítulos de una reforma integral: https://www.reformadisimo.es/reformas-integrales-madrid
+- MULTI DIRECT publica 450–800 €/m² con IVA incluido, baños 4.000–8.000 € y cocinas 6.000–12.000 €; se mantiene como referencia secundaria porque el tratamiento fiscal y el alcance no son homogéneos: https://multidirect.es/reformas-madrid/
+
+### Ajuste de parámetros
+
+La banda de reforma integral estándar pasa de 700–1.300 (central 950) a **650–1.300 €/m² (central 900)**. La banda de integral alta calidad pasa de 1.000–1.900 (central 1.400) a **1.100–1.900 €/m² (central 1.450)**. Las cifras centrales se sitúan en la zona de solapamiento de las referencias de calidades medias y altas, sin presentar una falsa precisión.
+
+Las bandas de puesta a punto (180–380 €/m²) y reforma parcial (400–850 €/m²) se conservan provisionalmente como hipótesis de planificación: las fuentes encontradas no aportan suficientes rangos comparables de €/m² para estas dos categorías. Para obras parciales deben prevalecer presupuestos por estancia y partidas (cocina, baño, electricidad, ventanas, suelos) frente a una tarifa global por m².
+
+### Limitaciones de la evidencia
+
+Los precios web son referencias comerciales auto-publicadas. Algunos incluyen IVA y otros no; algunos incluyen proyecto, licencias o dirección facultativa y otros los excluyen. No se normalizan importes con un tipo de IVA supuesto. El motor mantiene el impuesto al 0% por defecto y exige introducir el tipo que corresponda tras comprobar el caso concreto. La etiqueta «contrastada con referencias públicas» no significa precio de mercado verificado ni sustituye tres presupuestos comparables.
+
+### Protocolo de calibración con presupuestos reales
+
+Para mejorar las bandas, recopilar al menos tres presupuestos escritos para el mismo alcance y vivienda, con superficie, capítulos, calidades, exclusiones, honorarios, licencias, IVA, plazo y fecha. Convertirlos a €/m² de superficie efectivamente intervenida y comparar solo importes homogéneos. Registrar presupuesto inicial y coste final ejecutado cuando esté disponible. No actualizar una tarifa a partir de un solo presupuesto ni mezclar reformas integrales con baños/cocinas aislados.
