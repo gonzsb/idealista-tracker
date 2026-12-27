@@ -8,7 +8,7 @@
   const neighbourhoods = [
     ["El Viso","Chamartín"],["Prosperidad","Chamartín"],["Ciudad Jardín","Chamartín"],["Hispanoamérica","Chamartín"],["Nueva España","Chamartín"],
     ["Castilla","Chamartín"],["Bernabéu-Hispanoamérica","Chamartín"],
-    ["Atalaya","Ciudad Lineal"],["Colina","Ciudad Lineal"],["Costillares","Ciudad Lineal"],["Pinar de Chamartín","Ciudad Lineal"],
+    ["Atalaya","Ciudad Lineal"],["Colina","Ciudad Lineal"],["Costillares","Ciudad Lineal"],
     ["San Pascual","Ciudad Lineal"],["San Juan Bautista","Ciudad Lineal"],["La Concepción","Ciudad Lineal"],["Quintana","Ciudad Lineal"],
     ["Ventas","Ciudad Lineal"],["Pueblo Nuevo","Ciudad Lineal"],["San Isidro","Carabanchel"],["Lista","Salamanca"]
   ];
