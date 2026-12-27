@@ -4,9 +4,9 @@ const assert=require("node:assert/strict");
 const R=require("../reform-engine");
 test("estima bandas de coste para una reforma integral y suma indirectos",()=>{
  const x=R.estimate({area:90,scope:"integral",quality:"standard",contingencyPct:10,softCostsPct:12,taxPct:0});
- assert.equal(x.valid,true);assert.equal(x.ratePerM2.base,950);
+ assert.equal(x.valid,true);assert.equal(x.ratePerM2.base,900);
  assert.ok(x.totals.low<x.totals.base&&x.totals.base<x.totals.high);
- assert.ok(Math.abs(x.totals.base-90*950*1.1*1.12)<1e-8);
+ assert.ok(Math.abs(x.totals.base-90*900*1.1*1.12)<1e-8);
  assert.equal(x.breakdown.length,7);
 });
 test("calidad y contingencia afectan el coste de forma monotónica",()=>{
@@ -31,4 +31,16 @@ test("devuelve desglose indicativo cuya suma es el coste directo base",()=>{
  const x=R.estimate({area:80,scope:"integral",quality:"standard",contingencyPct:0,softCostsPct:0,taxPct:0});
  const sum=x.breakdown.reduce((a,b)=>a+b.cost,0);
  assert.ok(Math.abs(sum-x.direct.base)<1e-8);
+});
+
+test("publica fuentes y declara el nivel de evidencia de cada alcance",()=>{
+ const x=R.estimate({area:80,scope:"integral"});
+ assert.ok(x.sources.length>=5);
+ assert.match(x.rateConfidence,/referencias públicas/);
+ const p=R.estimate({area:40,scope:"partial"});
+ assert.match(p.rateConfidence,/baja/);
+});
+test("las bandas integrales revisadas quedan dentro de las referencias madrileñas consultadas",()=>{
+ assert.deepEqual([R.rates.integral.low,R.rates.integral.base,R.rates.integral.high],[650,900,1300]);
+ assert.deepEqual([R.rates.premium.low,R.rates.premium.base,R.rates.premium.high],[1100,1450,1900]);
 });
