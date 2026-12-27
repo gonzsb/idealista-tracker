@@ -12,7 +12,7 @@
   function loadLocal(){
     const raw=localStorage.getItem(storageKey),pr=localStorage.getItem(preferenceKey);
     state=raw?JSON.parse(raw):{items:[]};prefs=pr?JSON.parse(pr):{rows:{}};
-    prefs.rows=prefs.rows||{};
+    prefs.rows=prefs.rows||{};settings={...settings,...(prefs.valuationSettings||{})};
   }
   function rowData(r){return prefs.rows[key(r)]||{};}
   function allRows(){return (state?.items||[]).filter(r=>r.type==="inmueble"&&r.active).map(r=>({...r,privateData:rowData(r)}));}
@@ -41,7 +41,7 @@
     const d=rowData(r),detected=PropertyValuation.parseListingAttributes([r.title,r.floor].filter(Boolean).join(" "));
     const yesNo=[["true","Sí"],["false","No"]];
     const booleanItems=[["true","Sí"],["false","No"]];
-    const attrs=[["floor","Planta",d.floor??r.floor??detected.floorText],["exterior","Exterior/interior",d.exterior],["elevator","Ascensor",d.elevator],["terrace","Terraza",d.terrace],["garage","Garaje",d.garage]];
+    const attrs=[["floor","Planta",d.floor??r.floor??detected.floorText],["exterior","Exterior/interior",d.exterior??r.exterior],["elevator","Ascensor",d.elevator??r.elevator],["terrace","Terraza",d.terrace??r.terrace],["garage","Garaje",d.garage??r.garage]];
     return '<section class="valuation-detail"><div class="valuation-detail-head"><div><small>FICHA DE VALORACIÓN · '+esc(r.id)+'</small><h3>'+esc(r.title)+'</h3><p>'+esc(a.zone||"Barrio pendiente de identificar")+' · '+esc(a.district||"Distrito pendiente")+'</p></div><span class="verdict '+norm(a.verdict).replace(/ /g,"-")+'">'+esc(a.verdict)+'</span></div>'+
       '<div class="valuation-metrics"><div><small>Valor razonable</small><strong>'+money(a.valuation)+'</strong><span>'+money(a.low)+' – '+money(a.high)+'</span></div><div><small>Precio anunciado</small><strong>'+money(a.price)+'</strong><span>'+(a.deviation==null?"Desviación no disponible":(a.deviation>0?"+":"")+a.deviation.toFixed(1)+"%")+'</span></div><div><small>Confianza</small><strong>'+a.confidence+'</strong><span>'+a.confidenceScore+'/100 puntos</span></div><div><small>Coste con gastos y reforma</small><strong>'+money(a.totalCost)+'</strong><span>Hipótesis editable</span></div></div>'+
       '<div class="valuation-grid"><div><h4>Identificación y características</h4><div class="valuation-form">'+input("Barrio","zone",d.zone??a.zone)+input("Año de construcción","year",d.year,"number","1")+input("Superficie útil (m²)","useful",d.useful,"number","0.1")+input("Comunidad mensual (€)","community",d.community,"number","0.01")+input("Derramas pendientes (€)","assessments",d.assessments,"number","0.01")+input("Coste estimado de reforma (€)","reformCost",d.reformCost,"number","0.01")+input("Gastos de compra (%)","purchaseCostsPct",d.purchaseCostsPct??0,"number","0.1")+
@@ -61,7 +61,7 @@
     loadLocal(); const rows=allRows().map(r=>({r,a:assess(r)}));
     if(!rows.some(x=>key(x.r)===selected))selected=rows[0]?key(rows[0].r):null;
     const chosen=rows.find(x=>key(x.r)===selected);
-    root.innerHTML=nav()+(view==="improvements"?renderImprovements(rows):'<p class="valuation-intro">La referencia registral es una estadística de compraventas, no un precio de anuncio. Los ajustes individuales son hipótesis hasta calibrarlos con evidencia. Los datos se guardan en este navegador.</p>'+renderTable(rows)+(chosen?detail(chosen.r,chosen.a):'<p>No hay favoritos activos de segunda mano para valorar.</p>')+
+    root.innerHTML=nav()+(view==="improvements"?renderImprovements(rows):'<p class="valuation-intro">La referencia registral es una estadística de compraventas, no un precio de anuncio. Los ajustes individuales y el intervalo de incertidumbre son hipótesis hasta calibrarlos con evidencia. Los datos se guardan en este navegador.</p>'+renderTable(rows)+(chosen?detail(chosen.r,chosen.a):'<p>No hay favoritos activos de segunda mano para valorar.</p>')+
       '<div class="valuation-settings"><b>Parámetros del modelo (hipótesis)</b>'+input("Peso de comparables cuando hay muestra suficiente (%)","setting.comparablesWeight",settings.comparablesWeight,"number","1")+input("Umbral caro/barato (%)","setting.thresholdPct",settings.thresholdPct,"number","0.5")+input("Mínimo de comparables","setting.minComparables",settings.minComparables,"number","1")+'<button data-settings-save>Aplicar parámetros</button></div>');
     root.querySelectorAll("[data-view]").forEach(b=>b.onclick=()=>{view=b.dataset.view;render()});
     root.querySelectorAll("[data-open]").forEach(b=>b.onclick=()=>{selected=b.dataset.open;view="valuation";render()});
@@ -79,7 +79,7 @@
     });
     root.querySelector("[data-settings-save]")?.addEventListener("click",()=>{
       root.querySelectorAll('[data-field^="setting."]').forEach(el=>{const k=el.dataset.field.split(".")[1],v=Number(el.value);if(Number.isFinite(v))settings[k]=v;});
-      settings.comparablesWeight=Math.max(0,Math.min(100,settings.comparablesWeight));settings.thresholdPct=Math.max(0,settings.thresholdPct);settings.minComparables=Math.max(1,Math.floor(settings.minComparables));render();
+      settings.comparablesWeight=Math.max(0,Math.min(100,settings.comparablesWeight));settings.thresholdPct=Math.max(0,settings.thresholdPct);settings.minComparables=Math.max(1,Math.floor(settings.minComparables));prefs.valuationSettings={...settings};localStorage.setItem(preferenceKey,JSON.stringify(prefs));render();
     });
   }
   Promise.all([fetch("data/registral-madrid-secondary.json").then(r=>r.ok?r.json():null),fetch("data/registral-district-history-secondary.json").then(r=>r.ok?r.json():null)])
