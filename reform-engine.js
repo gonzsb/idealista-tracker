@@ -14,6 +14,7 @@
   {name:"Reformadísimo · reforma integral Madrid",url:"https://www.reformadisimo.es/reformas-integrales-madrid",scope:"integral",note:"900–1.200 €/m²; sin IVA; describe doce capítulos habituales y exclusiones."},
   {name:"MULTI DIRECT · reformas Madrid",url:"https://multidirect.es/reformas-madrid/",scope:"partial",note:"Integral 450–800 €/m², IVA incluido; baño 4.000–8.000 € y cocina 6.000–12.000 €. No comparable directamente por tratamiento fiscal."}
  ];
+ const CASE_STUDY={id:"madrid-edgar-neville-redistribution-2026",location:"Calle Edgar Neville, Madrid",floor:4,bedrooms:4,bathrooms:2,usefulArea:100,totalCost:100000,scope:"Reforma integral con redistribución intensiva: demolición de tabiques interiores y reorganización de habitaciones, baños, salón y cocina",observedCostPerUsefulM2:1000,quality:"No documentada",taxAndFees:"No desglosados; se desconoce si el total incluye IVA, proyecto, licencias y honorarios",evidence:"Un único caso real comunicado por el usuario; coste ejecutado declarado, sin factura ni desglose auditados."};
  const QUALITY={economical:{label:"Económica",factor:.85},standard:{label:"Estándar",factor:1},high:{label:"Alta",factor:1.25}};
  const num=(v,d)=>v===null||v===""||v===undefined?d:Number(v);
  const clamp=(v,min,max)=>Math.min(max,Math.max(min,v));
@@ -36,7 +37,8 @@
   const breakdown=rate.shares.map(([label,share])=>({label,share,cost:direct.base*share}));
   return {valid:true,scope,scopeLabel:rate.label,quality,qualityLabel:QUALITY[quality].label,area,rateConfidence:scope==="integral"||scope==="premium"?"contrastada con referencias públicas, no presupuestos auditados":"baja: faltan referencias públicas homogéneas por m²",sources:SOURCES,ratePerM2:{low:rate.low*factor,base:rate.base*factor,high:rate.high*factor},direct,contingencyPct,softCostsPct,taxPct,totals,contingency:direct.base*contingencyPct/100,softCosts:direct.base*(1+contingencyPct/100)*softCostsPct/100,tax:direct.base*(1+contingencyPct/100)*(1+softCostsPct/100)*taxPct/100,breakdown,recommendedScope:recommendedScope(input.condition),assumptions:"Bandas orientativas de coste directo por m²; no son presupuestos ni precios de contratistas. Los gastos indirectos, contingencia e impuestos son hipótesis editables."};
  }
- const api={estimate,recommendedScope,sources:SOURCES,rates:Object.fromEntries(Object.entries(RATES).map(([k,v])=>[k,{label:v.label,low:v.low,base:v.base,high:v.high}])),quality:QUALITY};
+ function projectCaseStudy(usefulArea){const area=num(usefulArea,null);if(!Number.isFinite(area)||area<=0||area>1000)return {valid:false};return {valid:true,usefulArea:area,observedRate:CASE_STUDY.observedCostPerUsefulM2,projectedCost:area*CASE_STUDY.observedCostPerUsefulM2,referenceArea:CASE_STUDY.usefulArea,referenceCost:CASE_STUDY.totalCost,warning:"Extrapolación lineal de un único caso; no es una banda estadística ni un presupuesto."};}
+ const api={estimate,recommendedScope,caseStudy:CASE_STUDY,projectCaseStudy,sources:SOURCES,rates:Object.fromEntries(Object.entries(RATES).map(([k,v])=>[k,{label:v.label,low:v.low,base:v.base,high:v.high}])),quality:QUALITY};
  if(typeof module!=="undefined"&&module.exports)module.exports=api;
  root.PropertyReform=api;
 })(typeof globalThis!=="undefined"?globalThis:this);
