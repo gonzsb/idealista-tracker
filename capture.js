@@ -33,7 +33,11 @@ async function captureFavorites(destination) {
         /\bdesde\s*[\d.]+\s*€/i.test(card.textContent.replace(/\s+/g," "));
       rows.push({id,type,title,price:num(priceText.match(/(\d[\d.]*(?:,\d+)?)\s*€/)?.[1]),
         size:value(/^([\d.,]+)\s*m[²2]\s*$/i), rooms:value(/^(\d+)\s*hab/i),
-        floor:details.find(x=>/planta|^(?:bajo|entreplanta|sótano|semisótano)\b/i.test(x)) || null,\n        exterior:/\bexterior\b/i.test(card.textContent)?true:/\binterior\b/i.test(card.textContent)?false:null,\n        elevator:/\bsin ascensor\b/i.test(card.textContent)?false:/\bascensor\b/i.test(card.textContent)?true:null,\n        terrace:/\bterraza\b/i.test(card.textContent)?true:null,\n        garage:/\bgaraje\b/i.test(card.textContent)?true:null, from});
+        floor:details.find(x=>/planta|^(?:bajo|entreplanta|sótano|semisótano)\b/i.test(x)) || null,
+        exterior:/\bexterior\b/i.test(card.textContent)?true:/\binterior\b/i.test(card.textContent)?false:null,
+        elevator:/\bsin ascensor\b/i.test(card.textContent)?false:/\bascensor\b/i.test(card.textContent)?true:null,
+        terrace:/\bterraza\b/i.test(card.textContent)?true:null,
+        garage:/\bgaraje\b/i.test(card.textContent)?true:null, from});
     }
     return rows;
   };
