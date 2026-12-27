@@ -96,7 +96,7 @@
     const totalCost=price?price*(1+fees/100)+reformCost+(finite(d.assessments)?Number(d.assessments):0):null;
     return {zone,district:record?.district||detectNeighbourhood(zone,registral?.records).district,price,area,useful,askingUnit:price&&area?price/area:null,
       registralUnit,registralYear:record?.year??registral?.referenceYear??null,registralTransactions:record?.transactions??null,
-      registralSource:registral?.provenance?.publisher||"Fuente no identificada",registralWarning:registral?.provenance?.warning||"Fuente y metodología pendientes de verificar",
+      registralSource:registral?.provenance?.publisher||"Fuente no identificada",registralFetchedAt:registral?.fetchedAt||null,officialSeriesUrl:registral?.provenance?.officialSeriesUrl||null,registralWarning:registral?.provenance?.warning||"Fuente y metodología pendientes de verificar",
       compUnit,compN,method,compWeightPct:compWeight*100,baseUnit,adjustmentTotal,adjustments,adjustedUnit,valuation,
       low:valuation?valuation*(1-spread):null,high:valuation?valuation*(1+spread):null,deviation,confidence,confidenceScore,confidenceParts,verdict,missing,trend,totalCost,
       reformCost,community:d.community??null,assessments:d.assessments??null,thresholdPct:threshold};
