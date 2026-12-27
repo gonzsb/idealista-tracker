@@ -47,7 +47,7 @@
     const sourceMetric=listing.type==="obra-nueva"?"priceNewBuildEurM2":"priceSecondHandEurM2";
     const registralUnit=record?.[sourceMetric]??record?.priceAllEurM2??null;
     const comparables=(allListings||[]).filter(x=>x.active&&x.type==="inmueble"&&!x.from&&x.id!==listing.id&&x.price>0&&x.size>0)
-      .map(x=>({row:x,zone:(x.privateData||{}).zone,unit:x.price/x.size}))
+      .map(x=>({row:x,zone:(x.privateData||{}).zone||detectNeighbourhood(x.title,registral?.records).name,unit:x.price/x.size}))
       .filter(x=>norm(x.zone)===norm(zone)&&x.unit>0&&Math.abs(x.row.size-area)/area<=.25);
     const compUnit=median(comparables.map(x=>x.unit)), compN=comparables.length;
     let baseUnit=null,method="sin referencia",compWeight=0;
