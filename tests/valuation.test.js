@@ -37,7 +37,8 @@ test("combina comparables propios con referencia registral y aplica hipótesis v
  assert.equal(a.compWeightPct,30);
 });
 test("no inventa valoración cuando faltan referencias",()=>{
- const unknownListing={...listing,title:"Piso en Madrid"};\n const a=V.assess(unknownListing,{},null,null,{minComparables:3},[]);
+ const unknownListing={...listing,title:"Piso en Madrid"};
+ const a=V.assess(unknownListing,{},null,null,{minComparables:3},[]);
  assert.equal(a.valuation,null);assert.equal(a.verdict,"Faltan datos");assert.ok(a.missing.includes("Confirmar barrio y distrito"));
 });
 test("el valor y la desviación usan superficie construida y precio anunciado",()=>{
