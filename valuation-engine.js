@@ -39,6 +39,34 @@
     const series=[...row.series].sort((a,b)=>a.year-b.year),last=series.at(-1),prior=series.at(-2),five=series.find(x=>x.year===last.year-5);
     return {district:row.district,year:last.year,priceYoYPct:prior.priceUsedEurM2?((last.priceUsedEurM2/prior.priceUsedEurM2)-1)*100:null,price5yPct:five?.priceUsedEurM2?((last.priceUsedEurM2/five.priceUsedEurM2)-1)*100:null,source:row.sourceUrl||"Histórico distrital secundario",series};
   }
+  const numericFloor=value=>{const s=String(value??"").toLowerCase();if(/bajo|semis[oó]tano/.test(s))return 0;if(/entresuelo/.test(s))return 0.5;const m=s.match(/(\\d{1,2})/);return m?Number(m[1]):null;};
+  const coords=row=>{const d=row.privateData||row;const lat=Number(d.latitude??d.lat),lon=Number(d.longitude??d.lng??d.lon);return Number.isFinite(lat)&&Number.isFinite(lon)&&Math.abs(lat)<=90&&Math.abs(lon)<=180?{lat,lon}:null;};
+  const haversineKm=(a,b)=>{const rad=n=>n*Math.PI/180,dl=rad(b.lat-a.lat),dn=rad(b.lon-a.lon),q=Math.sin(dl/2)**2+Math.cos(rad(a.lat))*Math.cos(rad(b.lat))*Math.sin(dn/2)**2;return 6371*2*Math.atan2(Math.sqrt(q),Math.sqrt(1-q));};
+  const conditionRank=value=>({"a reformar":0,"para actualizar":1,"buen estado":2,"reformado":3,"obra nueva":4}[norm(value)]??null);
+  function comparableSimilarity(subject, candidate){
+    const sd=subject.privateData||{},cd=candidate.privateData||{},weights={location:30,size:20,age:10,floor:10,exterior:10,condition:20},parts=[];
+    const push=(key,score)=>{if(Number.isFinite(score))parts.push({key,score:clamp(score,0,1),weight:weights[key]});};
+    const a=coords(subject),b=coords(candidate);
+    if(a&&b){const km=haversineKm(a,b);push("location",Math.exp(-km/1.5));}
+    else push("location",1);
+    const areaA=Number(subject.size),areaB=Number(candidate.size);
+    if(areaA>0&&areaB>0)push("size",Math.max(0,1-Math.abs(Math.log(areaB/areaA))/Math.log(1.25)));
+    const yearA=Number(sd.year),yearB=Number(cd.year);
+    if(yearA>1800&&yearB>1800)push("age",Math.max(0,1-Math.abs(yearA-yearB)/40));
+    const floorA=numericFloor(sd.floor??subject.floor),floorB=numericFloor(cd.floor??candidate.floor);
+    if(floorA!=null&&floorB!=null)push("floor",Math.max(0,1-Math.abs(floorA-floorB)/5));
+    const extA=sd.exterior??subject.exterior,extB=cd.exterior??candidate.exterior;
+    if(typeof extA==="boolean"&&typeof extB==="boolean")push("exterior",extA===extB?1:0);
+    const condA=conditionRank(sd.condition),condB=conditionRank(cd.condition);
+    if(condA!=null&&condB!=null)push("condition",Math.max(0,1-Math.abs(condA-condB)/4));
+    const weight=parts.reduce((s,p)=>s+p.weight,0),score=weight?parts.reduce((s,p)=>s+p.score*p.weight,0)/weight:0;
+    return {score,coverage:weight/100,parts};
+  }
+  function weightedMedian(rows){
+    const sorted=rows.filter(x=>Number.isFinite(x.unit)&&x.weight>0).sort((a,b)=>a.unit-b.unit);
+    if(!sorted.length)return null;const total=sorted.reduce((s,x)=>s+x.weight,0);let acc=0;
+    for(const row of sorted){acc+=row.weight;if(acc>=total/2)return row.unit;}return sorted.at(-1).unit;
+  }
   function assess(listing, privateData, registral, districtHistory, settings, allListings){
     const d={...(listing||{}),...(privateData||{})}, s={registralWeight:70,comparablesWeight:30,thresholdPct:5,minComparables:3,...settings};
     const area=Number(listing.size)||0, useful=finite(d.useful)?Number(d.useful):null, price=Number(listing.price)||0;
@@ -48,8 +76,12 @@
     const registralUnit=record?.[sourceMetric]??record?.priceAllEurM2??null;
     const comparables=(allListings||[]).filter(x=>x.active&&x.type==="inmueble"&&!x.from&&x.id!==listing.id&&x.price>0&&x.size>0)
       .map(x=>({row:x,zone:(x.privateData||{}).zone||detectNeighbourhood(x.title,registral?.records).name,unit:x.price/x.size}))
-      .filter(x=>norm(x.zone)===norm(zone)&&x.unit>0&&Math.abs(x.row.size-area)/area<=.25);
-    const compUnit=median(comparables.map(x=>x.unit)), compN=comparables.length;
+      .filter(x=>norm(x.zone)===norm(zone)&&x.unit>0&&area>0&&Math.abs(x.row.size-area)/area<=.25)
+      .map(x=>{const similarity=comparableSimilarity({...listing,privateData:d},{...x.row,privateData:x.row.privateData||{}});return {...x,...similarity,weight:similarity.score*similarity.coverage};})
+      .filter(x=>x.weight>0);
+    const compUnit=weightedMedian(comparables), compN=comparables.length;
+    const compQuality=compN?comparables.reduce((s,x)=>s+x.score,0)/compN:null;
+    const compDetails=comparables.map(x=>({id:x.row.id,unit:x.unit,score:x.score,coverage:x.coverage,weight:x.weight,distanceKm:coords({...listing,privateData:d})&&coords(x.row)?haversineKm(coords({...listing,privateData:d}),coords(x.row)):null,parts:x.parts}));
     let baseUnit=null,method="sin referencia",compWeight=0;
     if(finite(registralUnit)&&registralUnit>0){
       if(compN>=Number(s.minComparables)&&finite(compUnit)){
@@ -97,7 +129,7 @@
     return {zone,district:record?.district||detectNeighbourhood(zone,registral?.records).district,price,area,useful,askingUnit:price&&area?price/area:null,
       registralUnit,registralYear:record?.year??registral?.referenceYear??null,registralTransactions:record?.transactions??null,
       registralSource:registral?.provenance?.publisher||"Fuente no identificada",registralFetchedAt:registral?.fetchedAt||null,officialSeriesUrl:registral?.provenance?.officialSeriesUrl||null,registralWarning:registral?.provenance?.warning||"Fuente y metodología pendientes de verificar",
-      compUnit,compN,method,compWeightPct:compWeight*100,baseUnit,adjustmentTotal,adjustments,adjustedUnit,valuation,
+      compUnit,compN,compQuality,compDetails,method,compWeightPct:compWeight*100,baseUnit,adjustmentTotal,adjustments,adjustedUnit,valuation,
       low:valuation?valuation*(1-spread):null,high:valuation?valuation*(1+spread):null,deviation,confidence,confidenceScore,confidenceParts,verdict,missing,trend,totalCost,
       reformCost,community:d.community??null,assessments:d.assessments??null,thresholdPct:threshold};
   }
