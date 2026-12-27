@@ -17,7 +17,7 @@ test("resume anuncios y cierres verificados por separado",()=>{
   {zone:"Hispanoamérica",price:300000,area:60,status:"closed_verified"}
  ];
  const s=M.summarize(rows,"Prosperidad");
- assert.equal(s.asking.count,2);assert.equal(s.asking.median,6833.333333333333);
+ assert.equal(s.asking.count,2);assert.ok(Math.abs(s.asking.median-6833.333333333333)<1e-8);
  assert.equal(s.closedVerified.count,1);assert.equal(s.closedVerified.median,6500);
  assert.equal(s.closedUnverified.count,1);assert.equal(s.verifiedTransactions,1);
 });
