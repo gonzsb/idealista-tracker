@@ -62,7 +62,7 @@
     if(!rows.some(x=>key(x.r)===selected))selected=rows[0]?key(rows[0].r):null;
     const chosen=rows.find(x=>key(x.r)===selected);
     root.innerHTML=nav()+(view==="improvements"?renderImprovements(rows):'<p class="valuation-intro">La referencia registral es una estadística de compraventas, no un precio de anuncio. Los ajustes individuales y el intervalo de incertidumbre son hipótesis hasta calibrarlos con evidencia. Los datos se guardan en este navegador.</p>'+renderTable(rows)+(chosen?detail(chosen.r,chosen.a):'<p>No hay favoritos activos de segunda mano para valorar.</p>')+
-      '<div class="valuation-settings"><b>Parámetros del modelo (hipótesis)</b>'+input("Peso de comparables cuando hay muestra suficiente (%)","setting.comparablesWeight",settings.comparablesWeight,"number","1")+input("Umbral caro/barato (%)","setting.thresholdPct",settings.thresholdPct,"number","0.5")+input("Mínimo de comparables","setting.minComparables",settings.minComparables,"number","1")+'<button data-settings-save>Aplicar parámetros</button></div>');
+      '<div class="valuation-settings"><b>Parámetros del modelo (hipótesis)</b>'+input("Peso de comparables cuando hay muestra suficiente (máx. 50%)","setting.comparablesWeight",settings.comparablesWeight,"number","1")+input("Umbral caro/barato (%)","setting.thresholdPct",settings.thresholdPct,"number","0.5")+input("Mínimo de comparables","setting.minComparables",settings.minComparables,"number","1")+'<button data-settings-save>Aplicar parámetros</button></div>');
     root.querySelectorAll("[data-view]").forEach(b=>b.onclick=()=>{view=b.dataset.view;render()});
     root.querySelectorAll("[data-open]").forEach(b=>b.onclick=()=>{selected=b.dataset.open;view="valuation";render()});
     root.querySelectorAll("tr[data-select]").forEach(tr=>tr.onclick=e=>{if(!e.target.closest("button")){selected=tr.dataset.select;render()}});
@@ -79,7 +79,7 @@
     });
     root.querySelector("[data-settings-save]")?.addEventListener("click",()=>{
       root.querySelectorAll('[data-field^="setting."]').forEach(el=>{const k=el.dataset.field.split(".")[1],v=Number(el.value);if(Number.isFinite(v))settings[k]=v;});
-      settings.comparablesWeight=Math.max(0,Math.min(100,settings.comparablesWeight));settings.thresholdPct=Math.max(0,settings.thresholdPct);settings.minComparables=Math.max(1,Math.floor(settings.minComparables));prefs.valuationSettings={...settings};localStorage.setItem(preferenceKey,JSON.stringify(prefs));render();
+      settings.comparablesWeight=Math.max(0,Math.min(50,settings.comparablesWeight));settings.thresholdPct=Math.max(0,settings.thresholdPct);settings.minComparables=Math.max(1,Math.floor(settings.minComparables));prefs.valuationSettings={...settings};localStorage.setItem(preferenceKey,JSON.stringify(prefs));render();
     });
   }
   Promise.all([fetch("data/registral-madrid-secondary.json").then(r=>r.ok?r.json():null),fetch("data/registral-district-history-secondary.json").then(r=>r.ok?r.json():null)])
