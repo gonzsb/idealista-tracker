@@ -26,7 +26,7 @@ test("extrae planta, exterior/interior, ascensor y terraza",()=>{
 });
 test("usa referencia registral cuando no hay muestra comparable",()=>{
  const a=V.assess(listing,{zone:"Prosperidad"},registral,history,{minComparables:3},[]);
- assert.equal(a.registralUnit,7000);assert.equal(a.baseUnit,7000);assert.equal(a.method,"registral por barrio");
+ assert.equal(a.registralUnit,7000);assert.equal(a.baseUnit,7000);assert.equal(a.method,"registral por barrio");assert.equal(a.confidence,"Media");
  assert.equal(a.trend.year,2025);assert.ok(a.trend.priceYoYPct>0);
 });
 test("combina comparables propios con referencia registral y aplica hipótesis visibles",()=>{
@@ -34,7 +34,7 @@ test("combina comparables propios con referencia registral y aplica hipótesis v
  const a=V.assess(listing,{zone:"Prosperidad",exterior:true,adjustments:{exterior:2,condition:3}},registral,history,{registralWeight:70,comparablesWeight:30,minComparables:3},peers);
  assert.equal(a.compN,3);assert.equal(a.compUnit,7200);assert.equal(a.baseUnit,7060);
  assert.equal(a.adjustmentTotal,5);assert.equal(a.adjustedUnit,7413);
- assert.equal(a.compWeightPct,30);
+ assert.equal(a.compWeightPct,30);assert.equal(a.confidence,"Alta");assert.equal(a.verdict,"Barato");
 });
 test("no inventa valoración cuando faltan referencias",()=>{
  const unknownListing={...listing,title:"Piso en Madrid"};
