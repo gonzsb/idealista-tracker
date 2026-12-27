@@ -44,3 +44,5 @@ test("las bandas integrales revisadas quedan dentro de las referencias madrileñ
  assert.deepEqual([R.rates.integral.low,R.rates.integral.base,R.rates.integral.high],[650,900,1300]);
  assert.deepEqual([R.rates.premium.low,R.rates.premium.base,R.rates.premium.high],[1100,1450,1900]);
 });
+
+test("registra el caso real de Edgar Neville como referencia por m² útil sin mezclarlo con tarifas construidas",()=>{ const c=R.caseStudy; assert.equal(c.usefulArea,100); assert.equal(c.totalCost,100000); assert.equal(c.observedCostPerUsefulM2,1000); const p=R.projectCaseStudy(120); assert.equal(p.valid,true); assert.equal(p.projectedCost,120000); assert.match(p.warning,/un único caso/); assert.equal(R.projectCaseStudy(0).valid,false); });
