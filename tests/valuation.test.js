@@ -45,3 +45,25 @@ test("el valor y la desviación usan superficie construida y precio anunciado",(
  const a=V.assess(listing,{zone:"Prosperidad"},registral,history,{minComparables:3},[]);
  assert.equal(a.valuation,420000);assert.equal(a.deviation,0);assert.equal(a.verdict,"En precio");
 });
+
+test("pondera comparables por similitud de superficie, antigüedad, planta, exterioridad y estado",()=>{
+ const subject={...listing,privateData:{zone:"Prosperidad",year:1970,floor:"2ª planta",exterior:true,condition:"buen estado",latitude:40.45,longitude:-3.67}};
+ const peers=[
+  {id:"3000001",type:"inmueble",price:7200*60,size:60,active:true,from:false,privateData:{zone:"Prosperidad",year:1972,floor:"2ª planta",exterior:true,condition:"buen estado",latitude:40.4502,longitude:-3.6702}},
+  {id:"3000002",type:"inmueble",price:9000*60,size:60,active:true,from:false,privateData:{zone:"Prosperidad",year:2005,floor:"8ª planta",exterior:false,condition:"reformado",latitude:40.46,longitude:-3.68}},
+  {id:"3000003",type:"inmueble",price:6800*60,size:60,active:true,from:false,privateData:{zone:"Prosperidad",year:1971,floor:"2ª planta",exterior:true,condition:"buen estado",latitude:40.4501,longitude:-3.6701}}
+ ];
+ const a=V.assess(subject,subject.privateData,registral,history,{minComparables:2,comparablesWeight:30},peers);
+ assert.equal(a.compN,3);
+ assert.ok(a.compDetails[0].score>a.compDetails[1].score);
+ assert.ok(a.compDetails[0].distanceKm<1);
+ assert.ok(a.compQuality>0.5);
+ assert.equal(a.compUnit,7200);
+});
+test("no penaliza por atributos ausentes: cobertura parcial explícita",()=>{
+ const a=V.assess(listing,{zone:"Prosperidad"},registral,history,{minComparables:1},[
+  {id:"4000001",type:"inmueble",price:7000*60,size:60,active:true,from:false,privateData:{zone:"Prosperidad"}}
+ ]);
+ assert.equal(a.compN,1);
+ assert.equal(a.compDetails[0].coverage,0.5);
+});
