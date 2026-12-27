@@ -73,7 +73,7 @@
      (result.valid?'<div class="reform-result"><div><small>ESTIMACIÓN CENTRAL</small><strong>'+fmt(result.totals.base)+'</strong><span>'+fmt(result.ratePerM2.base)+'/m² · '+result.area+' m²</span></div><div><small>RANGO ORIENTATIVO</small><b>'+fmt(result.totals.low)+' – '+fmt(result.totals.high)+'</b><span>'+fmt(result.ratePerM2.low)+' – '+fmt(result.ratePerM2.high)+'/m²</span></div></div>'+
      '<div class="reform-breakdown"><b>Desglose orientativo del coste directo central</b>'+breakdown+'</div><button type="button" class="reform-apply" data-reform-use="'+esc(result.totals.base)+'">Usar estimación central en el coste de reforma</button>':
      '<p class="reform-invalid">'+esc(result.error)+'</p>')+
-     '<p class="reform-note">'+esc(result.assumptions||"El presupuesto requiere una superficie válida.")+' Las partidas son una distribución orientativa, no mediciones ni ofertas vinculantes. No incluye patologías ocultas, cambios estructurales, amianto, mobiliario suelto ni costes no declarados.</p></section>';
+     '<p class="reform-note"><b>Base de contraste:</b> Tarifas integrales contrastadas con referencias públicas de proveedores madrileños; parciales y cosméticas mantienen menor nivel de evidencia. </p><p class="reform-note">'+esc(result.assumptions||"El presupuesto requiere una superficie válida.")+' Las partidas son una distribución orientativa, no mediciones ni ofertas vinculantes. No incluye patologías ocultas, cambios estructurales, amianto, mobiliario suelto ni costes no declarados.</p></section>';
   }
   function detail(r,a){
     const d=rowData(r),detected=PropertyValuation.parseListingAttributes([r.title,r.floor].filter(Boolean).join(" "));
