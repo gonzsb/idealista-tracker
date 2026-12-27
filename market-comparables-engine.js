@@ -8,7 +8,8 @@
     if(!(Number(record.price)>0))errors.push("El precio debe ser mayor que cero.");
     if(!(Number(record.area)>0))errors.push("La superficie construida debe ser mayor que cero.");
     if(!validStatuses.includes(record.status))errors.push("Selecciona el tipo de precio.");
-    if(record.url){try{const u=new URL(record.url);if(!["http:","https:"].includes(u.protocol))errors.push("El enlace debe ser HTTP o HTTPS.");}catch{errors.push("El enlace no es válido.");}}\n    if(record.status==="closed_verified"&&(!record.date||(!String(record.url||"").trim()&&!String(record.notes||"").trim())))errors.push("Para marcar un cierre como verificado, añade fecha y fuente o nota de verificación.");
+    if(record.url){try{const u=new URL(record.url);if(!["http:","https:"].includes(u.protocol))errors.push("El enlace debe ser HTTP o HTTPS.");}catch{errors.push("El enlace no es válido.");}}
+    if(record.status==="closed_verified"&&(!record.date||(!String(record.url||"").trim()&&!String(record.notes||"").trim())))errors.push("Para marcar un cierre como verificado, añade fecha y fuente o nota de verificación.");
     return errors;
   }
   function summarize(records,zone){
