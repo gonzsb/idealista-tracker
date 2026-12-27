@@ -34,8 +34,10 @@
   }
   function findRecord(name, records){const target=norm(name);return (records||[]).find(x=>norm(x.neighbourhood)===target)||null;}
   function districtTrend(district, history){
-    const row=(history||[]).find(x=>norm(x.district)===norm(district));
-    return row?{district:row.district,year:row.year||null,priceYoYPct:row.priceYoYPct??null,price5yPct:row.price5yPct??null,source:row.source||"Histórico registral secundario"}:null;
+    const row=(history?.records||[]).find(x=>norm(x.district)===norm(district));
+    if(!row||!Array.isArray(row.series)||row.series.length<2)return null;
+    const series=[...row.series].sort((a,b)=>a.year-b.year),last=series.at(-1),prior=series.at(-2),five=series.find(x=>x.year===last.year-5);
+    return {district:row.district,year:last.year,priceYoYPct:prior.priceUsedEurM2?((last.priceUsedEurM2/prior.priceUsedEurM2)-1)*100:null,price5yPct:five?.priceUsedEurM2?((last.priceUsedEurM2/five.priceUsedEurM2)-1)*100:null,source:row.sourceUrl||"Histórico distrital secundario",series};
   }
   function assess(listing, privateData, registral, districtHistory, settings, allListings){
     const d=privateData||{}, s={registralWeight:70,comparablesWeight:30,thresholdPct:5,minComparables:3,...settings};
