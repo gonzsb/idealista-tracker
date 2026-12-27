@@ -27,7 +27,7 @@
     const s=String(text||"").toLowerCase();
     const floorMatch=s.match(/(?:planta\s*)?(bajo|entresuelo|semis[oó]tano|[1-9][0-9]?\s*(?:ª|a)?\s*planta|[1-9][0-9]?\s*º)/i);
     const exterior=/\bexterior\b/.test(s)?true:/\binterior\b/.test(s)?false:null;
-    const elevator=/\b(?:con|dispone de|tiene)\s+ascensor\b|\bascensor\b/.test(s)?true:/\bsin ascensor\b/.test(s)?false:null;
+    const elevator=/\bsin ascensor\b/.test(s)?false:/\b(?:con|dispone de|tiene)\s+ascensor\b|\bascensor\b/.test(s)?true:null;
     const terrace=/\b(?:terraza|terrazas)\b/.test(s)?true:null;
     const garage=/\b(?:garaje|plaza de garaje)\b/.test(s)?true:null;
     return {floorText:floorMatch?.[0]||null,exterior,elevator,terrace,garage};
