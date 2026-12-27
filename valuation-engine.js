@@ -65,17 +65,17 @@
     const valuation=adjustedUnit&&area?adjustedUnit*area:null;
     const deviation=valuation&&price?((price/valuation)-1)*100:null;
     const confidenceParts=[
-      {key:"barrio",points:25,ok:!!zone},
-      {key:"superficie construida",points:20,ok:area>0},
+      {key:"barrio",points:20,ok:!!zone},
+      {key:"superficie construida",points:15,ok:area>0},
       {key:"precio",points:10,ok:price>0&&!listing.from},
-      {key:"comparables",points:20,ok:compN>=Number(s.minComparables)},
+      {key:"comparables",points:30,ok:compN>=Number(s.minComparables)},
       {key:"características",points:15,ok:adjustmentKeys.some(k=>d[k]!=null)||d.exterior!=null||d.elevator!=null},
       {key:"referencia registral",points:10,ok:finite(registralUnit)&&registralUnit>0}
     ];
     const confidenceScore=confidenceParts.reduce((a,x)=>a+(x.ok?x.points:0),0);
     const confidence=confidenceScore>=80?"Alta":confidenceScore>=55?"Media":"Baja";
     const threshold=Number(s.thresholdPct)||5;
-    const verdict=!valuation||confidenceScore<45?"Faltan datos":deviation < -threshold?"Barato":deviation > threshold?"Caro":"En precio";
+    const verdict=!valuation||confidenceScore<55?"Faltan datos":deviation < -threshold?"Barato":deviation > threshold?"Caro":"En precio";
     const spread=confidence==="Alta"?.08:confidence==="Media"?.13:.2;
     const missing=[];
     if(!zone)missing.push("Confirmar barrio y distrito");
