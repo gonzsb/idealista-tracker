@@ -110,7 +110,8 @@
         const k=el.dataset.field,v=el.value;
         if(k.startsWith("adjustment.")){patch.adjustments[k.split(".")[1]]=v===""?0:Number(v);}
         else if(["year","useful","community","assessments","reformCost","purchaseCostsPct","reformArea","reformContingencyPct","reformSoftCostsPct","reformTaxPct"].includes(k)){patch[k]=v===""?null:Number(v);}
-        else if(["reformScope","reformQuality"].includes(k)){patch[k]=v||null;}\n        else if(["exterior","elevator","terrace","garage"].includes(k)){patch[k]=v===""?null:v==="true";}
+        else if(["reformScope","reformQuality"].includes(k)){patch[k]=v||null;}
+        else if(["exterior","elevator","terrace","garage"].includes(k)){patch[k]=v===""?null:v==="true";}
         else patch[k]=v||null;
       });
       saveData(chosen.r,patch);
