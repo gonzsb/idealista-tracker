@@ -45,3 +45,10 @@ El precio objetivo de oferta se calcula como valoración central × (1 − descu
 ## Privacidad y almacenamiento
 
 Los favoritos, historial, notas, coordenadas, fichas manuales y parámetros del modelo permanecen en LocalStorage. El repositorio solo contiene código y referencias agregadas públicas. No introducir datos particulares de viviendas en archivos versionados.
+
+ 
+## Histórico de precios por vivienda
+
+El histórico utiliza únicamente las lecturas sucesivas guardadas en el navegador cuando el usuario actualiza sus favoritos. Registra el precio observado, la fecha de lectura y si el precio era del tipo «desde». Separa cambios de categoría «desde» de subidas o bajadas reales para evitar comparaciones engañosas. Cuando una vivienda sale y vuelve a favoritos, el análisis de variación neta se reinicia en el ciclo actual; se conserva el historial bruto anterior.
+
+Indicadores disponibles: variación acumulada desde la primera lectura del ciclo actual, número de rebajas y subidas observadas, fecha del último cambio y días desde que volvió a favoritos. Esta duración **no equivale a días en mercado ni a antigüedad real del anuncio**. El tracker no dispone de una fuente histórica completa de Idealista ni de fecha de publicación verificable. Las señales de negociación son descriptivas: varias rebajas o una bajada reciente justifican investigar, pero no demuestran urgencia del vendedor ni garantizan descuento. No se realiza scraping histórico automático.
