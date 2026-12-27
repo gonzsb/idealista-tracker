@@ -53,7 +53,7 @@
     let baseUnit=null,method="sin referencia",compWeight=0;
     if(finite(registralUnit)&&registralUnit>0){
       if(compN>=Number(s.minComparables)&&finite(compUnit)){
-        compWeight=clamp(Number(s.comparablesWeight)/100,0,1);
+        compWeight=clamp(Number(s.comparablesWeight)/100,0,.5);
         baseUnit=Number(registralUnit)*(1-compWeight)+compUnit*compWeight;
         method="híbrido registral + comparables propios";
       } else {baseUnit=Number(registralUnit);method="registral por barrio";}
