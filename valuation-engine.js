@@ -40,7 +40,7 @@
     return {district:row.district,year:last.year,priceYoYPct:prior.priceUsedEurM2?((last.priceUsedEurM2/prior.priceUsedEurM2)-1)*100:null,price5yPct:five?.priceUsedEurM2?((last.priceUsedEurM2/five.priceUsedEurM2)-1)*100:null,source:row.sourceUrl||"Histórico distrital secundario",series};
   }
   function assess(listing, privateData, registral, districtHistory, settings, allListings){
-    const d=privateData||{}, s={registralWeight:70,comparablesWeight:30,thresholdPct:5,minComparables:3,...settings};
+    const d={...(listing||{}),...(privateData||{})}, s={registralWeight:70,comparablesWeight:30,thresholdPct:5,minComparables:3,...settings};
     const area=Number(listing.size)||0, useful=finite(d.useful)?Number(d.useful):null, price=Number(listing.price)||0;
     const zone=d.zone||detectNeighbourhood([listing.title,listing.location,listing.address].filter(Boolean).join(" "),registral?.records).name;
     const record=findRecord(zone,registral?.records);
@@ -93,7 +93,7 @@
     const trend=districtTrend(record?.district,districtHistory);
     const reformCost=finite(d.reformCost)?Number(d.reformCost):0;
     const fees=finite(d.purchaseCostsPct)?Number(d.purchaseCostsPct):0;
-    const totalCost=price?price*(1+fees/100)+reformCost:null;
+    const totalCost=price?price*(1+fees/100)+reformCost+(finite(d.assessments)?Number(d.assessments):0):null;
     return {zone,district:record?.district||detectNeighbourhood(zone,registral?.records).district,price,area,useful,askingUnit:price&&area?price/area:null,
       registralUnit,registralYear:record?.year??registral?.referenceYear??null,registralTransactions:record?.transactions??null,
       registralSource:registral?.provenance?.publisher||"Fuente no identificada",registralWarning:registral?.provenance?.warning||"Fuente y metodología pendientes de verificar",
