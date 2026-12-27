@@ -8,7 +8,7 @@
   let state=null, prefs=null;
   const root=document.createElement("section");root.id="property-valuation";root.className="valuation-shell";
   const host=$(".intel"); if(!host)return;
-  host.after(root);
+  host.after(root);\n  const launch=document.createElement("button");launch.type="button";launch.className="quiet valuation-launch";launch.textContent="Valoración de pisos";launch.onclick=()=>root.scrollIntoView({behavior:"smooth",block:"start"});\n  const actionBar=document.querySelector(".intro div:last-child");if(actionBar)actionBar.insertBefore(launch,actionBar.querySelector("#sync"));
   function loadLocal(){
     const raw=localStorage.getItem(storageKey),pr=localStorage.getItem(preferenceKey);
     state=raw?JSON.parse(raw):{items:[]};prefs=pr?JSON.parse(pr):{rows:{}};
