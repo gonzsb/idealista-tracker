@@ -16,7 +16,12 @@ const Tracker = (() => {
       throw Error("Hay una vivienda sin referencia o título válido.");
     const row = {id: raw.id, type: raw.type, title: raw.title.trim().slice(0,350),
       price: numeric(raw.price,1), size: numeric(raw.size,0.1), rooms: numeric(raw.rooms),
-      floor: typeof raw.floor === "string" ? raw.floor.slice(0,120) : null, from: raw.from === true};
+      floor: typeof raw.floor === "string" ? raw.floor.slice(0,120) : null,
+      exterior: typeof raw.exterior === "boolean" ? raw.exterior : null,
+      elevator: typeof raw.elevator === "boolean" ? raw.elevator : null,
+      terrace: typeof raw.terrace === "boolean" ? raw.terrace : null,
+      garage: typeof raw.garage === "boolean" ? raw.garage : null,
+      from: raw.from === true};
     if ([row.price,row.size,row.rooms].some(Number.isNaN)) throw Error("Hay un precio o una medida que no se puede interpretar.");
     return row;
   }
