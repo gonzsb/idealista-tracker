@@ -38,6 +38,10 @@ El coste total orientativo suma precio anunciado, gastos de compra introducidos 
 
 La base de barrios es una reproducción secundaria de estadísticas registrales. El propio conjunto de datos declara que no es una descarga directa del Ayuntamiento ni ha sido cotejado fila a fila. Los datos registrales reflejan operaciones inscritas, no anuncios activos ni necesariamente el valor actual de una vivienda concreta. El histórico de distrito también es una reproducción secundaria. Se muestran fuente, año y advertencia en la ficha.
 
+## Analizador de oportunidades
+
+El precio objetivo de oferta se calcula como valoración central × (1 − descuento objetivo editable). El coste total estimado suma oferta, gastos de compra porcentuales, reforma y derramas. Los escenarios conservador y optimista aplican una variación porcentual editable sobre el valor de referencia y el precio objetivo; el escenario central utiliza los parámetros base. Son escenarios deterministas de sensibilidad, no probabilidades ni predicciones. No incluyen financiación, intereses, mudanza ni costes recurrentes. Si la confianza de la valoración es baja, el precio objetivo debe tratarse como provisional.
+
 ## Privacidad y almacenamiento
 
 Los favoritos, historial, notas, coordenadas, fichas manuales y parámetros del modelo permanecen en LocalStorage. El repositorio solo contiene código y referencias agregadas públicas. No introducir datos particulares de viviendas en archivos versionados.
