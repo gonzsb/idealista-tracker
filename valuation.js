@@ -61,6 +61,8 @@
     const quality=d.reformQuality||"standard";
     const result=PropertyReform.estimate({area,scope,quality,contingencyPct:d.reformContingencyPct??10,softCostsPct:d.reformSoftCostsPct??12,taxPct:d.reformTaxPct??0,condition:d.condition});
     const fmt=n=>money(n);
+    const caseProjection=PropertyReform.projectCaseStudy(d.useful);
+    const casePanel='<div class="reform-case-study"><b>Referencia real calibrada · Edgar Neville</b><p>100.000 € ejecutados · 100 m² útiles · <strong>1.000 €/m² útil</strong></p><p>Reforma integral con redistribución intensiva: 4 habitaciones, 2 baños y reorganización interior.'+(caseProjection.valid?' Para esta vivienda ('+caseProjection.usefulArea+' m² útiles), la extrapolación lineal sería <strong>'+fmt(caseProjection.projectedCost)+'</strong>.':' Introduce los m² útiles en la ficha para calcular una referencia proporcional.')+'</p><small>Un único caso real; calidades, IVA, honorarios y licencias no desglosados. No equivale a presupuesto ni permite fijar una banda estadística.</small></div>';
     const rates=PropertyReform.rates;
     const breakdown=result.valid?result.breakdown.map(x=>'<div class="reform-breakdown-row"><span>'+esc(x.label)+'</span><b>'+fmt(x.cost)+'</b><small>'+Math.round(x.share*100)+'%</small></div>').join(""):"";
     return '<section class="reform-panel"><div class="reform-heading"><div><h4>Motor de estimación de reformas</h4><p>Presupuesto orientativo por superficie, alcance y nivel de calidades.</p></div><span class="reform-tag">Hipótesis editables</span></div>'+
