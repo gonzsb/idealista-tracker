@@ -55,6 +55,26 @@
      chart+(events.length?'<div class="price-history-table"><table><thead><tr><th>Fecha</th><th>Movimiento</th><th>Precio</th><th>Variación</th></tr></thead><tbody>'+events.map(x=>'<tr><td>'+fmtDate(x.at)+'</td><td>'+esc(x.label)+'</td><td>'+money(x.price)+'</td><td>'+(x.delta==null?"—":(x.delta>0?"+":"")+money(x.delta)+" · "+(x.deltaPct>0?"+":"")+x.deltaPct.toFixed(1)+"%")+'</td></tr>').join("")+'</tbody></table></div>':'<p class="price-history-empty">Todavía no hay cambios de precio verificados mediante lecturas sucesivas.</p>')+
      '<p class="price-history-footnote">La duración indica tiempo desde que esta vivienda está en tus favoritos en el ciclo actual. No permite conocer la fecha real de publicación. Las rebajas son señales para investigar, no prueba de urgencia del vendedor ni garantía de margen negociador.</p></section>';
   }
+  function reformPanel(r,d){
+    const area=d.reformArea??r.size??"";
+    const scope=d.reformScope||PropertyReform.recommendedScope(d.condition);
+    const quality=d.reformQuality||"standard";
+    const result=PropertyReform.estimate({area,scope,quality,contingencyPct:d.reformContingencyPct??10,softCostsPct:d.reformSoftCostsPct??12,taxPct:d.reformTaxPct??0,condition:d.condition});
+    const fmt=n=>money(n);
+    const rates=PropertyReform.rates;
+    const breakdown=result.valid?result.breakdown.map(x=>'<div class="reform-breakdown-row"><span>'+esc(x.label)+'</span><b>'+fmt(x.cost)+'</b><small>'+Math.round(x.share*100)+'%</small></div>').join(""):"";
+    return '<section class="reform-panel"><div class="reform-heading"><div><h4>Motor de estimación de reformas</h4><p>Presupuesto orientativo por superficie, alcance y nivel de calidades.</p></div><span class="reform-tag">Hipótesis editables</span></div>'+
+     '<div class="reform-inputs">'+input("Superficie a reformar (m²)","reformArea",area,"number","0.1")+
+     select("Alcance de intervención","reformScope",scope,[["cosmetic",rates.cosmetic.label],["partial",rates.partial.label],["integral",rates.integral.label],["premium",rates.premium.label]])+
+     select("Nivel de calidades","reformQuality",quality,[["economical","Económica"],["standard","Estándar"],["high","Alta"]])+
+     input("Contingencia (%)","reformContingencyPct",d.reformContingencyPct??10,"number","0.5")+
+     input("Gastos indirectos (%)","reformSoftCostsPct",d.reformSoftCostsPct??12,"number","0.5")+
+     input("Impuestos aplicables (%)","reformTaxPct",d.reformTaxPct??0,"number","0.5")+'</div>'+
+     (result.valid?'<div class="reform-result"><div><small>ESTIMACIÓN CENTRAL</small><strong>'+fmt(result.totals.base)+'</strong><span>'+fmt(result.ratePerM2.base)+'/m² · '+result.area+' m²</span></div><div><small>RANGO ORIENTATIVO</small><b>'+fmt(result.totals.low)+' – '+fmt(result.totals.high)+'</b><span>'+fmt(result.ratePerM2.low)+' – '+fmt(result.ratePerM2.high)+'/m²</span></div></div>'+
+     '<div class="reform-breakdown"><b>Desglose orientativo del coste directo central</b>'+breakdown+'</div><button type="button" class="reform-apply" data-reform-use="'+esc(result.totals.base)+'">Usar estimación central en el coste de reforma</button>':
+     '<p class="reform-invalid">'+esc(result.error)+'</p>')+
+     '<p class="reform-note">'+esc(result.assumptions||"El presupuesto requiere una superficie válida.")+' Las partidas son una distribución orientativa, no mediciones ni ofertas vinculantes. No incluye patologías ocultas, cambios estructurales, amianto, mobiliario suelto ni costes no declarados.</p></section>';
+  }
   function detail(r,a){
     const d=rowData(r),detected=PropertyValuation.parseListingAttributes([r.title,r.floor].filter(Boolean).join(" "));
     const yesNo=[["true","Sí"],["false","No"]];
@@ -62,7 +82,7 @@
     const attrs=[["floor","Planta",d.floor??r.floor??detected.floorText],["exterior","Exterior/interior",d.exterior??r.exterior],["elevator","Ascensor",d.elevator??r.elevator],["terrace","Terraza",d.terrace??r.terrace],["garage","Garaje",d.garage??r.garage]];
     return '<section class="valuation-detail"><div class="valuation-detail-head"><div><small>FICHA DE VALORACIÓN · '+esc(r.id)+'</small><h3>'+esc(r.title)+'</h3><p>'+esc(a.zone||"Barrio pendiente de identificar")+' · '+esc(a.district||"Distrito pendiente")+'</p></div><span class="verdict '+norm(a.verdict).replace(/ /g,"-")+'">'+esc(a.verdict)+'</span></div>'+
       '<div class="valuation-metrics"><div><small>Valor razonable</small><strong>'+money(a.valuation)+'</strong><span>'+money(a.low)+' – '+money(a.high)+'</span></div><div><small>Precio anunciado</small><strong>'+money(a.price)+'</strong><span>'+(a.deviation==null?"Desviación no disponible":(a.deviation>0?"+":"")+a.deviation.toFixed(1)+"%")+'</span></div><div><small>Confianza</small><strong>'+a.confidence+'</strong><span>'+a.confidenceScore+'/100 puntos</span></div><div><small>Coste con gastos y reforma</small><strong>'+money(a.totalCost)+'</strong><span>Hipótesis editable</span></div></div>'+
-      priceHistoryPanel(r)+'<div class="valuation-grid"><div><h4>Identificación y características</h4><div class="valuation-form">'+input("Barrio","zone",d.zone??a.zone)+input("Año de construcción","year",d.year,"number","1")+input("Superficie útil (m²)","useful",d.useful,"number","0.1")+input("Comunidad mensual (€)","community",d.community,"number","0.01")+input("Derramas pendientes (€)","assessments",d.assessments,"number","0.01")+input("Coste estimado de reforma (€)","reformCost",d.reformCost,"number","0.01")+input("Gastos de compra (%)","purchaseCostsPct",d.purchaseCostsPct??0,"number","0.1")+
+      priceHistoryPanel(r)+reformPanel(r,d)+'<div class="valuation-grid"><div><h4>Identificación y características</h4><div class="valuation-form">'+input("Barrio","zone",d.zone??a.zone)+input("Año de construcción","year",d.year,"number","1")+input("Superficie útil (m²)","useful",d.useful,"number","0.1")+input("Comunidad mensual (€)","community",d.community,"number","0.01")+input("Derramas pendientes (€)","assessments",d.assessments,"number","0.01")+input("Coste estimado de reforma (€)","reformCost",d.reformCost,"number","0.01")+input("Gastos de compra (%)","purchaseCostsPct",d.purchaseCostsPct??0,"number","0.1")+
       select("Estado de conservación","condition",d.condition,[["a reformar","A reformar"],["para actualizar","Para actualizar"],["buen estado","Buen estado"],["reformado","Reformado"],["obra nueva","Obra nueva"]])+
       input("Planta","floor",d.floor??r.floor??detected.floorText)+
       select("Exterior / interior","exterior",d.exterior,booleanItems)+select("Ascensor","elevator",d.elevator,booleanItems)+select("Terraza","terrace",d.terrace,booleanItems)+select("Garaje","garage",d.garage,booleanItems)+'</div><button class="valuation-save" data-save="'+esc(key(r))+'">Guardar ficha privada</button></div>'+
@@ -89,11 +109,16 @@
       root.querySelectorAll("[data-field]").forEach(el=>{
         const k=el.dataset.field,v=el.value;
         if(k.startsWith("adjustment.")){patch.adjustments[k.split(".")[1]]=v===""?0:Number(v);}
-        else if(["year","useful","community","assessments","reformCost","purchaseCostsPct"].includes(k)){patch[k]=v===""?null:Number(v);}
-        else if(["exterior","elevator","terrace","garage"].includes(k)){patch[k]=v===""?null:v==="true";}
+        else if(["year","useful","community","assessments","reformCost","purchaseCostsPct","reformArea","reformContingencyPct","reformSoftCostsPct","reformTaxPct"].includes(k)){patch[k]=v===""?null:Number(v);}
+        else if(["reformScope","reformQuality"].includes(k)){patch[k]=v||null;}\n        else if(["exterior","elevator","terrace","garage"].includes(k)){patch[k]=v===""?null:v==="true";}
         else patch[k]=v||null;
       });
       saveData(chosen.r,patch);
+    });
+    root.querySelectorAll("[data-reform-use]").forEach(b=>b.onclick=()=>{
+      const cost=root.querySelector('[data-field="reformCost"]');
+      if(cost)cost.value=String(Number(b.dataset.reformUse).toFixed(0));
+      root.querySelector("[data-save]")?.click();
     });
     root.querySelector("[data-settings-save]")?.addEventListener("click",()=>{
       root.querySelectorAll('[data-field^="setting."]').forEach(el=>{const k=el.dataset.field.split(".")[1],v=Number(el.value);if(Number.isFinite(v))settings[k]=v;});
