@@ -87,3 +87,16 @@ Los precios web son referencias comerciales auto-publicadas. Algunos incluyen IV
 ### Protocolo de calibración con presupuestos reales
 
 Para mejorar las bandas, recopilar al menos tres presupuestos escritos para el mismo alcance y vivienda, con superficie, capítulos, calidades, exclusiones, honorarios, licencias, IVA, plazo y fecha. Convertirlos a €/m² de superficie efectivamente intervenida y comparar solo importes homogéneos. Registrar presupuesto inicial y coste final ejecutado cuando esté disponible. No actualizar una tarifa a partir de un solo presupuesto ni mezclar reformas integrales con baños/cocinas aislados.
+
+
+## Calibración con un caso real ejecutado: Edgar Neville (Madrid)
+
+Se incorpora un caso de referencia facilitado por el usuario, anonimizado: vivienda en cuarta planta de calle Edgar Neville, 100 m² útiles, cuatro habitaciones y dos baños, reforma integral con redistribución intensiva (demolición de tabiques interiores y reorganización de habitaciones, baños, salón y cocina), coste total comunicado de 100.000 €.
+
+- **Observación normalizada:** 1.000 €/m² útil (100.000 € / 100 m² útiles).
+- **Naturaleza de la evidencia:** un único coste ejecutado comunicado por el usuario; no se ha aportado factura, presupuesto desglosado ni certificación independiente.
+- **No se conoce:** superficie construida, calidades, alcance exacto de instalaciones y carpinterías, honorarios, licencias, IVA, contingencias ni si todos esos conceptos están incluidos en los 100.000 €.
+- **Tratamiento en el motor:** se conserva como ancla empírica independiente y se ofrece una extrapolación lineal por m² útil para comparación. No se convierte a €/m² construido ni se suma contingencia, gastos indirectos o impuestos desconocidos. No sustituye ni reescribe las bandas generales de reforma integral.
+- **Limitación estadística:** una observación no permite estimar una distribución, percentiles ni bandas de confianza. El resultado extrapolado es una referencia de escala, no un presupuesto ni un precio de mercado representativo.
+
+El precio de compra comunicado (800.000 € hace unos cuatro años) y la valoración actual aproximada (1.000.000 €) se conservan como contexto narrativo, no como prueba de que la reforma haya creado 200.000 € de valor. La diferencia nominal de 200.000 € no descuenta costes de adquisición, financiación, impuestos, inflación ni otros gastos y no permite atribuir causalidad a la reforma.
