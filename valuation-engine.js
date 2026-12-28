@@ -39,7 +39,7 @@
     const series=[...row.series].sort((a,b)=>a.year-b.year),last=series.at(-1),prior=series.at(-2),five=series.find(x=>x.year===last.year-5);
     return {district:row.district,year:last.year,priceYoYPct:prior.priceUsedEurM2?((last.priceUsedEurM2/prior.priceUsedEurM2)-1)*100:null,price5yPct:five?.priceUsedEurM2?((last.priceUsedEurM2/five.priceUsedEurM2)-1)*100:null,source:row.sourceUrl||"Histórico distrital secundario",series};
   }
-  const numericFloor=value=>{const s=String(value??"").toLowerCase();if(/bajo|semis[oó]tano/.test(s))return 0;if(/entresuelo/.test(s))return 0.5;const m=s.match(/(\\d{1,2})/);return m?Number(m[1]):null;};
+  const numericFloor=value=>{const s=String(value??"").toLowerCase();if(/bajo|semis[oó]tano/.test(s))return 0;if(/entresuelo/.test(s))return 0.5;const m=s.match(/(\d{1,2})/);return m?Number(m[1]):null;};
   const coords=row=>{const d=row.privateData||row;const lat=Number(d.latitude??d.lat),lon=Number(d.longitude??d.lng??d.lon);return Number.isFinite(lat)&&Number.isFinite(lon)&&Math.abs(lat)<=90&&Math.abs(lon)<=180?{lat,lon}:null;};
   const haversineKm=(a,b)=>{const rad=n=>n*Math.PI/180,dl=rad(b.lat-a.lat),dn=rad(b.lon-a.lon),q=Math.sin(dl/2)**2+Math.cos(rad(a.lat))*Math.cos(rad(b.lat))*Math.sin(dn/2)**2;return 6371*2*Math.atan2(Math.sqrt(q),Math.sqrt(1-q));};
   const conditionRank=value=>({"a reformar":0,"para actualizar":1,"buen estado":2,"reformado":3,"obra nueva":4}[norm(value)]??null);
@@ -76,7 +76,7 @@
     const registralUnit=record?.[sourceMetric]??record?.priceAllEurM2??null;
     const comparables=(allListings||[]).filter(x=>x.active&&x.type==="inmueble"&&!x.from&&x.id!==listing.id&&x.price>0&&x.size>0)
       .map(x=>({row:x,zone:(x.privateData||{}).zone||detectNeighbourhood(x.title,registral?.records).name,unit:x.price/x.size}))
-      .filter(x=>norm(x.zone)===norm(zone)&&x.unit>0&&area>0&&Math.abs(x.row.size-area)/area<=.25)
+      .filter(x=>zone&&norm(x.zone)===norm(zone)&&x.unit>0&&area>0&&Math.abs(x.row.size-area)/area<=.25)
       .map(x=>{const similarity=comparableSimilarity({...listing,privateData:d},{...x.row,privateData:x.row.privateData||{}});return {...x,...similarity,weight:similarity.score*similarity.coverage};})
       .filter(x=>x.weight>0);
     const compUnit=weightedMedian(comparables), compN=comparables.length;
@@ -133,7 +133,7 @@
       low:valuation?valuation*(1-spread):null,high:valuation?valuation*(1+spread):null,deviation,confidence,confidenceScore,confidenceParts,verdict,missing,trend,totalCost,
       reformCost,community:d.community??null,assessments:d.assessments??null,thresholdPct:threshold};
   }
-  const api={detectNeighbourhood,parseListingAttributes,assess,median,neighbourhoods};
+  const api={detectNeighbourhood,parseListingAttributes,assess,median,neighbourhoods,numericFloor};
   if(typeof module!=="undefined"&&module.exports)module.exports=api;
   root.PropertyValuation=api;
 })(typeof globalThis!=="undefined"?globalThis:this);
