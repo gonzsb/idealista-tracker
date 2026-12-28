@@ -67,3 +67,19 @@ test("no penaliza por atributos ausentes: cobertura parcial explícita",()=>{
  assert.equal(a.compN,1);
  assert.equal(a.compDetails[0].coverage,0.5);
 });
+
+test("interpreta correctamente plantas numéricas y niveles bajos",()=>{
+ assert.equal(V.numericFloor("4ª planta"),4);
+ assert.equal(V.numericFloor("12º"),12);
+ assert.equal(V.numericFloor("entresuelo"),0.5);
+ assert.equal(V.numericFloor("bajo"),0);
+ assert.equal(V.numericFloor("planta sin confirmar"),null);
+});
+test("no mezcla comparables sin barrio cuando la vivienda tampoco tiene barrio",()=>{
+ const unknown={...listing,title:"Piso en Madrid"};
+ const peers=[{id:"5000001",type:"inmueble",price:600000,size:60,active:true,from:false,privateData:{}}];
+ const a=V.assess(unknown,{},null,null,{minComparables:1},peers);
+ assert.equal(a.compN,0);
+ assert.equal(a.compUnit,null);
+ assert.equal(a.valuation,null);
+});
