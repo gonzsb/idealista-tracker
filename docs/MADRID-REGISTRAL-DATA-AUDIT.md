@@ -140,14 +140,17 @@ Cuando exista autorización y el fichero pueda descargarse de forma reproducible
 ## 7. Estado de GitHub
 
 - PR #3 permanece abierto y sin fusionar.
-- Head del PR al último refresco de auditoría: pendiente de confirmar en GitHub; la última actualización documental se registra en el historial del repositorio.
-- El PR sigue abierto, no fusionado y sin rebase. La comparación de divergencia se debe refrescar antes de cualquier intervención de integración.
-- CI del head anterior auditado: workflow `Property valuation tests`, run `52842316412`, completado con éxito. La nueva actualización de este documento debe volver a pasar CI.
-- Esta auditoría no cambia datasets, lógica de valoración, LocalStorage ni datos privados del usuario.
+- Head actual consultado: `6bc55287bfd135ffdebc2c9cef37dd5602a25df5`.
+- Rama: `feature/property-valuation-engine`; base: `main`.
+- Comparación consultada: 85 commits ahead y 6 behind. No se ha hecho merge, rebase ni modificación de `main`.
+- GitHub marca el PR como mergeable en la última lectura.
+- El último CI confirmado antes de esta actualización documental fue el workflow `Property valuation tests`, run `52842316412`, completado con éxito en el head anterior. No aparece todavía una ejecución asociada al commit documental actual; no se declara CI verde para este SHA.
+- No se han modificado los datasets, la lógica de valoración, LocalStorage ni datos privados del usuario.
 
 ## 8. Fuentes consultadas
 
-- Ayuntamiento de Madrid, Compra-venta de viviendas, actualización 23-12-2026: página y tabla 6 XLSX.
-- Ayuntamiento de Madrid, Banco de Datos, serie 0504020100060: dimensiones, granularidad y supresión por umbral.
-- Ayuntamiento de Madrid, Aviso legal: condiciones generales y excepción para información de terceros.
-- Komparons: contraste terciario puntual de dos barrios, utilizado únicamente como control de plausibilidad.
+- Ayuntamiento de Madrid, Compra-venta de viviendas, actualización 23-12-2026: página y enlace de la tabla 6 XLSX.
+- Ayuntamiento de Madrid, Banco de Datos, serie 0504020100060: dimensiones, granularidad, umbral mínimo de 15 operaciones y fuente declarada Colegio de Registradores.
+- OpenUrbe, ranking de 130 barrios y ficha de Casco Histórico de Barajas: contraste secundario de precio total 2025 y explicación metodológica.
+- Komparons: contraste terciario puntual de otros barrios, utilizado únicamente como control de plausibilidad.
+
