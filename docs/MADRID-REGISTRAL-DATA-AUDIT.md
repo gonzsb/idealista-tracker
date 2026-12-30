@@ -98,6 +98,51 @@ El XLSX municipal sigue siendo la única fuente primaria para resolver ambos pun
 
 OpenUrbe declara que el dato de precio procede de la serie municipal 0504020100060 y que se puede reutilizar citando fuente y autor, remitiendo al aviso legal de madrid.es. Esta es una interpretación de un tercero y no sustituye la lectura/confirmación directa de los términos aplicables al dataset concreto. El Ayuntamiento identifica al Colegio de Registradores como fuente de la serie. Hasta documentar el alcance de los derechos de reutilización, mantenemos la decisión conservadora de no automatizar la republicación masiva del XLSX ni dar por autorizada la redistribución de la transcripción secundaria.
 
+
+## 3.4 Revisión adicional de los datasets IPVCM ya integrados (30-12-2026)
+
+La inspección de los ficheros existentes en la rama confirma que el proyecto **ya dispone de una base oficial alternativa para el seguimiento distrital**. No es necesario crear otra ingesta desde cero ni duplicar el módulo Mercado.
+
+### `data/market-districts.json`
+
+- Fuente declarada: Comunidad de Madrid, IPVCM base 2025.
+- Recurso oficial de distrito: https://datos.comunidad.madrid/dataset/ipvcm_base_2025_distrito_madrid
+- Recurso CSV: https://datos.comunidad.madrid/dataset/ipvcm_base_2025_distrito_madrid/resource/947411b3-f6df-4ec6-b42f-b361a3a6a269
+- Recurso JSON: https://datos.comunidad.madrid/dataset/ipvcm_base_2025_distrito_madrid/resource/67ce8f61-165b-4d47-bfab-e59444680f05
+- Licencia indicada en los metadatos del recurso CSV y JSON: Creative Commons Attribution.
+- Última actualización de los recursos consultada: 11-12-2026.
+- Contenido local: 1.092 observaciones, 21 distritos y 19 trimestres, de 2022-T1 a 2026-T3.
+- Indicadores: índice/serie, variación trimestral y variación interanual. La serie contiene 399 observaciones (21 × 19); la variación trimestral 378 (21 × 18); la interanual 315 (21 × 15). Los huecos iniciales son coherentes con la ventana de cálculo, no deben rellenarse.
+- Unidad de la serie: índice, no euros/m².
+
+### `data/market-estimates.json`
+
+- Contenido local: 399 observaciones, 21 distritos × 19 trimestres, 2022-T1 a 2026-T3.
+- Métrica: precio estimado promedio en €/m², no precio medio de anuncios ni media simple de escrituras observadas.
+- La ficha de la actividad estadística 307 confirma que el IPVCM se basa en registros tributarios y Catastro, mide compraventas de segunda mano y publica precios estimados medios y medianos además de índices y tasas de variación.
+- El fichero integrado declara “Consultar aviso legal del IECM”; no se debe asumir que su licencia es idéntica a la del recurso distrital CSV/JSON anterior sin revisar la ficha concreta del recurso y sus condiciones.
+
+### Implicación para Madrid Market Intelligence
+
+1. El IPVCM es una fuente oficial y utilizable para evolución trimestral de **segunda mano por distrito**, con trazabilidad y licencia CC BY declarada en el recurso de índice distrital.
+2. El IPVCM no proporciona granularidad de barrio; no puede resolver el conflicto de Casco Histórico de Barajas ni sustituir el registro municipal barrio-a-barrio.
+3. No cubre obra nueva: no usarlo como benchmark de nueva construcción ni mezclarlo con el precio registral total.
+4. El proyecto ya contiene la serie y los precios estimados por distrito. La prioridad de desarrollo es validar la atribución/licencia del recurso de precios estimados y asegurar que la UI separa claramente índice, precio estimado y precio declarado.
+5. No se ha actualizado ni reemplazado ningún dato local durante esta auditoría.
+
+Fuentes oficiales:
+- Comunidad de Madrid, ficha IPVCM distrito Madrid: https://datos.comunidad.madrid/dataset/ipvcm_base_2025_distrito_madrid
+- Metodología IPVCM base 2025: https://gestiona3.madrid.org/iestadis/fijas/coyuntu/economicos/descarga/Metodologia_Indice_Precios_Vivienda_IPVCM_B25.pdf
+- Ficha de actividad estadística 307: https://iestadis.edatos.io/statistical-operations-external/operations/307
+
+## 3.5 Intentos de recuperación de la fuente primaria municipal
+
+Se ha vuelto a intentar recuperar el XLSX municipal desde el enlace publicado en la página de 23-12-2026 y acceder a la serie oficial 0504020100060 a través del Banco de Datos. El portal y el recurso están localizables y la página expone las dimensiones y la opción de exportación Excel/TXT/CSV, pero el recurso binario XLSX devuelve un error de acceso desde el entorno de ejecución; las peticiones directas tampoco resuelven el host municipal desde el entorno de procesamiento. No se ha obtenido un fichero descargable, por lo que no hay hash, lectura de hojas ni cotejo fila a fila.
+
+Se ha recuperado y leído la página completa de OpenUrbe, que publica los 130 valores de barrio disponibles para 2025 y confirma que su métrica es precio medio declarado total por m² construido, con mínimo de 15 operaciones por barrio. Es una reproducción secundaria de la serie municipal, útil para ampliar el control de plausibilidad, pero no se presenta como sustituto del XLSX oficial.
+
+**Decisión:** continuar con el IPVCM distrital como fuente oficial separada y mantener el dataset registral de barrio en cuarentena metodológica. No corregir Casco Histórico de Barajas con OpenUrbe, no imputar Aeropuerto y no activar ingesta automática del XLSX mientras no se resuelva el acceso al fichero y la cuestión de derechos.
+
 ## 4. Licencia y reutilización
 
 El aviso legal general del Ayuntamiento indica que la información de titularidad municipal puede reutilizarse libremente citando la fuente y el autor. Sin embargo, excluye expresamente la información procedente de terceros que vaya firmada. La propia estadística registral identifica como fuente al **Colegio de Registradores de España**.
