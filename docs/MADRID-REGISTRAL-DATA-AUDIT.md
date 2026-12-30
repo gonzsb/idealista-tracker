@@ -81,6 +81,23 @@ Además, el fichero integrado incluye Aeropuerto con 16 operaciones y 2.269,9 �
 
 La muestra anterior es una comprobación selectiva, no un cotejo exhaustivo de 130/131 filas. OpenUrbe tampoco sustituye la descarga primaria ni aporta por sí sola derechos de redistribución sobre los datos subyacentes.
 
+
+## 3.2 Precisión sobre la métrica comparada y cobertura (30-12-2026)
+
+La ficha metodológica de OpenUrbe aclara que su indicador de 2025 es el **precio medio declarado total** por m² construido de las compraventas registradas, incluyendo vivienda nueva y usada y vivienda protegida; no es una serie de segunda mano. Por tanto, la comparación correcta con el fichero del proyecto es `priceAllEurM2`, no `priceSecondHandEurM2`. La discrepancia de Casco Histórico de Barajas (2.775,4 frente a 3.962 €/m²) sigue siendo válida y no se explica por comparar métricas distintas.
+
+OpenUrbe explica también que solo publica barrios a partir de 15 operaciones, y presenta 130 barrios para 2025. En el JSON del proyecto, Aeropuerto aparece con 16 transacciones y 2.269,9 €/m², pero no figura entre esos 130 barrios. Esto puede deberse a que el campo `transactions` del JSON no sea el mismo universo/denominador usado para calcular el precio, a una diferencia de cobertura o a un error de extracción; no hay evidencia suficiente para escoger una explicación.
+
+Fuentes metodológicas:
+- https://openurbe.com/es/madrid/barrios/precio-m2
+- https://openurbe.com/es/madrid/barrios/casco-historico-de-barajas
+
+El XLSX municipal sigue siendo la única fuente primaria para resolver ambos puntos. El enlace oficial aparece publicado por el Ayuntamiento, pero su descarga devolvió un error de acceso en esta ejecución; no se ha podido calcular hash ni inspeccionar el libro. No se debe presentar la limitación como ausencia del fichero: el Ayuntamiento confirma que el recurso está publicado en la tabla 6 de su página del 23-12-2026.
+
+## 3.3 Comprobaciones y cautelas sobre licencia
+
+OpenUrbe declara que el dato de precio procede de la serie municipal 0504020100060 y que se puede reutilizar citando fuente y autor, remitiendo al aviso legal de madrid.es. Esta es una interpretación de un tercero y no sustituye la lectura/confirmación directa de los términos aplicables al dataset concreto. El Ayuntamiento identifica al Colegio de Registradores como fuente de la serie. Hasta documentar el alcance de los derechos de reutilización, mantenemos la decisión conservadora de no automatizar la republicación masiva del XLSX ni dar por autorizada la redistribución de la transcripción secundaria.
+
 ## 4. Licencia y reutilización
 
 El aviso legal general del Ayuntamiento indica que la información de titularidad municipal puede reutilizarse libremente citando la fuente y el autor. Sin embargo, excluye expresamente la información procedente de terceros que vaya firmada. La propia estadística registral identifica como fuente al **Colegio de Registradores de España**.
@@ -123,9 +140,9 @@ Cuando exista autorización y el fichero pueda descargarse de forma reproducible
 ## 7. Estado de GitHub
 
 - PR #3 permanece abierto y sin fusionar.
-- Head del PR: `86716d907d8eab5aee82d11fa99a3f0fe3a94172`.
-- El PR sigue marcado como mergeable; la rama presenta divergencia respecto a `main` (82 commits ahead y 6 behind en la comparación consultada). No se ha hecho merge, rebase ni modificación de `main`.
-- CI del head del PR: workflow `Property valuation tests`, run `52296479680`, completado con éxito.
+- Head del PR al último refresco de auditoría: pendiente de confirmar en GitHub; la última actualización documental se registra en el historial del repositorio.
+- El PR sigue abierto, no fusionado y sin rebase. La comparación de divergencia se debe refrescar antes de cualquier intervención de integración.
+- CI del head anterior auditado: workflow `Property valuation tests`, run `52842316412`, completado con éxito. La nueva actualización de este documento debe volver a pasar CI.
 - Esta auditoría no cambia datasets, lógica de valoración, LocalStorage ni datos privados del usuario.
 
 ## 8. Fuentes consultadas
