@@ -64,6 +64,23 @@ Distribución por distrito (n.º de registros incluidos):
 Una publicación terciaria reciente que declara usar las tablas del Ayuntamiento reproduce, para 2025, los valores de Pueblo Nuevo (3.795 €/m²) y Ventas (4.133 €/m²), coincidentes por redondeo con los campos `priceAllEurM2` del fichero integrado (3.794,8 y 4.133,1). Es una comprobación puntual de plausibilidad, no evidencia primaria ni validación del resto de registros:
 - https://komparons.com/es/articles/comparar-precio-vivienda-entre-barrios-de-madrid
 
+
+## 3.1 Contraste independiente con otra reproducción de la misma serie (30-12-2026)
+
+Se ha añadido un contraste de plausibilidad con OpenUrbe, que declara reproducir la serie municipal 0504020100060 y explica sus reglas de cobertura (precio total declarado, mínimo de 15 operaciones por barrio y ausencia de precio específico de obra nueva en su visualización):
+- https://openurbe.com/es/madrid/barrios/precio-m2
+
+La página publica 130 barrios con dato para 2025. En una muestra dirigida de 10 barrios del fichero integrado, 9 coinciden con OpenUrbe al redondear al euro: Nueva España, Hispanoamérica, Prosperidad, Atalaya, Pueblo Nuevo, Quintana, San Pascual, Ventas y Recoletos. **Casco Histórico de Barajas presenta una discrepancia material**:
+- Fichero integrado: 2.775,4 €/m².
+- OpenUrbe: 3.962 €/m².
+- Diferencia: -1.186,6 €/m² (-30,0% respecto a OpenUrbe).
+
+Además, el fichero integrado incluye Aeropuerto con 16 operaciones y 2.269,9 €/m², mientras que Aeropuerto no aparece en el ranking de 130 barrios de OpenUrbe. La diferencia de cobertura debe investigarse; no se puede atribuir a supresión por umbral sin comprobar el XLSX y las reglas de selección de OpenUrbe.
+
+**Implicación:** la coherencia interna de los 131 registros no acredita su exactitud. La discrepancia de Casco Histórico de Barajas impide promover el dataset secundario a fuente fiable para valoración. Mantener el aviso de procedencia y añadir una alerta específica para ese registro en el trabajo de reconciliación. No corregirlo con el valor de OpenUrbe: ambos son reproducciones secundarias y el XLSX municipal sigue siendo la referencia primaria pendiente.
+
+La muestra anterior es una comprobación selectiva, no un cotejo exhaustivo de 130/131 filas. OpenUrbe tampoco sustituye la descarga primaria ni aporta por sí sola derechos de redistribución sobre los datos subyacentes.
+
 ## 4. Licencia y reutilización
 
 El aviso legal general del Ayuntamiento indica que la información de titularidad municipal puede reutilizarse libremente citando la fuente y el autor. Sin embargo, excluye expresamente la información procedente de terceros que vaya firmada. La propia estadística registral identifica como fuente al **Colegio de Registradores de España**.
